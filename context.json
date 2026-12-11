@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-10T22:34:39.049549Z",
+    "updatedAt": "2026-12-11T14:59:57.684073Z",
     "source": "Google News RSS",
     "articleCount": 60,
     "queryCount": 1,
@@ -66,15 +66,15 @@
       "discoveredBy": "Google News RSS"
     },
     {
-      "title": "This is Mexico's Heartbeat: Tradition, Color and Football - Concacaf | Official Website",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYVRSRUJYNFE2SjU5TldRekZ2bm5KZlp2Wk13LWMxd2l5R3dnRW1kR19CS21YejVPRjBRdUVBSFlJSzZCOTg3dEVxU3JWNnFaUER2Z0hjRUozSVNNSHkwM3lHcTdYeUllWnNoODNFM2lmNlZSZXNTd1dPZTc4VEZpVVQ2NnhjdDF1dDJfeXptWVRxUllXVnowcHlEVEcxYU91ZGpJX25TYld6YjQ5LVo3R2RnYjQ?oc=5",
+      "title": "Estados Unidos recibe a Bosnia y Herzegovina en la Ronda de 32 - Concacaf | Official Website",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM0dzamNFa0ZGRG9ITHI3dnhzcURySFlYaXdsVlZhWmdJMmxRTFJQSjVhUF9fRThVWjE3ZHNmNE16c1Z2TU9QVTFDaWpIOTBxcVNKTHNUWUtkR1FhZUQ0aktqUURUb1hNRXZsSzJwd1Q3NzJIWFVJenQ4OXpydGZfYTRjRW84Y1N5QTdxMUROVENwU1oxNDdzSFA0Snd4N3JUX2sxYW5lTnNnVnBMMnZFd1dZTkJMdTI0bnk4?oc=5",
       "domain": "es.concacaf.com",
       "language": "Spanish",
       "sourceCountry": "",
       "seenDate": "Tue, 30 Jun 2026 07:00:00 GMT",
       "image": "",
       "matchedTeams": [
-        "Mexico"
+        "USA"
       ],
       "tags": [],
       "discoveredBy": "Google News RSS"
@@ -153,6 +153,34 @@
       "discoveredBy": "Google News RSS"
     },
     {
+      "title": "Una cifra impactante para el protagonista del incidente de Trump frente a Bélgica - Goal.com",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWS1QUmdCTmZ5M0tyanVHQzE0dy1yZXJqQVNucVZ6al82eEhDQ1FxOEx6QmVORU1fMkFielVtWGxBWTVFRzlUVUFSSGRhWk5oQ2twalNEczFTWHJydVprM0tUSzJhR3EyLUtNZFA3OWJWZHlMX1hBZUhUU2t0ZUZYbV9ucEdYQXc2dzhLUmlZRWlUandDVnBkSXB2cVMwaE9jNExTTXZsQTJVQUpfSzM0VERmUmVMMjdXNmxPRTUxdW83OTZ1MWdranNOYjN2ZlBpN1FB?oc=5",
+      "domain": "www.goal.com",
+      "language": "Spanish",
+      "sourceCountry": "",
+      "seenDate": "Tue, 07 Jul 2026 07:00:00 GMT",
+      "image": "",
+      "matchedTeams": [
+        "Belgium"
+      ],
+      "tags": [],
+      "discoveredBy": "Google News RSS"
+    },
+    {
+      "title": "Bélgica recurrirá la decisión de la FIFA sobre Folarin Balogun, y la RBFA, indignada, emite un comunicado sobre la impactante decisión de la tarjeta roja - Goal.com",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNWnc1VGJobjIxc1lTZUVQRlNnWHhzTzgtd3U5bTkxYUlxdWotVVBMMzNKU2xXekxPOWk0dzRwLUo5Z0hoN20tWUg2b0Y0UF9XU0E4Z3R0NlI5cF9Mb195dTlnd2kzTmg3bnBaVEdOSGI5Rzk5ajhvVGpUN2pFUEFwODY0LThXN0dJN2hhbTRJMG5ISlFFeFNoQWtsMnRjamRyZWVpVUFqWjJYeUkwLVRBTElRdGd1UmlZMDhrQlNyRkxuaTVCV3dwazUzd2ZsSEF3VWc4enp3Y1VFNFB0TE1PeDZSb0dWQmlRcGhfQlpHSUV3eGR4dElMMDRsNF9pZ2c2TWQ0MUZnZnVPRWlrbFJmbHlMU0J2a05GQkN5dnRscUdYNU9PR3FVZzJJZm5YbkU?oc=5",
+      "domain": "www.goal.com",
+      "language": "Spanish",
+      "sourceCountry": "",
+      "seenDate": "Tue, 07 Jul 2026 07:00:00 GMT",
+      "image": "",
+      "matchedTeams": [
+        "Belgium"
+      ],
+      "tags": [],
+      "discoveredBy": "Google News RSS"
+    },
+    {
       "title": "México vs Inglaterra en Wembley: esto tendría que pasar para que el partido sea una realidad - Infobae",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUkIwNU9oc3hJbmFseWlPdjExVkRicTVlSldEUzZyQ3FkT2N4d3RfSDVGdG9HSFlub1JzMnE4ZlFlR0gzc1JDMFdNdkhaLTU5Sjk2RXZOdGlUS1FEWGpUXzZzSUFjMWJMTGh0T1I2ZjVhWl83ZzRXRDRYZjNKbTYxSkJ5YXVIZEhqT1Zua044OEdQTTAwcjVYeGpid255QTRQR3RwWWhsWXF1TUtMM1N6VXFkS1BVR3FMM3o2Y0hoVmpjMXdha1VrRUd4Q2pMcmtySEcwYUVIdVktT1XSAfYBQVVfeXFMT2RFN3hPYW42YlpBaDlldUFhZDZobFBDTXdUREhJeFFZR1oweDl4Zm1raDV3a3JUWFJ0c1U0Z1dNWF9uYzBMWWFON29yU0g1V2JfZzg0WnhmNTl1SG1KaHRLSW5XWEREMjJidFFUaU9NS29ja21QSWVxOWJYN0xrT1h1d0k2N2hvOXAyamN1VWRyTWhwZWdjX2hXcE91QWMtX0xCTi1EM0cwS3J5NTU1VnhKb05jQ21VWW5MVjB0cVhEWkhrcmtMeFE0VHowUzRkWUN5M3BRd1JBejg3d1FCclM1VldSNm1lUzlhOW9kSS1LeVdiemxR?oc=5",
       "domain": "www.infobae.com",
@@ -224,31 +252,19 @@
       "discoveredBy": "Google News RSS"
     },
     {
-      "title": "Estados Unidos inicia su participación en la Copa Mundial de la FIFA 2026 frente a Paraguay - Concacaf | Official Website",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaHhZZWFVTjJ1ZkFGalpXR2dSc1lNeXR1Tndzdk16UHhrMG85OXlMWTF1cGJqSHAyc0hpM0xZbFBWSk9SYS03TnIxQXJiallGTEI3VmRCVUNENlBiYkJhdnNYRUxCN0dKOVl1ZkpsaDlxbXpJbElzb0VIdTcydExRR1JKaGE1M2xLeDZoaXgtSUIybkdOUXhOOVJHamp5SkVhMkl1VTJWcVBVanlhSnhGSDc5QUJTSGw0Z0JuN2x3MTR0cFB0cnFqM0duOXlBMUVySmFYZUNpbzhnSTQyZzNKLUNB?oc=5",
-      "domain": "es.concacaf.com",
+      "title": "Jarell Quansah suspendido por dos partidos tras ser expulsado ante México - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSU1xVEE0QkFRQWVnYWo1RVRsNHlLNEQ0YVRNY0xJQXg3QVhHcFg2RVBJSW1XVHZobUlTRUhZWW55WWpITk9CZU1hU3lwY1RRUVpSanUzcm5vUTlqb0NrcXNIWGl6cnlOMFNSUXY4Y3UyYng5T0xmaGt1OGcteFFBb0hUSDJnRkpiZF9faVd6ZzNzczRZWW5UZnBTVFNWS2NDel9ad1dCVEN6THZxX25rNVNLSFpaZDNKeERtSlR1bWVhVUY0MDhDenFHdWpsdWsz0gHrAUFVX3lxTE5xcTZDRHRDMGVyU1VYc1ZaY0dFa2gxcEdnQ0xBeE9sc1lpYWlwSmRhOUxTRnBOVjVnNllSa0ZqV1EtdG9GTHpJak5LMmJhNGxKeVJOcnNqRVhlbmlMZ0lrZmljekxlNzJZM3VacjFWTTZlOVZta2RRdzVRdk5jeDUxaGZ4YVl3OGpHT2FkODRLbWludlBibGtvLWtEVG1hRzZHbmRGRVJiUTFMa2kydGFyS3Y5clBnN3ZOYlRPNlZPUHdiV2lZVEZSWWVhTHAwQ3BISzNNU201RXN0NDlTcVFKVnlFeC1RM0l5QzA?oc=5",
+      "domain": "www.infobae.com",
       "language": "Spanish",
       "sourceCountry": "",
-      "seenDate": "Thu, 11 Jun 2026 07:00:00 GMT",
+      "seenDate": "Thu, 09 Jul 2026 07:00:00 GMT",
       "image": "",
       "matchedTeams": [
-        "USA"
+        "Mexico"
       ],
-      "tags": [],
-      "discoveredBy": "Google News RSS"
-    },
-    {
-      "title": "Ecuador - Concacaf | Official Website",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16bS1DWjdUVi1iOEJwanNMdW9tV3Vpamx4VzRsMWpyR3JhRkgtd2c2VUp5YVktclJNRDM3cWR5U1J1U2FNbWhfd2JfNWJ4TnVIQ1lhejdDZXlTS0FqY2NraUhqSnIwa2FhSlBINzdvRzVCODg?oc=5",
-      "domain": "es.concacaf.com",
-      "language": "Spanish",
-      "sourceCountry": "",
-      "seenDate": "Thu, 02 Jul 2026 18:56:53 GMT",
-      "image": "",
-      "matchedTeams": [
-        "Ecuador"
+      "tags": [
+        "sanción"
       ],
-      "tags": [],
       "discoveredBy": "Google News RSS"
     },
     {
@@ -279,68 +295,10 @@
       ],
       "tags": [],
       "discoveredBy": "Google News RSS"
-    },
-    {
-      "title": "Mexico Vs Ecuador | FIFA World Cup - Concacaf | Official Website",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVDQ4LWtCQUlzR1I1VGoyeV9vOGNpSDJvcjFWeTNLN1JfX2pGUlVEMmJXSnhBci1KbVl0NFc1QzQ4TFdsZ3dMYUc5VG00V2xhTTc5RHNDZ195MF9mWFpNRUE5UzB5Vk5MdXM5QS1OcVRWM01BcThVdXY3WHZ6RWttRXk5NENQM2VSRnVXb0ZrMzFnZjRNV2hDLVUwSWNyRkw3VWJ6YlZBS2xfUmRYcnNB?oc=5",
-      "domain": "es.concacaf.com",
-      "language": "Spanish",
-      "sourceCountry": "",
-      "seenDate": "Sun, 28 Jun 2026 00:10:20 GMT",
-      "image": "",
-      "matchedTeams": [
-        "Mexico",
-        "Ecuador"
-      ],
-      "tags": [],
-      "discoveredBy": "Google News RSS"
     }
   ],
   "matches": {
     "ce017bea1a26252278053ce759e2416b": [
-      {
-        "title": "Norway vs. Latvia (FIFA World Cup Qualifier) - ESPN Deportes",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVU5GRm1yZlZJckJDamNtYjkyZWZDeEw1eTljR3hkQTEtN2x0a2xGUmRlWFhJN1VLcnZtZkZHZElSdUFoaVJfWVZIZ0g0cHNHS1pMSW5pbG9QaVF4NlpmMHVfdEVsZlVfVUlFd1lGQS0yeV9RRlNIbXpTVTdta2VSb3ZrbS1oT0IxbEdv?oc=5",
-        "domain": "espndeportes.espn.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Sun, 06 Dec 2026 04:41:02 GMT",
-        "image": "",
-        "matchedTeams": [
-          "Norway"
-        ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "Norway Vs France | FIFA World Cup - Concacaf | Official Website",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa1p3VUx3ZUNOUGREdmhKX3pTaTJYY1J5YXpvYmZVSkpRVThCQUNaVlJyVGF2VmtqNVVqeW5oYWJuVHNiR25RV0dRZlNMcEFtNUdkYTVfVWJSRU9Id0ZJWEJSWkw4c3JuaVh0cXdxYnh3N2U5ZlRaeXEtX01vWUVEeFJ6MXJCakZpeXZMeU9OY2tOczVfVGNsak4tMnRnWmR3blVSdzg0QzNMSzRaZjlJaHB3bmIwdDJtczZUMkF3QQ?oc=5",
-        "domain": "es.concacaf.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Mon, 29 Jun 2026 18:29:40 GMT",
-        "image": "",
-        "matchedTeams": [
-          "Norway",
-          "France"
-        ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "Estadio Banorte pide otros 500 millones de pesos para terminar su remodelación rumbo al Mundial 2026 - Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUGNuLWVrT2VGVHp5MWZYOW9Fd2kwdmtCSElJWDh3bUhvdGZqcFE5YUxOc1FkT3JpZ0JETWZGQ3Q1SVhhaXBwaXV4ZDlqWUpSaFpwNVZ3YTBhYzNCMlVyZGJkRFQwTi1sOHNLOVJ1TDlyZUtXNDM0Um5obksxSnE1Y1J6ZzFQcnB2ZWpmelZVRVV2OG1PNXJpNTh0ZmlrUUNCVUgwQ0ZTcVB6SW84bGExM2VXalAwZnBqMmREVW1mMW9zWnhwOHJhdlV2OW9rWU9QaFdEeU9PdWNJa2RLZWtFWW1HVTJwMnfSAYICQVVfeXFMUGM3M3MyblJuTkI4T0ttSUhoYTdxcllfMG9RdEwydHhiYWJPa3VkZ255QWdFZW9kTDhMa2J1aEJzd0YxUTdvR0xqN2RVQXJCYXgycHBhdnoyMEYzLUh6M0o1R0M4WFFaemYyUENtUV80RGVpbXZPYW1qanpOSlN2S1pMeExfUnRlSTI3OWt0VGpMMWxaRXFVZjZRYUFqXzIySkFQT0RfODY1SHZILXJYdjhDTGxIS3lycnFRUkhLREVTcjVya3hIVG9lVmZxbEtib1pkeVNRb1lHN05zSnJXSHhJaUZnN2RvY25kRzNPSmh1SENhRjc5ZVV4LVRJMVV6NGZn?oc=5",
-        "domain": "www.infobae.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 09 Dec 2026 16:26:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
-        ],
-        "discoveredBy": "Google News RSS"
-      },
       {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
@@ -378,6 +336,49 @@
         "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
         "image": "",
         "matchedTeams": [],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "En qué lugar quedó posicionado México tras quedar eliminado del Mundial 2026 - Infobae",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaXljX0d5d25leF8xRE1qUkpXaG8wYWNLa2ZOQURNQmxEOG00VFdCVUwtY0x5QWxMU21OcDF3THRia1ZtZnhlN25ocVpmWGxicXlZaVV6UzdocjVMdC10WktrZkt0WHZLTHh3WUpnbFhQVmR5OXk4ZklwMXVTTkNuQTZRVXJ5akRUN2p1WW51OHJzOU1UMFVHSWlNMldqWERucXY2MmE5T29vUTg5NjBrUWVOMFVzZ3IyQTBpcHhXT1pIQThZaTQ00gHiAUFVX3lxTE9RaDNqU1kxYkZMTVNIWnQ1RlJ1bThsb1Yxc1JZRExNYXd5aTgtRTFEdzA3enhINGxoM1NBOHVSUHBIeXpReTF1YzczejBLSVVoc0ZxUW8yUmpXenRnQW4yXzBFYXEwbTRSeERCZjY3OTczYUJyZXNJWWU0eVZYRnlXTS1qNWlvaVphVTg5RVAxYVhwZ3pYYTdyUkFsRkJCUUpjb1E2MW91MmFpVy1CRUloWFNlbXFqT2xCblBJZGNkZWRpdFVtVE5kM2szSGgyakYtaXNDeTFYa1F4M1RPQ0F4WkE?oc=5",
+        "domain": "www.infobae.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico"
+        ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Por el pase a cuartos de final del Mundial 2026: cuándo, a qué hora y dónde jugará México e Inglaterra - Infobae",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZVQ4dVFiem95ODJjSkktS3Z2a1BZWXpTT2l6NWpIaE41ZGUycE5VVmRDNTBEMFhHbHBramc1NndHMl9yMVlVTW5uc3YwZFZkVjNibGdpLWRxam9aUDhsY1pjTFdVTVc4X1lFU3FveG9xZHJYRElhZktMb2k3Snc0YzBkbks4OGVBejJQU0lhcy15ckRnTnh3eng0YWRYRU82dzM0RTlqR2dfZUVxVmfSAcgBQVVfeXFMTzN0cjRwc3NzQnV0YkU1MW1ya0FDelUtUzNvSk54ZjJwb3pfY2FscEpLcS1IV2hoT3RwSXk5N2FMVkZMdzJDN3pZRHcwcEVPc0xmSXNvd1pCZkNQX1k4eVc5UkhtRHFrOFV4UGhZXzVqNnpNcS1aOUJQa3RBT0VidC1va2JjSW9OQjN6Tmh5NWhpc1lBbG5XbTBpejd3d2l1OFpzd1pyT2FLYjdycDdReUdGZUZRLUc1U1g1dWRXSDNBWkhfODUtSDk?oc=5",
+        "domain": "www.infobae.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 01 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico",
+          "England"
+        ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Contra quién juega México en octavos de final del Mundial 2026: rival, fecha, hora y sede - Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeFlZS3dQSTE0Vy1fQnlMSU53bE5CVzJScEV6RklrWjBoeU1WZDlsUmZoV2Fab1VPODNLbEtlMmx0RHpfUFhiOVpFTTNEX3JhN1BFMEY4dW9xNmRkT0plN0lQLTNQUmZGaTBjRVFubmNxSGVfclBvMGNudVRxeS1IZVBiS2tsdVdacFZncEFzbHNRV2RUclBnWUtzd01vMjVSNTNtTXNqOWNkOC1mWmpUaGs2WHZ3bVB3OWhkbVB4WXFjWFNhMVRENQ?oc=5",
+        "domain": "www.si.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 01 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico"
+        ],
         "tags": [],
         "discoveredBy": "Google News RSS"
       }
@@ -398,35 +399,6 @@
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "Norway Vs France | FIFA World Cup - Concacaf | Official Website",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa1p3VUx3ZUNOUGREdmhKX3pTaTJYY1J5YXpvYmZVSkpRVThCQUNaVlJyVGF2VmtqNVVqeW5oYWJuVHNiR25RV0dRZlNMcEFtNUdkYTVfVWJSRU9Id0ZJWEJSWkw4c3JuaVh0cXdxYnh3N2U5ZlRaeXEtX01vWUVEeFJ6MXJCakZpeXZMeU9OY2tOczVfVGNsak4tMnRnWmR3blVSdzg0QzNMSzRaZjlJaHB3bmIwdDJtczZUMkF3QQ?oc=5",
-        "domain": "es.concacaf.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Mon, 29 Jun 2026 18:29:40 GMT",
-        "image": "",
-        "matchedTeams": [
-          "Norway",
-          "France"
-        ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "Estadio Banorte pide otros 500 millones de pesos para terminar su remodelación rumbo al Mundial 2026 - Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUGNuLWVrT2VGVHp5MWZYOW9Fd2kwdmtCSElJWDh3bUhvdGZqcFE5YUxOc1FkT3JpZ0JETWZGQ3Q1SVhhaXBwaXV4ZDlqWUpSaFpwNVZ3YTBhYzNCMlVyZGJkRFQwTi1sOHNLOVJ1TDlyZUtXNDM0Um5obksxSnE1Y1J6ZzFQcnB2ZWpmelZVRVV2OG1PNXJpNTh0ZmlrUUNCVUgwQ0ZTcVB6SW84bGExM2VXalAwZnBqMmREVW1mMW9zWnhwOHJhdlV2OW9rWU9QaFdEeU9PdWNJa2RLZWtFWW1HVTJwMnfSAYICQVVfeXFMUGM3M3MyblJuTkI4T0ttSUhoYTdxcllfMG9RdEwydHhiYWJPa3VkZ255QWdFZW9kTDhMa2J1aEJzd0YxUTdvR0xqN2RVQXJCYXgycHBhdnoyMEYzLUh6M0o1R0M4WFFaemYyUENtUV80RGVpbXZPYW1qanpOSlN2S1pMeExfUnRlSTI3OWt0VGpMMWxaRXFVZjZRYUFqXzIySkFQT0RfODY1SHZILXJYdjhDTGxIS3lycnFRUkhLREVTcjVya3hIVG9lVmZxbEtib1pkeVNRb1lHN05zSnJXSHhJaUZnN2RvY25kRzNPSmh1SENhRjc5ZVV4LVRJMVV6NGZn?oc=5",
-        "domain": "www.infobae.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 09 Dec 2026 16:26:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
-        ],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -463,6 +435,35 @@
         "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
         "image": "",
         "matchedTeams": [],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "En qué lugar quedó posicionado México tras quedar eliminado del Mundial 2026 - Infobae",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaXljX0d5d25leF8xRE1qUkpXaG8wYWNLa2ZOQURNQmxEOG00VFdCVUwtY0x5QWxMU21OcDF3THRia1ZtZnhlN25ocVpmWGxicXlZaVV6UzdocjVMdC10WktrZkt0WHZLTHh3WUpnbFhQVmR5OXk4ZklwMXVTTkNuQTZRVXJ5akRUN2p1WW51OHJzOU1UMFVHSWlNMldqWERucXY2MmE5T29vUTg5NjBrUWVOMFVzZ3IyQTBpcHhXT1pIQThZaTQ00gHiAUFVX3lxTE9RaDNqU1kxYkZMTVNIWnQ1RlJ1bThsb1Yxc1JZRExNYXd5aTgtRTFEdzA3enhINGxoM1NBOHVSUHBIeXpReTF1YzczejBLSVVoc0ZxUW8yUmpXenRnQW4yXzBFYXEwbTRSeERCZjY3OTczYUJyZXNJWWU0eVZYRnlXTS1qNWlvaVphVTg5RVAxYVhwZ3pYYTdyUkFsRkJCUUpjb1E2MW91MmFpVy1CRUloWFNlbXFqT2xCblBJZGNkZWRpdFVtVE5kM2szSGgyakYtaXNDeTFYa1F4M1RPQ0F4WkE?oc=5",
+        "domain": "www.infobae.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico"
+        ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Por el pase a cuartos de final del Mundial 2026: cuándo, a qué hora y dónde jugará México e Inglaterra - Infobae",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZVQ4dVFiem95ODJjSkktS3Z2a1BZWXpTT2l6NWpIaE41ZGUycE5VVmRDNTBEMFhHbHBramc1NndHMl9yMVlVTW5uc3YwZFZkVjNibGdpLWRxam9aUDhsY1pjTFdVTVc4X1lFU3FveG9xZHJYRElhZktMb2k3Snc0YzBkbks4OGVBejJQU0lhcy15ckRnTnh3eng0YWRYRU82dzM0RTlqR2dfZUVxVmfSAcgBQVVfeXFMTzN0cjRwc3NzQnV0YkU1MW1ya0FDelUtUzNvSk54ZjJwb3pfY2FscEpLcS1IV2hoT3RwSXk5N2FMVkZMdzJDN3pZRHcwcEVPc0xmSXNvd1pCZkNQX1k4eVc5UkhtRHFrOFV4UGhZXzVqNnpNcS1aOUJQa3RBT0VidC1va2JjSW9OQjN6Tmh5NWhpc1lBbG5XbTBpejd3d2l1OFpzd1pyT2FLYjdycDdReUdGZUZRLUc1U1g1dWRXSDNBWkhfODUtSDk?oc=5",
+        "domain": "www.infobae.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 01 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico",
+          "England"
+        ],
         "tags": [],
         "discoveredBy": "Google News RSS"
       }
@@ -514,6 +515,21 @@
         "discoveredBy": "Google News RSS"
       },
       {
+        "title": "Con la mejor fase de grupos de su historia, México abre los dieciseisavos de final ante Ecuador en la FIFA World Cup 2026 - El Informador",
+        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNbFRhLUdoR2ZodTF4NXBYczJxTlZIaGphV252M3pZOVpPYmlSQTItNjJuYU1vSEpDSWhCd2tna2NoaGNQX19namtpcjJYT0xIak9DeFFJVzhUOHRWVTlsYTN5a216a1hMTjBkc2VSV1h3dVRDeDB2SUdFdGd6SEpKUzBWa2FVYVRHWXJYVmhSbWZIcDJfdTJKZmFvMFJld0JtcXJ4N2VNVjRNTTNsSUlkTlBXNjQ0VjdPRGJpSlBZOUo0MkduQ3ZTaXdOVG5aSmo1RlBkRGs1QkRBMFpuMDBNLWFxdFJtNjZlQlIzQ2lBT2lOcEFjd1dqWVlGOVYzUzBZamFtetIBigJBVV95cUxNV0F6dloyWUJvY0pZNmdTel9DUkxZS3lsRmZqQnJnVjRDTzJfZzR5NXpMdnN3WXN4TXBwMjN6S0VIcmk2VVBaUXlUVHA1RENxMzZ0Snpva3ZMelpPbllWdVdoNDJoWVRUZmxXa2VUYkg5VXFvdUtYeEM1SW5WMVNfSDExdmxOMThlTUgxckxmTlF3LTZkenNHQnpaaHhZeURZVDNqOGdzckxZZVBLVFNEQ05aa2Rja0Y3RXFwa1B6UWt5NVdMWUV5U0hOZUlGWEtpY010OEhfSnR2RjBMZHFPYW5ndnZlWW1wS1ZXajcxck1qRVVGMkxYandqNFVwOE9pVV9wYWdKWjUxQQ?oc=5",
+        "domain": "www.informador.mx",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Mon, 29 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico",
+          "Ecuador"
+        ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "México mantiene su racha triunfal ante Ecuador y avanza a los octavos de final - Concacaf | Official Website",
         "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX2NIQmpqdGNKZ3ZyWDN2a2JMaURJTEY4TXpXMDY5ZW1WbVFOSDhTYTl5UzJZUGtUY1poQUZqU3JzaWt5R2NYRV85RWJjR1lXdTY0V1htem9YUno2YXREVThTYVBnVG12WUh0a2x4ZHdNTDlEblI1eFlzZjYtNVNmYXJpLWR1RFVrX1BZVUljYVlTSGtaUFJiamFDakNHOTN4aU5EUlNTNlJTcUxDSV96WnpaV3NRZ0lIcnp0RV9wSlNwRVVqQXk5N3JOOVRtallL?oc=5",
         "domain": "es.concacaf.com",
@@ -535,21 +551,6 @@
         "language": "Spanish",
         "sourceCountry": "",
         "seenDate": "Tue, 30 Jun 2026 07:00:00 GMT",
-        "image": "",
-        "matchedTeams": [
-          "Mexico",
-          "Ecuador"
-        ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "México enfrenta a Ecuador en la Ronda de 32 - Concacaf | Official Website",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQm44V281Q2gzdmltWmVhQWNXT2ZBaEVjNzZ5UlNWYkdNSTBZU0p2VjV3eGdrTGQ3ZzBxRGM5eTFnSU1pYXJtV3BDVmVNcFBTNkVRdnFENjVsZnF1TjZBTkpwVkNPR2l0bDJWWnZ2Z2V3X0NBbGZCZEpWNUxsYllqVWNWbkZWWWIzam82RXJGRWFsVDdtcENLUVYyWWEwSWlQX3c?oc=5",
-        "domain": "es.concacaf.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Mon, 29 Jun 2026 07:00:00 GMT",
         "image": "",
         "matchedTeams": [
           "Mexico",
@@ -621,6 +622,21 @@
         "discoveredBy": "Google News RSS"
       },
       {
+        "title": "Esta es la canción que sonará en el Estadio Ciudad de México si Inglaterra elimina a México en el Mundial 2026 - Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPaVF0WVExNzU0RlBsVzM1NHNiZ0Y5ODgyUGwzOGJXNFF6SFZRblVOc3ZDeHVabGVWeGMzUHdXODBKaFBCbUVSZHpKckhGX1RjcHFTZlFiUHFPa3dUTW1IYWRBLTQyZ3JGdy05enZ0U3ZLU0duT3NFdTVrQUJ0eFFaUGpZWFRWS29qN1ppVEVKZ01Lc0lGLTVZN0J1Ulo1Q1ZUN0dDYndKMlRrOERpQXNDRVhZVkJYOXpuQUh1N0dSUkxBVTNib2NGcWRnbmhyNVlvUS1abUd4enR5M0Ffc2tJMGpQQnlPeTVtS0FnVnhxZUg1dDJ30gGPAkFVX3lxTE1RV1FLcWRQbTFOcWRyaS1vZFMzSXBwNE1wbDZwd3JoLWpiRUkwRURBMHRySVFxMkhDZnU5RFRBTHRMYThIZnRJc3h4MHB2WFcyeDJlVFNJZUpLck1XUk43VTIzUGRiQVkyd1g3VTY1bnAyV2pVWkYzMU00Y08tNkxyc2RaOE1rY2dCYVhjRmlXQXk1QlFDX1Q3dl95MVdNd19lYUJPSWpzVFRoRnVRcEwtTU5ickZNc29CUm1idFdWcE9oN1dQZENGcWFHVFQxUUpaUUtJYlowR1ZZRGZ0TWY3V19KTWhwem42b05xTlZVMEVwakNQX2VaUmZEYjh0aDFjVlNjVkFPT1lUaUdnaU0?oc=5",
+        "domain": "www.infobae.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Sat, 04 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico",
+          "England"
+        ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "El camino de Inglaterra hacia la final del Mundial: semifinal contra Argentina, información sobre la sede, la lucha por la Bota de Oro y más - Goal.com",
         "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPeWthV3JuNEF1aXppZC14bmNlVXg5TUZSUmdLZ3lMS2xuM1pfckx1U2RrNDFfZm9vV005ckE1RktHd3loaGZsZnlCLWstMWdWaE13Rm05U3ViNlJkcWFoMFB6NUtrTUJnSDF6Y2NIdThCY0xuYmZ0eDRMZXg5SUpXMVJmeUpQR2JtTW5uNEl6cHZnZ0dmWEdydjFkRmtmdDhpdFhVQUJRX0hOemtPNHRvdGE2ZlV6a1k1UHJiRnYxTjJ4YUZMcVNWN1I2cF83QTdlX24wbVJPM3B4eDhWa0ZmN25WZHVYQTl0Wk1ZdjdFc0dBM0FoaE9EZk9wZG5iV3p6SDl0WlZiRWhMR2VhNk1uR2dtREMwMjJ2amdvQTBB?oc=5",
         "domain": "www.goal.com",
@@ -629,21 +645,6 @@
         "seenDate": "Mon, 13 Jul 2026 07:00:00 GMT",
         "image": "",
         "matchedTeams": [
-          "England"
-        ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "México termina su camino mundialista ante Inglaterra en los Octavos de Final - Concacaf | Official Website",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUkoyd1JZakZRYnFMd3lKNVNJSUpGaVVZUTJGaU9kVjNSTVJwUG90Tm0yVjh1MkR1SHhKNkVHTEJWcDNVVkZMMXl2ZXR3cF9VQmtNeXZRbi1nWktyRFoxbGdMOENxU2ZJRUxKVXRRaHY0RFJERjlqVGFoZVd5VV9taWF4WU5KN3Vkb2Vvd0xCazFZV2NabVRVQ0Juc2lvX2RMb3NOSnR3NDVFTC1fbWNURGtqdlpwLXgzUTAyWUZGbldWT2k2UDU0ZTBkN1dndw?oc=5",
-        "domain": "es.concacaf.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Mon, 06 Jul 2026 07:00:00 GMT",
-        "image": "",
-        "matchedTeams": [
-          "Mexico",
           "England"
         ],
         "tags": [],
@@ -682,6 +683,20 @@
         "discoveredBy": "Google News RSS"
       },
       {
+        "title": "Bélgica recurrirá la decisión de la FIFA sobre Folarin Balogun, y la RBFA, indignada, emite un comunicado sobre la impactante decisión de la tarjeta roja - Goal.com",
+        "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNWnc1VGJobjIxc1lTZUVQRlNnWHhzTzgtd3U5bTkxYUlxdWotVVBMMzNKU2xXekxPOWk0dzRwLUo5Z0hoN20tWUg2b0Y0UF9XU0E4Z3R0NlI5cF9Mb195dTlnd2kzTmg3bnBaVEdOSGI5Rzk5ajhvVGpUN2pFUEFwODY0LThXN0dJN2hhbTRJMG5ISlFFeFNoQWtsMnRjamRyZWVpVUFqWjJYeUkwLVRBTElRdGd1UmlZMDhrQlNyRkxuaTVCV3dwazUzd2ZsSEF3VWc4enp3Y1VFNFB0TE1PeDZSb0dWQmlRcGhfQlpHSUV3eGR4dElMMDRsNF9pZ2c2TWQ0MUZnZnVPRWlrbFJmbHlMU0J2a05GQkN5dnRscUdYNU9PR3FVZzJJZm5YbkU?oc=5",
+        "domain": "www.goal.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Tue, 07 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Belgium"
+        ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "\"2018 FIFA World Cup Russia\" Group G: Belgium vs. Panama (Episodio de TV 2018) - Blas Pérez como Self - Panama - IMDb",
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSmE3LWtWUmVoWmJRV1ZNSTlIR1N1Z0h1UFhKcUJTaUZRUnJkckUxWUNWWndaMzBPT2NTZ1JxaXZoZ1dTUm9ldUFsN3pQSUhMY1lHT3EyaHJGYjFNWVhHeGJMR2tNN0I0OTNZQ2tpa1pndGs3bktPVW5iSlRIOUV6RTBOSDd5UlMzY3I0?oc=5",
         "domain": "www.imdb.com",
@@ -711,31 +726,17 @@
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "Ver Bélgica - Turquía Online en Directo | DAZN MX - DAZN",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSks5ckIzVkM5eEFxWHpBeWo3X0JBX2I5Qmc5YzFpRU5hdnZFZ1VpOWRRdVJDREFGREpUUXNMYW5RT19oak84NTJOVURKXzlMMlpqdWF3cEUtSVRzYjR1SHFuU0hNNzc2YzUzWHFUczlkS3FnUW1hOVJ1MzVCRE91aEIzNnViMm1qQUdPWGh3?oc=5",
-        "domain": "www.dazn.com",
+        "title": "Una cifra impactante para el protagonista del incidente de Trump frente a Bélgica - Goal.com",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWS1QUmdCTmZ5M0tyanVHQzE0dy1yZXJqQVNucVZ6al82eEhDQ1FxOEx6QmVORU1fMkFielVtWGxBWTVFRzlUVUFSSGRhWk5oQ2twalNEczFTWHJydVprM0tUSzJhR3EyLUtNZFA3OWJWZHlMX1hBZUhUU2t0ZUZYbV9ucEdYQXc2dzhLUmlZRWlUandDVnBkSXB2cVMwaE9jNExTTXZsQTJVQUpfSzM0VERmUmVMMjdXNmxPRTUxdW83OTZ1MWdranNOYjN2ZlBpN1FB?oc=5",
+        "domain": "www.goal.com",
         "language": "Spanish",
         "sourceCountry": "",
-        "seenDate": "Fri, 04 Sep 2026 07:00:00 GMT",
+        "seenDate": "Tue, 07 Jul 2026 07:00:00 GMT",
         "image": "",
         "matchedTeams": [
           "Belgium"
         ],
         "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "Estadio Banorte pide otros 500 millones de pesos para terminar su remodelación rumbo al Mundial 2026 - Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUGNuLWVrT2VGVHp5MWZYOW9Fd2kwdmtCSElJWDh3bUhvdGZqcFE5YUxOc1FkT3JpZ0JETWZGQ3Q1SVhhaXBwaXV4ZDlqWUpSaFpwNVZ3YTBhYzNCMlVyZGJkRFQwTi1sOHNLOVJ1TDlyZUtXNDM0Um5obksxSnE1Y1J6ZzFQcnB2ZWpmelZVRVV2OG1PNXJpNTh0ZmlrUUNCVUgwQ0ZTcVB6SW84bGExM2VXalAwZnBqMmREVW1mMW9zWnhwOHJhdlV2OW9rWU9QaFdEeU9PdWNJa2RLZWtFWW1HVTJwMnfSAYICQVVfeXFMUGM3M3MyblJuTkI4T0ttSUhoYTdxcllfMG9RdEwydHhiYWJPa3VkZ255QWdFZW9kTDhMa2J1aEJzd0YxUTdvR0xqN2RVQXJCYXgycHBhdnoyMEYzLUh6M0o1R0M4WFFaemYyUENtUV80RGVpbXZPYW1qanpOSlN2S1pMeExfUnRlSTI3OWt0VGpMMWxaRXFVZjZRYUFqXzIySkFQT0RfODY1SHZILXJYdjhDTGxIS3lycnFRUkhLREVTcjVya3hIVG9lVmZxbEtib1pkeVNRb1lHN05zSnJXSHhJaUZnN2RvY25kRzNPSmh1SENhRjc5ZVV4LVRJMVV6NGZn?oc=5",
-        "domain": "www.infobae.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 09 Dec 2026 16:26:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
-        ],
         "discoveredBy": "Google News RSS"
       }
     ],
@@ -750,20 +751,6 @@
         "image": "",
         "matchedTeams": [
           "Belgium",
-          "USA"
-        ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "Estados Unidos inicia su participación en la Copa Mundial de la FIFA 2026 frente a Paraguay - Concacaf | Official Website",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaHhZZWFVTjJ1ZkFGalpXR2dSc1lNeXR1Tndzdk16UHhrMG85OXlMWTF1cGJqSHAyc0hpM0xZbFBWSk9SYS03TnIxQXJiallGTEI3VmRCVUNENlBiYkJhdnNYRUxCN0dKOVl1ZkpsaDlxbXpJbElzb0VIdTcydExRR1JKaGE1M2xLeDZoaXgtSUIybkdOUXhOOVJHamp5SkVhMkl1VTJWcVBVanlhSnhGSDc5QUJTSGw0Z0JuN2x3MTR0cFB0cnFqM0duOXlBMUVySmFYZUNpbzhnSTQyZzNKLUNB?oc=5",
-        "domain": "es.concacaf.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Thu, 11 Jun 2026 07:00:00 GMT",
-        "image": "",
-        "matchedTeams": [
           "USA"
         ],
         "tags": [],
@@ -800,6 +787,20 @@
         "discoveredBy": "Google News RSS"
       },
       {
+        "title": "Estados Unidos recibe a Bosnia y Herzegovina en la Ronda de 32 - Concacaf | Official Website",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM0dzamNFa0ZGRG9ITHI3dnhzcURySFlYaXdsVlZhWmdJMmxRTFJQSjVhUF9fRThVWjE3ZHNmNE16c1Z2TU9QVTFDaWpIOTBxcVNKTHNUWUtkR1FhZUQ0aktqUURUb1hNRXZsSzJwd1Q3NzJIWFVJenQ4OXpydGZfYTRjRW84Y1N5QTdxMUROVENwU1oxNDdzSFA0Snd4N3JUX2sxYW5lTnNnVnBMMnZFd1dZTkJMdTI0bnk4?oc=5",
+        "domain": "es.concacaf.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Tue, 30 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "USA"
+        ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "Estados Unidos derrota a Bosnia y Herzegovina y avanza a los Octavos de Final - Concacaf | Official Website",
         "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTWdTS05WTWFKczJBOTRLeC0wUlRnVFZlTXVDSF8tM19GRWpoTnE5ajlPdEVsM0d3dFFfZXQ5MnRvUDJvOWZKdWMzajk0dy1YcXdaRHdLazBGNlM2T2hja2Zwajk5YmlWc2NGZ3FVNm9HbS1pS19jeTBEeDc5ZDdMcUhtTkx5MUlhb2FRMnJPN0RhZEpCOC1nYmo0TUNiOXlFMXJnRWMwRWdHcmlfekEtQ2NjOTQ3QzR1bXlWQWdNWk5SQ0VDVnExaVhycXk0YjQ?oc=5",
         "domain": "es.concacaf.com",
@@ -830,20 +831,6 @@
     ],
     "a518ac20df8f5c732b881e213ae0c230": [
       {
-        "title": "Estadio Banorte pide otros 500 millones de pesos para terminar su remodelación rumbo al Mundial 2026 - Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUGNuLWVrT2VGVHp5MWZYOW9Fd2kwdmtCSElJWDh3bUhvdGZqcFE5YUxOc1FkT3JpZ0JETWZGQ3Q1SVhhaXBwaXV4ZDlqWUpSaFpwNVZ3YTBhYzNCMlVyZGJkRFQwTi1sOHNLOVJ1TDlyZUtXNDM0Um5obksxSnE1Y1J6ZzFQcnB2ZWpmelZVRVV2OG1PNXJpNTh0ZmlrUUNCVUgwQ0ZTcVB6SW84bGExM2VXalAwZnBqMmREVW1mMW9zWnhwOHJhdlV2OW9rWU9QaFdEeU9PdWNJa2RLZWtFWW1HVTJwMnfSAYICQVVfeXFMUGM3M3MyblJuTkI4T0ttSUhoYTdxcllfMG9RdEwydHhiYWJPa3VkZ255QWdFZW9kTDhMa2J1aEJzd0YxUTdvR0xqN2RVQXJCYXgycHBhdnoyMEYzLUh6M0o1R0M4WFFaemYyUENtUV80RGVpbXZPYW1qanpOSlN2S1pMeExfUnRlSTI3OWt0VGpMMWxaRXFVZjZRYUFqXzIySkFQT0RfODY1SHZILXJYdjhDTGxIS3lycnFRUkhLREVTcjVya3hIVG9lVmZxbEtib1pkeVNRb1lHN05zSnJXSHhJaUZnN2RvY25kRzNPSmh1SENhRjc5ZVV4LVRJMVV6NGZn?oc=5",
-        "domain": "www.infobae.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 09 Dec 2026 16:26:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
-        ],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -908,6 +895,20 @@
         "matchedTeams": [
           "Mexico",
           "England"
+        ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Contra quién juega México en octavos de final del Mundial 2026: rival, fecha, hora y sede - Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeFlZS3dQSTE0Vy1fQnlMSU53bE5CVzJScEV6RklrWjBoeU1WZDlsUmZoV2Fab1VPODNLbEtlMmx0RHpfUFhiOVpFTTNEX3JhN1BFMEY4dW9xNmRkT0plN0lQLTNQUmZGaTBjRVFubmNxSGVfclBvMGNudVRxeS1IZVBiS2tsdVdacFZncEFzbHNRV2RUclBnWUtzd01vMjVSNTNtTXNqOWNkOC1mWmpUaGs2WHZ3bVB3OWhkbVB4WXFjWFNhMVRENQ?oc=5",
+        "domain": "www.si.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 01 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico"
         ],
         "tags": [],
         "discoveredBy": "Google News RSS"
@@ -915,20 +916,6 @@
     ],
     "852b4baf0be4b9eef2a30596a8d39249": [
       {
-        "title": "Estadio Banorte pide otros 500 millones de pesos para terminar su remodelación rumbo al Mundial 2026 - Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUGNuLWVrT2VGVHp5MWZYOW9Fd2kwdmtCSElJWDh3bUhvdGZqcFE5YUxOc1FkT3JpZ0JETWZGQ3Q1SVhhaXBwaXV4ZDlqWUpSaFpwNVZ3YTBhYzNCMlVyZGJkRFQwTi1sOHNLOVJ1TDlyZUtXNDM0Um5obksxSnE1Y1J6ZzFQcnB2ZWpmelZVRVV2OG1PNXJpNTh0ZmlrUUNCVUgwQ0ZTcVB6SW84bGExM2VXalAwZnBqMmREVW1mMW9zWnhwOHJhdlV2OW9rWU9QaFdEeU9PdWNJa2RLZWtFWW1HVTJwMnfSAYICQVVfeXFMUGM3M3MyblJuTkI4T0ttSUhoYTdxcllfMG9RdEwydHhiYWJPa3VkZ255QWdFZW9kTDhMa2J1aEJzd0YxUTdvR0xqN2RVQXJCYXgycHBhdnoyMEYzLUh6M0o1R0M4WFFaemYyUENtUV80RGVpbXZPYW1qanpOSlN2S1pMeExfUnRlSTI3OWt0VGpMMWxaRXFVZjZRYUFqXzIySkFQT0RfODY1SHZILXJYdjhDTGxIS3lycnFRUkhLREVTcjVya3hIVG9lVmZxbEtib1pkeVNRb1lHN05zSnJXSHhJaUZnN2RvY25kRzNPSmh1SENhRjc5ZVV4LVRJMVV6NGZn?oc=5",
-        "domain": "www.infobae.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 09 Dec 2026 16:26:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
-        ],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -993,6 +980,20 @@
         "matchedTeams": [
           "Mexico",
           "England"
+        ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Contra quién juega México en octavos de final del Mundial 2026: rival, fecha, hora y sede - Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeFlZS3dQSTE0Vy1fQnlMSU53bE5CVzJScEV6RklrWjBoeU1WZDlsUmZoV2Fab1VPODNLbEtlMmx0RHpfUFhiOVpFTTNEX3JhN1BFMEY4dW9xNmRkT0plN0lQLTNQUmZGaTBjRVFubmNxSGVfclBvMGNudVRxeS1IZVBiS2tsdVdacFZncEFzbHNRV2RUclBnWUtzd01vMjVSNTNtTXNqOWNkOC1mWmpUaGs2WHZ3bVB3OWhkbVB4WXFjWFNhMVRENQ?oc=5",
+        "domain": "www.si.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 01 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico"
         ],
         "tags": [],
         "discoveredBy": "Google News RSS"
@@ -1000,20 +1001,6 @@
     ],
     "c17fe2e46190d7ab6af01504ff240e82": [
       {
-        "title": "Estadio Banorte pide otros 500 millones de pesos para terminar su remodelación rumbo al Mundial 2026 - Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUGNuLWVrT2VGVHp5MWZYOW9Fd2kwdmtCSElJWDh3bUhvdGZqcFE5YUxOc1FkT3JpZ0JETWZGQ3Q1SVhhaXBwaXV4ZDlqWUpSaFpwNVZ3YTBhYzNCMlVyZGJkRFQwTi1sOHNLOVJ1TDlyZUtXNDM0Um5obksxSnE1Y1J6ZzFQcnB2ZWpmelZVRVV2OG1PNXJpNTh0ZmlrUUNCVUgwQ0ZTcVB6SW84bGExM2VXalAwZnBqMmREVW1mMW9zWnhwOHJhdlV2OW9rWU9QaFdEeU9PdWNJa2RLZWtFWW1HVTJwMnfSAYICQVVfeXFMUGM3M3MyblJuTkI4T0ttSUhoYTdxcllfMG9RdEwydHhiYWJPa3VkZ255QWdFZW9kTDhMa2J1aEJzd0YxUTdvR0xqN2RVQXJCYXgycHBhdnoyMEYzLUh6M0o1R0M4WFFaemYyUENtUV80RGVpbXZPYW1qanpOSlN2S1pMeExfUnRlSTI3OWt0VGpMMWxaRXFVZjZRYUFqXzIySkFQT0RfODY1SHZILXJYdjhDTGxIS3lycnFRUkhLREVTcjVya3hIVG9lVmZxbEtib1pkeVNRb1lHN05zSnJXSHhJaUZnN2RvY25kRzNPSmh1SENhRjc5ZVV4LVRJMVV6NGZn?oc=5",
-        "domain": "www.infobae.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 09 Dec 2026 16:26:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
-        ],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -1078,6 +1065,20 @@
         "matchedTeams": [
           "Mexico",
           "England"
+        ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Contra quién juega México en octavos de final del Mundial 2026: rival, fecha, hora y sede - Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeFlZS3dQSTE0Vy1fQnlMSU53bE5CVzJScEV6RklrWjBoeU1WZDlsUmZoV2Fab1VPODNLbEtlMmx0RHpfUFhiOVpFTTNEX3JhN1BFMEY4dW9xNmRkT0plN0lQLTNQUmZGaTBjRVFubmNxSGVfclBvMGNudVRxeS1IZVBiS2tsdVdacFZncEFzbHNRV2RUclBnWUtzd01vMjVSNTNtTXNqOWNkOC1mWmpUaGs2WHZ3bVB3OWhkbVB4WXFjWFNhMVRENQ?oc=5",
+        "domain": "www.si.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 01 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico"
         ],
         "tags": [],
         "discoveredBy": "Google News RSS"
@@ -1085,20 +1086,6 @@
     ],
     "fb270a3dac2b682c861bd674a5ff4a04": [
       {
-        "title": "Estadio Banorte pide otros 500 millones de pesos para terminar su remodelación rumbo al Mundial 2026 - Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUGNuLWVrT2VGVHp5MWZYOW9Fd2kwdmtCSElJWDh3bUhvdGZqcFE5YUxOc1FkT3JpZ0JETWZGQ3Q1SVhhaXBwaXV4ZDlqWUpSaFpwNVZ3YTBhYzNCMlVyZGJkRFQwTi1sOHNLOVJ1TDlyZUtXNDM0Um5obksxSnE1Y1J6ZzFQcnB2ZWpmelZVRVV2OG1PNXJpNTh0ZmlrUUNCVUgwQ0ZTcVB6SW84bGExM2VXalAwZnBqMmREVW1mMW9zWnhwOHJhdlV2OW9rWU9QaFdEeU9PdWNJa2RLZWtFWW1HVTJwMnfSAYICQVVfeXFMUGM3M3MyblJuTkI4T0ttSUhoYTdxcllfMG9RdEwydHhiYWJPa3VkZ255QWdFZW9kTDhMa2J1aEJzd0YxUTdvR0xqN2RVQXJCYXgycHBhdnoyMEYzLUh6M0o1R0M4WFFaemYyUENtUV80RGVpbXZPYW1qanpOSlN2S1pMeExfUnRlSTI3OWt0VGpMMWxaRXFVZjZRYUFqXzIySkFQT0RfODY1SHZILXJYdjhDTGxIS3lycnFRUkhLREVTcjVya3hIVG9lVmZxbEtib1pkeVNRb1lHN05zSnJXSHhJaUZnN2RvY25kRzNPSmh1SENhRjc5ZVV4LVRJMVV6NGZn?oc=5",
-        "domain": "www.infobae.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 09 Dec 2026 16:26:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
-        ],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -1163,6 +1150,20 @@
         "matchedTeams": [
           "Mexico",
           "England"
+        ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Contra quién juega México en octavos de final del Mundial 2026: rival, fecha, hora y sede - Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeFlZS3dQSTE0Vy1fQnlMSU53bE5CVzJScEV6RklrWjBoeU1WZDlsUmZoV2Fab1VPODNLbEtlMmx0RHpfUFhiOVpFTTNEX3JhN1BFMEY4dW9xNmRkT0plN0lQLTNQUmZGaTBjRVFubmNxSGVfclBvMGNudVRxeS1IZVBiS2tsdVdacFZncEFzbHNRV2RUclBnWUtzd01vMjVSNTNtTXNqOWNkOC1mWmpUaGs2WHZ3bVB3OWhkbVB4WXFjWFNhMVRENQ?oc=5",
+        "domain": "www.si.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 01 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico"
         ],
         "tags": [],
         "discoveredBy": "Google News RSS"
@@ -1170,20 +1171,6 @@
     ],
     "3e161b2448ed76d6b0c0f5bda6fd5bf2": [
       {
-        "title": "Estadio Banorte pide otros 500 millones de pesos para terminar su remodelación rumbo al Mundial 2026 - Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUGNuLWVrT2VGVHp5MWZYOW9Fd2kwdmtCSElJWDh3bUhvdGZqcFE5YUxOc1FkT3JpZ0JETWZGQ3Q1SVhhaXBwaXV4ZDlqWUpSaFpwNVZ3YTBhYzNCMlVyZGJkRFQwTi1sOHNLOVJ1TDlyZUtXNDM0Um5obksxSnE1Y1J6ZzFQcnB2ZWpmelZVRVV2OG1PNXJpNTh0ZmlrUUNCVUgwQ0ZTcVB6SW84bGExM2VXalAwZnBqMmREVW1mMW9zWnhwOHJhdlV2OW9rWU9QaFdEeU9PdWNJa2RLZWtFWW1HVTJwMnfSAYICQVVfeXFMUGM3M3MyblJuTkI4T0ttSUhoYTdxcllfMG9RdEwydHhiYWJPa3VkZ255QWdFZW9kTDhMa2J1aEJzd0YxUTdvR0xqN2RVQXJCYXgycHBhdnoyMEYzLUh6M0o1R0M4WFFaemYyUENtUV80RGVpbXZPYW1qanpOSlN2S1pMeExfUnRlSTI3OWt0VGpMMWxaRXFVZjZRYUFqXzIySkFQT0RfODY1SHZILXJYdjhDTGxIS3lycnFRUkhLREVTcjVya3hIVG9lVmZxbEtib1pkeVNRb1lHN05zSnJXSHhJaUZnN2RvY25kRzNPSmh1SENhRjc5ZVV4LVRJMVV6NGZn?oc=5",
-        "domain": "www.infobae.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 09 Dec 2026 16:26:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
-        ],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -1248,6 +1235,20 @@
         "matchedTeams": [
           "Mexico",
           "England"
+        ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Contra quién juega México en octavos de final del Mundial 2026: rival, fecha, hora y sede - Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeFlZS3dQSTE0Vy1fQnlMSU53bE5CVzJScEV6RklrWjBoeU1WZDlsUmZoV2Fab1VPODNLbEtlMmx0RHpfUFhiOVpFTTNEX3JhN1BFMEY4dW9xNmRkT0plN0lQLTNQUmZGaTBjRVFubmNxSGVfclBvMGNudVRxeS1IZVBiS2tsdVdacFZncEFzbHNRV2RUclBnWUtzd01vMjVSNTNtTXNqOWNkOC1mWmpUaGs2WHZ3bVB3OWhkbVB4WXFjWFNhMVRENQ?oc=5",
+        "domain": "www.si.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 01 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico"
         ],
         "tags": [],
         "discoveredBy": "Google News RSS"
@@ -1255,20 +1256,6 @@
     ],
     "88e032a2b2e5042d26db3f0da1df924a": [
       {
-        "title": "Estadio Banorte pide otros 500 millones de pesos para terminar su remodelación rumbo al Mundial 2026 - Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUGNuLWVrT2VGVHp5MWZYOW9Fd2kwdmtCSElJWDh3bUhvdGZqcFE5YUxOc1FkT3JpZ0JETWZGQ3Q1SVhhaXBwaXV4ZDlqWUpSaFpwNVZ3YTBhYzNCMlVyZGJkRFQwTi1sOHNLOVJ1TDlyZUtXNDM0Um5obksxSnE1Y1J6ZzFQcnB2ZWpmelZVRVV2OG1PNXJpNTh0ZmlrUUNCVUgwQ0ZTcVB6SW84bGExM2VXalAwZnBqMmREVW1mMW9zWnhwOHJhdlV2OW9rWU9QaFdEeU9PdWNJa2RLZWtFWW1HVTJwMnfSAYICQVVfeXFMUGM3M3MyblJuTkI4T0ttSUhoYTdxcllfMG9RdEwydHhiYWJPa3VkZ255QWdFZW9kTDhMa2J1aEJzd0YxUTdvR0xqN2RVQXJCYXgycHBhdnoyMEYzLUh6M0o1R0M4WFFaemYyUENtUV80RGVpbXZPYW1qanpOSlN2S1pMeExfUnRlSTI3OWt0VGpMMWxaRXFVZjZRYUFqXzIySkFQT0RfODY1SHZILXJYdjhDTGxIS3lycnFRUkhLREVTcjVya3hIVG9lVmZxbEtib1pkeVNRb1lHN05zSnJXSHhJaUZnN2RvY25kRzNPSmh1SENhRjc5ZVV4LVRJMVV6NGZn?oc=5",
-        "domain": "www.infobae.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 09 Dec 2026 16:26:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
-        ],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -1333,6 +1320,20 @@
         "matchedTeams": [
           "Mexico",
           "England"
+        ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Contra quién juega México en octavos de final del Mundial 2026: rival, fecha, hora y sede - Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeFlZS3dQSTE0Vy1fQnlMSU53bE5CVzJScEV6RklrWjBoeU1WZDlsUmZoV2Fab1VPODNLbEtlMmx0RHpfUFhiOVpFTTNEX3JhN1BFMEY4dW9xNmRkT0plN0lQLTNQUmZGaTBjRVFubmNxSGVfclBvMGNudVRxeS1IZVBiS2tsdVdacFZncEFzbHNRV2RUclBnWUtzd01vMjVSNTNtTXNqOWNkOC1mWmpUaGs2WHZ3bVB3OWhkbVB4WXFjWFNhMVRENQ?oc=5",
+        "domain": "www.si.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 01 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico"
         ],
         "tags": [],
         "discoveredBy": "Google News RSS"
@@ -1340,20 +1341,6 @@
     ],
     "9c7073ae2c29ee4881bb695f92168c68": [
       {
-        "title": "Estadio Banorte pide otros 500 millones de pesos para terminar su remodelación rumbo al Mundial 2026 - Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUGNuLWVrT2VGVHp5MWZYOW9Fd2kwdmtCSElJWDh3bUhvdGZqcFE5YUxOc1FkT3JpZ0JETWZGQ3Q1SVhhaXBwaXV4ZDlqWUpSaFpwNVZ3YTBhYzNCMlVyZGJkRFQwTi1sOHNLOVJ1TDlyZUtXNDM0Um5obksxSnE1Y1J6ZzFQcnB2ZWpmelZVRVV2OG1PNXJpNTh0ZmlrUUNCVUgwQ0ZTcVB6SW84bGExM2VXalAwZnBqMmREVW1mMW9zWnhwOHJhdlV2OW9rWU9QaFdEeU9PdWNJa2RLZWtFWW1HVTJwMnfSAYICQVVfeXFMUGM3M3MyblJuTkI4T0ttSUhoYTdxcllfMG9RdEwydHhiYWJPa3VkZ255QWdFZW9kTDhMa2J1aEJzd0YxUTdvR0xqN2RVQXJCYXgycHBhdnoyMEYzLUh6M0o1R0M4WFFaemYyUENtUV80RGVpbXZPYW1qanpOSlN2S1pMeExfUnRlSTI3OWt0VGpMMWxaRXFVZjZRYUFqXzIySkFQT0RfODY1SHZILXJYdjhDTGxIS3lycnFRUkhLREVTcjVya3hIVG9lVmZxbEtib1pkeVNRb1lHN05zSnJXSHhJaUZnN2RvY25kRzNPSmh1SENhRjc5ZVV4LVRJMVV6NGZn?oc=5",
-        "domain": "www.infobae.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 09 Dec 2026 16:26:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
-        ],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -1418,6 +1405,20 @@
         "matchedTeams": [
           "Mexico",
           "England"
+        ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Contra quién juega México en octavos de final del Mundial 2026: rival, fecha, hora y sede - Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeFlZS3dQSTE0Vy1fQnlMSU53bE5CVzJScEV6RklrWjBoeU1WZDlsUmZoV2Fab1VPODNLbEtlMmx0RHpfUFhiOVpFTTNEX3JhN1BFMEY4dW9xNmRkT0plN0lQLTNQUmZGaTBjRVFubmNxSGVfclBvMGNudVRxeS1IZVBiS2tsdVdacFZncEFzbHNRV2RUclBnWUtzd01vMjVSNTNtTXNqOWNkOC1mWmpUaGs2WHZ3bVB3OWhkbVB4WXFjWFNhMVRENQ?oc=5",
+        "domain": "www.si.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 01 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico"
         ],
         "tags": [],
         "discoveredBy": "Google News RSS"
@@ -1425,20 +1426,6 @@
     ],
     "537c0997cd899394f47f16545b7068b2": [
       {
-        "title": "Estadio Banorte pide otros 500 millones de pesos para terminar su remodelación rumbo al Mundial 2026 - Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUGNuLWVrT2VGVHp5MWZYOW9Fd2kwdmtCSElJWDh3bUhvdGZqcFE5YUxOc1FkT3JpZ0JETWZGQ3Q1SVhhaXBwaXV4ZDlqWUpSaFpwNVZ3YTBhYzNCMlVyZGJkRFQwTi1sOHNLOVJ1TDlyZUtXNDM0Um5obksxSnE1Y1J6ZzFQcnB2ZWpmelZVRVV2OG1PNXJpNTh0ZmlrUUNCVUgwQ0ZTcVB6SW84bGExM2VXalAwZnBqMmREVW1mMW9zWnhwOHJhdlV2OW9rWU9QaFdEeU9PdWNJa2RLZWtFWW1HVTJwMnfSAYICQVVfeXFMUGM3M3MyblJuTkI4T0ttSUhoYTdxcllfMG9RdEwydHhiYWJPa3VkZ255QWdFZW9kTDhMa2J1aEJzd0YxUTdvR0xqN2RVQXJCYXgycHBhdnoyMEYzLUh6M0o1R0M4WFFaemYyUENtUV80RGVpbXZPYW1qanpOSlN2S1pMeExfUnRlSTI3OWt0VGpMMWxaRXFVZjZRYUFqXzIySkFQT0RfODY1SHZILXJYdjhDTGxIS3lycnFRUkhLREVTcjVya3hIVG9lVmZxbEtib1pkeVNRb1lHN05zSnJXSHhJaUZnN2RvY25kRzNPSmh1SENhRjc5ZVV4LVRJMVV6NGZn?oc=5",
-        "domain": "www.infobae.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 09 Dec 2026 16:26:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
-        ],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -1503,6 +1490,20 @@
         "matchedTeams": [
           "Mexico",
           "England"
+        ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Contra quién juega México en octavos de final del Mundial 2026: rival, fecha, hora y sede - Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeFlZS3dQSTE0Vy1fQnlMSU53bE5CVzJScEV6RklrWjBoeU1WZDlsUmZoV2Fab1VPODNLbEtlMmx0RHpfUFhiOVpFTTNEX3JhN1BFMEY4dW9xNmRkT0plN0lQLTNQUmZGaTBjRVFubmNxSGVfclBvMGNudVRxeS1IZVBiS2tsdVdacFZncEFzbHNRV2RUclBnWUtzd01vMjVSNTNtTXNqOWNkOC1mWmpUaGs2WHZ3bVB3OWhkbVB4WXFjWFNhMVRENQ?oc=5",
+        "domain": "www.si.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 01 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico"
         ],
         "tags": [],
         "discoveredBy": "Google News RSS"
@@ -1570,6 +1571,21 @@
         "discoveredBy": "Google News RSS"
       },
       {
+        "title": "Esta es la canción que sonará en el Estadio Ciudad de México si Inglaterra elimina a México en el Mundial 2026 - Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPaVF0WVExNzU0RlBsVzM1NHNiZ0Y5ODgyUGwzOGJXNFF6SFZRblVOc3ZDeHVabGVWeGMzUHdXODBKaFBCbUVSZHpKckhGX1RjcHFTZlFiUHFPa3dUTW1IYWRBLTQyZ3JGdy05enZ0U3ZLU0duT3NFdTVrQUJ0eFFaUGpZWFRWS29qN1ppVEVKZ01Lc0lGLTVZN0J1Ulo1Q1ZUN0dDYndKMlRrOERpQXNDRVhZVkJYOXpuQUh1N0dSUkxBVTNib2NGcWRnbmhyNVlvUS1abUd4enR5M0Ffc2tJMGpQQnlPeTVtS0FnVnhxZUg1dDJ30gGPAkFVX3lxTE1RV1FLcWRQbTFOcWRyaS1vZFMzSXBwNE1wbDZwd3JoLWpiRUkwRURBMHRySVFxMkhDZnU5RFRBTHRMYThIZnRJc3h4MHB2WFcyeDJlVFNJZUpLck1XUk43VTIzUGRiQVkyd1g3VTY1bnAyV2pVWkYzMU00Y08tNkxyc2RaOE1rY2dCYVhjRmlXQXk1QlFDX1Q3dl95MVdNd19lYUJPSWpzVFRoRnVRcEwtTU5ickZNc29CUm1idFdWcE9oN1dQZENGcWFHVFQxUUpaUUtJYlowR1ZZRGZ0TWY3V19KTWhwem42b05xTlZVMEVwakNQX2VaUmZEYjh0aDFjVlNjVkFPT1lUaUdnaU0?oc=5",
+        "domain": "www.infobae.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Sat, 04 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico",
+          "England"
+        ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "El camino de Inglaterra hacia la final del Mundial: semifinal contra Argentina, información sobre la sede, la lucha por la Bota de Oro y más - Goal.com",
         "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPeWthV3JuNEF1aXppZC14bmNlVXg5TUZSUmdLZ3lMS2xuM1pfckx1U2RrNDFfZm9vV005ckE1RktHd3loaGZsZnlCLWstMWdWaE13Rm05U3ViNlJkcWFoMFB6NUtrTUJnSDF6Y2NIdThCY0xuYmZ0eDRMZXg5SUpXMVJmeUpQR2JtTW5uNEl6cHZnZ0dmWEdydjFkRmtmdDhpdFhVQUJRX0hOemtPNHRvdGE2ZlV6a1k1UHJiRnYxTjJ4YUZMcVNWN1I2cF83QTdlX24wbVJPM3B4eDhWa0ZmN25WZHVYQTl0Wk1ZdjdFc0dBM0FoaE9EZk9wZG5iV3p6SDl0WlZiRWhMR2VhNk1uR2dtREMwMjJ2amdvQTBB?oc=5",
         "domain": "www.goal.com",
@@ -1582,38 +1598,9 @@
         ],
         "tags": [],
         "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "México termina su camino mundialista ante Inglaterra en los Octavos de Final - Concacaf | Official Website",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUkoyd1JZakZRYnFMd3lKNVNJSUpGaVVZUTJGaU9kVjNSTVJwUG90Tm0yVjh1MkR1SHhKNkVHTEJWcDNVVkZMMXl2ZXR3cF9VQmtNeXZRbi1nWktyRFoxbGdMOENxU2ZJRUxKVXRRaHY0RFJERjlqVGFoZVd5VV9taWF4WU5KN3Vkb2Vvd0xCazFZV2NabVRVQ0Juc2lvX2RMb3NOSnR3NDVFTC1fbWNURGtqdlpwLXgzUTAyWUZGbldWT2k2UDU0ZTBkN1dndw?oc=5",
-        "domain": "es.concacaf.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Mon, 06 Jul 2026 07:00:00 GMT",
-        "image": "",
-        "matchedTeams": [
-          "Mexico",
-          "England"
-        ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
       }
     ],
     "67ae5751c401a98409b8566ae4897069": [
-      {
-        "title": "Estadio Banorte pide otros 500 millones de pesos para terminar su remodelación rumbo al Mundial 2026 - Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUGNuLWVrT2VGVHp5MWZYOW9Fd2kwdmtCSElJWDh3bUhvdGZqcFE5YUxOc1FkT3JpZ0JETWZGQ3Q1SVhhaXBwaXV4ZDlqWUpSaFpwNVZ3YTBhYzNCMlVyZGJkRFQwTi1sOHNLOVJ1TDlyZUtXNDM0Um5obksxSnE1Y1J6ZzFQcnB2ZWpmelZVRVV2OG1PNXJpNTh0ZmlrUUNCVUgwQ0ZTcVB6SW84bGExM2VXalAwZnBqMmREVW1mMW9zWnhwOHJhdlV2OW9rWU9QaFdEeU9PdWNJa2RLZWtFWW1HVTJwMnfSAYICQVVfeXFMUGM3M3MyblJuTkI4T0ttSUhoYTdxcllfMG9RdEwydHhiYWJPa3VkZ255QWdFZW9kTDhMa2J1aEJzd0YxUTdvR0xqN2RVQXJCYXgycHBhdnoyMEYzLUh6M0o1R0M4WFFaemYyUENtUV80RGVpbXZPYW1qanpOSlN2S1pMeExfUnRlSTI3OWt0VGpMMWxaRXFVZjZRYUFqXzIySkFQT0RfODY1SHZILXJYdjhDTGxIS3lycnFRUkhLREVTcjVya3hIVG9lVmZxbEtib1pkeVNRb1lHN05zSnJXSHhJaUZnN2RvY25kRzNPSmh1SENhRjc5ZVV4LVRJMVV6NGZn?oc=5",
-        "domain": "www.infobae.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 09 Dec 2026 16:26:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
-        ],
-        "discoveredBy": "Google News RSS"
-      },
       {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
@@ -1679,6 +1666,20 @@
         "matchedTeams": [
           "Mexico",
           "England"
+        ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Contra quién juega México en octavos de final del Mundial 2026: rival, fecha, hora y sede - Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeFlZS3dQSTE0Vy1fQnlMSU53bE5CVzJScEV6RklrWjBoeU1WZDlsUmZoV2Fab1VPODNLbEtlMmx0RHpfUFhiOVpFTTNEX3JhN1BFMEY4dW9xNmRkT0plN0lQLTNQUmZGaTBjRVFubmNxSGVfclBvMGNudVRxeS1IZVBiS2tsdVdacFZncEFzbHNRV2RUclBnWUtzd01vMjVSNTNtTXNqOWNkOC1mWmpUaGs2WHZ3bVB3OWhkbVB4WXFjWFNhMVRENQ?oc=5",
+        "domain": "www.si.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 01 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico"
         ],
         "tags": [],
         "discoveredBy": "Google News RSS"
@@ -1686,20 +1687,6 @@
     ],
     "13eab94a136b9c264ba974cf437a5f71": [
       {
-        "title": "Estadio Banorte pide otros 500 millones de pesos para terminar su remodelación rumbo al Mundial 2026 - Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUGNuLWVrT2VGVHp5MWZYOW9Fd2kwdmtCSElJWDh3bUhvdGZqcFE5YUxOc1FkT3JpZ0JETWZGQ3Q1SVhhaXBwaXV4ZDlqWUpSaFpwNVZ3YTBhYzNCMlVyZGJkRFQwTi1sOHNLOVJ1TDlyZUtXNDM0Um5obksxSnE1Y1J6ZzFQcnB2ZWpmelZVRVV2OG1PNXJpNTh0ZmlrUUNCVUgwQ0ZTcVB6SW84bGExM2VXalAwZnBqMmREVW1mMW9zWnhwOHJhdlV2OW9rWU9QaFdEeU9PdWNJa2RLZWtFWW1HVTJwMnfSAYICQVVfeXFMUGM3M3MyblJuTkI4T0ttSUhoYTdxcllfMG9RdEwydHhiYWJPa3VkZ255QWdFZW9kTDhMa2J1aEJzd0YxUTdvR0xqN2RVQXJCYXgycHBhdnoyMEYzLUh6M0o1R0M4WFFaemYyUENtUV80RGVpbXZPYW1qanpOSlN2S1pMeExfUnRlSTI3OWt0VGpMMWxaRXFVZjZRYUFqXzIySkFQT0RfODY1SHZILXJYdjhDTGxIS3lycnFRUkhLREVTcjVya3hIVG9lVmZxbEtib1pkeVNRb1lHN05zSnJXSHhJaUZnN2RvY25kRzNPSmh1SENhRjc5ZVV4LVRJMVV6NGZn?oc=5",
-        "domain": "www.infobae.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 09 Dec 2026 16:26:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
-        ],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -1764,6 +1751,20 @@
         "matchedTeams": [
           "Mexico",
           "England"
+        ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Contra quién juega México en octavos de final del Mundial 2026: rival, fecha, hora y sede - Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeFlZS3dQSTE0Vy1fQnlMSU53bE5CVzJScEV6RklrWjBoeU1WZDlsUmZoV2Fab1VPODNLbEtlMmx0RHpfUFhiOVpFTTNEX3JhN1BFMEY4dW9xNmRkT0plN0lQLTNQUmZGaTBjRVFubmNxSGVfclBvMGNudVRxeS1IZVBiS2tsdVdacFZncEFzbHNRV2RUclBnWUtzd01vMjVSNTNtTXNqOWNkOC1mWmpUaGs2WHZ3bVB3OWhkbVB4WXFjWFNhMVRENQ?oc=5",
+        "domain": "www.si.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 01 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico"
         ],
         "tags": [],
         "discoveredBy": "Google News RSS"
@@ -1771,20 +1772,6 @@
     ],
     "8756200e539155e571557c4f2e0d7f05": [
       {
-        "title": "Estadio Banorte pide otros 500 millones de pesos para terminar su remodelación rumbo al Mundial 2026 - Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUGNuLWVrT2VGVHp5MWZYOW9Fd2kwdmtCSElJWDh3bUhvdGZqcFE5YUxOc1FkT3JpZ0JETWZGQ3Q1SVhhaXBwaXV4ZDlqWUpSaFpwNVZ3YTBhYzNCMlVyZGJkRFQwTi1sOHNLOVJ1TDlyZUtXNDM0Um5obksxSnE1Y1J6ZzFQcnB2ZWpmelZVRVV2OG1PNXJpNTh0ZmlrUUNCVUgwQ0ZTcVB6SW84bGExM2VXalAwZnBqMmREVW1mMW9zWnhwOHJhdlV2OW9rWU9QaFdEeU9PdWNJa2RLZWtFWW1HVTJwMnfSAYICQVVfeXFMUGM3M3MyblJuTkI4T0ttSUhoYTdxcllfMG9RdEwydHhiYWJPa3VkZ255QWdFZW9kTDhMa2J1aEJzd0YxUTdvR0xqN2RVQXJCYXgycHBhdnoyMEYzLUh6M0o1R0M4WFFaemYyUENtUV80RGVpbXZPYW1qanpOSlN2S1pMeExfUnRlSTI3OWt0VGpMMWxaRXFVZjZRYUFqXzIySkFQT0RfODY1SHZILXJYdjhDTGxIS3lycnFRUkhLREVTcjVya3hIVG9lVmZxbEtib1pkeVNRb1lHN05zSnJXSHhJaUZnN2RvY25kRzNPSmh1SENhRjc5ZVV4LVRJMVV6NGZn?oc=5",
-        "domain": "www.infobae.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 09 Dec 2026 16:26:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
-        ],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -1849,6 +1836,20 @@
         "matchedTeams": [
           "Mexico",
           "England"
+        ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Contra quién juega México en octavos de final del Mundial 2026: rival, fecha, hora y sede - Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeFlZS3dQSTE0Vy1fQnlMSU53bE5CVzJScEV6RklrWjBoeU1WZDlsUmZoV2Fab1VPODNLbEtlMmx0RHpfUFhiOVpFTTNEX3JhN1BFMEY4dW9xNmRkT0plN0lQLTNQUmZGaTBjRVFubmNxSGVfclBvMGNudVRxeS1IZVBiS2tsdVdacFZncEFzbHNRV2RUclBnWUtzd01vMjVSNTNtTXNqOWNkOC1mWmpUaGs2WHZ3bVB3OWhkbVB4WXFjWFNhMVRENQ?oc=5",
+        "domain": "www.si.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 01 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico"
         ],
         "tags": [],
         "discoveredBy": "Google News RSS"
@@ -1856,20 +1857,6 @@
     ],
     "54697f453437ab26276d773be1d72e9b": [
       {
-        "title": "Estadio Banorte pide otros 500 millones de pesos para terminar su remodelación rumbo al Mundial 2026 - Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUGNuLWVrT2VGVHp5MWZYOW9Fd2kwdmtCSElJWDh3bUhvdGZqcFE5YUxOc1FkT3JpZ0JETWZGQ3Q1SVhhaXBwaXV4ZDlqWUpSaFpwNVZ3YTBhYzNCMlVyZGJkRFQwTi1sOHNLOVJ1TDlyZUtXNDM0Um5obksxSnE1Y1J6ZzFQcnB2ZWpmelZVRVV2OG1PNXJpNTh0ZmlrUUNCVUgwQ0ZTcVB6SW84bGExM2VXalAwZnBqMmREVW1mMW9zWnhwOHJhdlV2OW9rWU9QaFdEeU9PdWNJa2RLZWtFWW1HVTJwMnfSAYICQVVfeXFMUGM3M3MyblJuTkI4T0ttSUhoYTdxcllfMG9RdEwydHhiYWJPa3VkZ255QWdFZW9kTDhMa2J1aEJzd0YxUTdvR0xqN2RVQXJCYXgycHBhdnoyMEYzLUh6M0o1R0M4WFFaemYyUENtUV80RGVpbXZPYW1qanpOSlN2S1pMeExfUnRlSTI3OWt0VGpMMWxaRXFVZjZRYUFqXzIySkFQT0RfODY1SHZILXJYdjhDTGxIS3lycnFRUkhLREVTcjVya3hIVG9lVmZxbEtib1pkeVNRb1lHN05zSnJXSHhJaUZnN2RvY25kRzNPSmh1SENhRjc5ZVV4LVRJMVV6NGZn?oc=5",
-        "domain": "www.infobae.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 09 Dec 2026 16:26:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
-        ],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -1934,6 +1921,20 @@
         "matchedTeams": [
           "Mexico",
           "England"
+        ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Contra quién juega México en octavos de final del Mundial 2026: rival, fecha, hora y sede - Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeFlZS3dQSTE0Vy1fQnlMSU53bE5CVzJScEV6RklrWjBoeU1WZDlsUmZoV2Fab1VPODNLbEtlMmx0RHpfUFhiOVpFTTNEX3JhN1BFMEY4dW9xNmRkT0plN0lQLTNQUmZGaTBjRVFubmNxSGVfclBvMGNudVRxeS1IZVBiS2tsdVdacFZncEFzbHNRV2RUclBnWUtzd01vMjVSNTNtTXNqOWNkOC1mWmpUaGs2WHZ3bVB3OWhkbVB4WXFjWFNhMVRENQ?oc=5",
+        "domain": "www.si.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 01 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico"
         ],
         "tags": [],
         "discoveredBy": "Google News RSS"
@@ -1941,20 +1942,6 @@
     ],
     "def55b09ef3d6854e3c01e74b5c63415": [
       {
-        "title": "Estadio Banorte pide otros 500 millones de pesos para terminar su remodelación rumbo al Mundial 2026 - Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUGNuLWVrT2VGVHp5MWZYOW9Fd2kwdmtCSElJWDh3bUhvdGZqcFE5YUxOc1FkT3JpZ0JETWZGQ3Q1SVhhaXBwaXV4ZDlqWUpSaFpwNVZ3YTBhYzNCMlVyZGJkRFQwTi1sOHNLOVJ1TDlyZUtXNDM0Um5obksxSnE1Y1J6ZzFQcnB2ZWpmelZVRVV2OG1PNXJpNTh0ZmlrUUNCVUgwQ0ZTcVB6SW84bGExM2VXalAwZnBqMmREVW1mMW9zWnhwOHJhdlV2OW9rWU9QaFdEeU9PdWNJa2RLZWtFWW1HVTJwMnfSAYICQVVfeXFMUGM3M3MyblJuTkI4T0ttSUhoYTdxcllfMG9RdEwydHhiYWJPa3VkZ255QWdFZW9kTDhMa2J1aEJzd0YxUTdvR0xqN2RVQXJCYXgycHBhdnoyMEYzLUh6M0o1R0M4WFFaemYyUENtUV80RGVpbXZPYW1qanpOSlN2S1pMeExfUnRlSTI3OWt0VGpMMWxaRXFVZjZRYUFqXzIySkFQT0RfODY1SHZILXJYdjhDTGxIS3lycnFRUkhLREVTcjVya3hIVG9lVmZxbEtib1pkeVNRb1lHN05zSnJXSHhJaUZnN2RvY25kRzNPSmh1SENhRjc5ZVV4LVRJMVV6NGZn?oc=5",
-        "domain": "www.infobae.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 09 Dec 2026 16:26:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
-        ],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -2019,6 +2006,20 @@
         "matchedTeams": [
           "Mexico",
           "England"
+        ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Contra quién juega México en octavos de final del Mundial 2026: rival, fecha, hora y sede - Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeFlZS3dQSTE0Vy1fQnlMSU53bE5CVzJScEV6RklrWjBoeU1WZDlsUmZoV2Fab1VPODNLbEtlMmx0RHpfUFhiOVpFTTNEX3JhN1BFMEY4dW9xNmRkT0plN0lQLTNQUmZGaTBjRVFubmNxSGVfclBvMGNudVRxeS1IZVBiS2tsdVdacFZncEFzbHNRV2RUclBnWUtzd01vMjVSNTNtTXNqOWNkOC1mWmpUaGs2WHZ3bVB3OWhkbVB4WXFjWFNhMVRENQ?oc=5",
+        "domain": "www.si.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 01 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico"
         ],
         "tags": [],
         "discoveredBy": "Google News RSS"
@@ -2026,20 +2027,6 @@
     ],
     "4f3d72fba877939d36a5315618184093": [
       {
-        "title": "Estadio Banorte pide otros 500 millones de pesos para terminar su remodelación rumbo al Mundial 2026 - Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUGNuLWVrT2VGVHp5MWZYOW9Fd2kwdmtCSElJWDh3bUhvdGZqcFE5YUxOc1FkT3JpZ0JETWZGQ3Q1SVhhaXBwaXV4ZDlqWUpSaFpwNVZ3YTBhYzNCMlVyZGJkRFQwTi1sOHNLOVJ1TDlyZUtXNDM0Um5obksxSnE1Y1J6ZzFQcnB2ZWpmelZVRVV2OG1PNXJpNTh0ZmlrUUNCVUgwQ0ZTcVB6SW84bGExM2VXalAwZnBqMmREVW1mMW9zWnhwOHJhdlV2OW9rWU9QaFdEeU9PdWNJa2RLZWtFWW1HVTJwMnfSAYICQVVfeXFMUGM3M3MyblJuTkI4T0ttSUhoYTdxcllfMG9RdEwydHhiYWJPa3VkZ255QWdFZW9kTDhMa2J1aEJzd0YxUTdvR0xqN2RVQXJCYXgycHBhdnoyMEYzLUh6M0o1R0M4WFFaemYyUENtUV80RGVpbXZPYW1qanpOSlN2S1pMeExfUnRlSTI3OWt0VGpMMWxaRXFVZjZRYUFqXzIySkFQT0RfODY1SHZILXJYdjhDTGxIS3lycnFRUkhLREVTcjVya3hIVG9lVmZxbEtib1pkeVNRb1lHN05zSnJXSHhJaUZnN2RvY25kRzNPSmh1SENhRjc5ZVV4LVRJMVV6NGZn?oc=5",
-        "domain": "www.infobae.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 09 Dec 2026 16:26:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
-        ],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -2104,6 +2091,20 @@
         "matchedTeams": [
           "Mexico",
           "England"
+        ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Contra quién juega México en octavos de final del Mundial 2026: rival, fecha, hora y sede - Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeFlZS3dQSTE0Vy1fQnlMSU53bE5CVzJScEV6RklrWjBoeU1WZDlsUmZoV2Fab1VPODNLbEtlMmx0RHpfUFhiOVpFTTNEX3JhN1BFMEY4dW9xNmRkT0plN0lQLTNQUmZGaTBjRVFubmNxSGVfclBvMGNudVRxeS1IZVBiS2tsdVdacFZncEFzbHNRV2RUclBnWUtzd01vMjVSNTNtTXNqOWNkOC1mWmpUaGs2WHZ3bVB3OWhkbVB4WXFjWFNhMVRENQ?oc=5",
+        "domain": "www.si.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 01 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico"
         ],
         "tags": [],
         "discoveredBy": "Google News RSS"
@@ -2111,20 +2112,6 @@
     ],
     "4930db8e83436874d09e59bd0e29c1a5": [
       {
-        "title": "Estadio Banorte pide otros 500 millones de pesos para terminar su remodelación rumbo al Mundial 2026 - Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUGNuLWVrT2VGVHp5MWZYOW9Fd2kwdmtCSElJWDh3bUhvdGZqcFE5YUxOc1FkT3JpZ0JETWZGQ3Q1SVhhaXBwaXV4ZDlqWUpSaFpwNVZ3YTBhYzNCMlVyZGJkRFQwTi1sOHNLOVJ1TDlyZUtXNDM0Um5obksxSnE1Y1J6ZzFQcnB2ZWpmelZVRVV2OG1PNXJpNTh0ZmlrUUNCVUgwQ0ZTcVB6SW84bGExM2VXalAwZnBqMmREVW1mMW9zWnhwOHJhdlV2OW9rWU9QaFdEeU9PdWNJa2RLZWtFWW1HVTJwMnfSAYICQVVfeXFMUGM3M3MyblJuTkI4T0ttSUhoYTdxcllfMG9RdEwydHhiYWJPa3VkZ255QWdFZW9kTDhMa2J1aEJzd0YxUTdvR0xqN2RVQXJCYXgycHBhdnoyMEYzLUh6M0o1R0M4WFFaemYyUENtUV80RGVpbXZPYW1qanpOSlN2S1pMeExfUnRlSTI3OWt0VGpMMWxaRXFVZjZRYUFqXzIySkFQT0RfODY1SHZILXJYdjhDTGxIS3lycnFRUkhLREVTcjVya3hIVG9lVmZxbEtib1pkeVNRb1lHN05zSnJXSHhJaUZnN2RvY25kRzNPSmh1SENhRjc5ZVV4LVRJMVV6NGZn?oc=5",
-        "domain": "www.infobae.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 09 Dec 2026 16:26:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
-        ],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -2189,6 +2176,20 @@
         "matchedTeams": [
           "Mexico",
           "England"
+        ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Contra quién juega México en octavos de final del Mundial 2026: rival, fecha, hora y sede - Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeFlZS3dQSTE0Vy1fQnlMSU53bE5CVzJScEV6RklrWjBoeU1WZDlsUmZoV2Fab1VPODNLbEtlMmx0RHpfUFhiOVpFTTNEX3JhN1BFMEY4dW9xNmRkT0plN0lQLTNQUmZGaTBjRVFubmNxSGVfclBvMGNudVRxeS1IZVBiS2tsdVdacFZncEFzbHNRV2RUclBnWUtzd01vMjVSNTNtTXNqOWNkOC1mWmpUaGs2WHZ3bVB3OWhkbVB4WXFjWFNhMVRENQ?oc=5",
+        "domain": "www.si.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 01 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico"
         ],
         "tags": [],
         "discoveredBy": "Google News RSS"
@@ -2196,20 +2197,6 @@
     ],
     "5a34afe2de99513ba48360b983cfe80c": [
       {
-        "title": "Estadio Banorte pide otros 500 millones de pesos para terminar su remodelación rumbo al Mundial 2026 - Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUGNuLWVrT2VGVHp5MWZYOW9Fd2kwdmtCSElJWDh3bUhvdGZqcFE5YUxOc1FkT3JpZ0JETWZGQ3Q1SVhhaXBwaXV4ZDlqWUpSaFpwNVZ3YTBhYzNCMlVyZGJkRFQwTi1sOHNLOVJ1TDlyZUtXNDM0Um5obksxSnE1Y1J6ZzFQcnB2ZWpmelZVRVV2OG1PNXJpNTh0ZmlrUUNCVUgwQ0ZTcVB6SW84bGExM2VXalAwZnBqMmREVW1mMW9zWnhwOHJhdlV2OW9rWU9QaFdEeU9PdWNJa2RLZWtFWW1HVTJwMnfSAYICQVVfeXFMUGM3M3MyblJuTkI4T0ttSUhoYTdxcllfMG9RdEwydHhiYWJPa3VkZ255QWdFZW9kTDhMa2J1aEJzd0YxUTdvR0xqN2RVQXJCYXgycHBhdnoyMEYzLUh6M0o1R0M4WFFaemYyUENtUV80RGVpbXZPYW1qanpOSlN2S1pMeExfUnRlSTI3OWt0VGpMMWxaRXFVZjZRYUFqXzIySkFQT0RfODY1SHZILXJYdjhDTGxIS3lycnFRUkhLREVTcjVya3hIVG9lVmZxbEtib1pkeVNRb1lHN05zSnJXSHhJaUZnN2RvY25kRzNPSmh1SENhRjc5ZVV4LVRJMVV6NGZn?oc=5",
-        "domain": "www.infobae.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 09 Dec 2026 16:26:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
-        ],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -2274,6 +2261,20 @@
         "matchedTeams": [
           "Mexico",
           "England"
+        ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Contra quién juega México en octavos de final del Mundial 2026: rival, fecha, hora y sede - Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeFlZS3dQSTE0Vy1fQnlMSU53bE5CVzJScEV6RklrWjBoeU1WZDlsUmZoV2Fab1VPODNLbEtlMmx0RHpfUFhiOVpFTTNEX3JhN1BFMEY4dW9xNmRkT0plN0lQLTNQUmZGaTBjRVFubmNxSGVfclBvMGNudVRxeS1IZVBiS2tsdVdacFZncEFzbHNRV2RUclBnWUtzd01vMjVSNTNtTXNqOWNkOC1mWmpUaGs2WHZ3bVB3OWhkbVB4WXFjWFNhMVRENQ?oc=5",
+        "domain": "www.si.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 01 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico"
         ],
         "tags": [],
         "discoveredBy": "Google News RSS"
