@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-13T21:28:47.200966Z",
+    "updatedAt": "2026-12-14T13:58:56.702475Z",
     "source": "Google News RSS",
     "articleCount": 60,
     "queryCount": 1,
@@ -80,21 +80,6 @@
       "discoveredBy": "Google News RSS"
     },
     {
-      "title": "OFICIAL: México vs Ecuador se retrasa por condiciones meteorológicas - Telemundo",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUDNobjVTWEtyemphRFhYRy1CMkRSSC1OTXpRTHNJbDZJcEU0RXpHSVJkcE1HMFExWDZFRHg2YTAwTGdwMFR0SEpnYmpDNFVndkFFSzdkZVhRTTltYi1FQnpGQ3FyOU9BZU9ndjlDQjF0ZXNfVTJtMGp4S2g3REFFMTlXNmVMT29aU3lMTnVRd21XMFNtNXI1ekNDYS1QNWtmSko4RGFLNkNILW5rVDRWQjMzLXlXMWtrWlozME5aTVZuV2lWQ2I1b0hlbmpJX1BhVHV2cVkzNzlrdw?oc=5",
-      "domain": "www.telemundo.com",
-      "language": "Spanish",
-      "sourceCountry": "",
-      "seenDate": "Tue, 30 Jun 2026 07:00:00 GMT",
-      "image": "",
-      "matchedTeams": [
-        "Mexico",
-        "Ecuador"
-      ],
-      "tags": [],
-      "discoveredBy": "Google News RSS"
-    },
-    {
       "title": "This is Mexico's Heartbeat: Tradition, Color and Football - Concacaf | Official Website",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYVRSRUJYNFE2SjU5TldRekZ2bm5KZlp2Wk13LWMxd2l5R3dnRW1kR19CS21YejVPRjBRdUVBSFlJSzZCOTg3dEVxU3JWNnFaUER2Z0hjRUozSVNNSHkwM3lHcTdYeUllWnNoODNFM2lmNlZSZXNTd1dPZTc4VEZpVVQ2NnhjdDF1dDJfeXptWVRxUllXVnowcHlEVEcxYU91ZGpJX25TYld6YjQ5LVo3R2RnYjQ?oc=5",
       "domain": "es.concacaf.com",
@@ -118,6 +103,21 @@
       "image": "",
       "matchedTeams": [
         "USA"
+      ],
+      "tags": [],
+      "discoveredBy": "Google News RSS"
+    },
+    {
+      "title": "OFICIAL: México vs Ecuador se retrasa por condiciones meteorológicas - Telemundo",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUDNobjVTWEtyemphRFhYRy1CMkRSSC1OTXpRTHNJbDZJcEU0RXpHSVJkcE1HMFExWDZFRHg2YTAwTGdwMFR0SEpnYmpDNFVndkFFSzdkZVhRTTltYi1FQnpGQ3FyOU9BZU9ndjlDQjF0ZXNfVTJtMGp4S2g3REFFMTlXNmVMT29aU3lMTnVRd21XMFNtNXI1ekNDYS1QNWtmSko4RGFLNkNILW5rVDRWQjMzLXlXMWtrWlozME5aTVZuV2lWQ2I1b0hlbmpJX1BhVHV2cVkzNzlrdw?oc=5",
+      "domain": "www.telemundo.com",
+      "language": "Spanish",
+      "sourceCountry": "",
+      "seenDate": "Tue, 30 Jun 2026 07:00:00 GMT",
+      "image": "",
+      "matchedTeams": [
+        "Mexico",
+        "Ecuador"
       ],
       "tags": [],
       "discoveredBy": "Google News RSS"
@@ -210,20 +210,6 @@
       "discoveredBy": "Google News RSS"
     },
     {
-      "title": "Estados Unidos cierra la fase de grupos frente a Turquía - Concacaf | Official Website",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcUptMWxpMkw2X1VTN3dMSjJYZmVfOVhWa1VKSk5hc1B5d3A5YlpIRlpYNjVNb3FPWlpRTUlySHlVN0xlR0FSVllmRHZ6VlB6NzNNWFhFc3B0Y1c0RmZLNUJ1bURUOG1iVVVUVkdOZ0c2dWI4LV9NT25ocVhVMmxKdk5HRTBGVHFSRGxfMjFjajc5TWFpLTkxRTVXMWR5M1UyZUNXQ05na0VEaXlXZUtpUlNyZw?oc=5",
-      "domain": "es.concacaf.com",
-      "language": "Spanish",
-      "sourceCountry": "",
-      "seenDate": "Thu, 25 Jun 2026 07:00:00 GMT",
-      "image": "",
-      "matchedTeams": [
-        "USA"
-      ],
-      "tags": [],
-      "discoveredBy": "Google News RSS"
-    },
-    {
       "title": "Mexico - Concacaf | Official Website",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VYkFQLTBjZm8yb2c3bTNsbFhJRF92NjhEMkROTDdUNGVRY0ZZMlZUSmtEeUJzYmVhMlhJT09TN004czlHbjBRbzdZZ180ZnpvbFVkTEJmb25sMkxSd0lFclZyal9IV21UemFrNmZoNXlxajgzenhOTERMem4?oc=5",
       "domain": "es.concacaf.com",
@@ -291,6 +277,21 @@
       "image": "",
       "matchedTeams": [
         "USA"
+      ],
+      "tags": [],
+      "discoveredBy": "Google News RSS"
+    },
+    {
+      "title": "En vídeo: Remontada loca: Bélgica resucita y elimina a Senegal del Mundial - Goal.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNU2xtcXlVemprUUVhZHlnZFRoQ2JMUUNoSUJiZG5BOXVqTnpKTlR4Wk90Vk5VTUlHLURZU3hQV1VOZThna1RyckVOa3B4Tk4xNlR3WGpQODRhMlV3ejU4ZVRKakFKLUhyVDM1ejJhSm90UVdWU1ZGaUdDdTRtbTItcGktVTUyRjVidldBRjI4T0oyS1BtQjdOM3Etc0thcXM3U3VUaFRSbXV5SkVlMS0yeTZ2ekZTMmpsMWZtcmN1S0c5aXJEelFz?oc=5",
+      "domain": "www.goal.com",
+      "language": "Spanish",
+      "sourceCountry": "",
+      "seenDate": "Thu, 02 Jul 2026 07:00:00 GMT",
+      "image": "",
+      "matchedTeams": [
+        "Belgium",
+        "Senegal"
       ],
       "tags": [],
       "discoveredBy": "Google News RSS"
@@ -695,6 +696,20 @@
         "discoveredBy": "Google News RSS"
       },
       {
+        "title": "«Intentaron manchar mi imagen y no olvidarán mi nombre»: Thiaw vuelve a hablar sobre la final entre Marruecos y Senegal - Goal.com",
+        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQcXJaLVdVMng0LWNBUURjTXpJVGdlT0VRUUYxUFdHMy1lbEM3ZkNLbFF5a0VJTjE4TW5WVEVaazRWdkZzczU4TVNKa3lPQWRVMS1vUkc1Y1ZEeVpPNHF1TDgzOHpOQWtVcTdPM1FQWFJ4T2toSUhROFpZOENzM2hqU2JCUEVHNzhoREdvVWZXQUNqMW1xZGJCTGZGaFJlYll2M3Y1M2ZOb2RZZDh3NUtiWU0yQUFYbkJGTjRiYUJwa0U3a0VMQnJlbzlnSS1TcUtORWl3dFRHZndxM1FEVU1WSHE1Mmc5akFyU0phTGhtbmMxUllYUzVFcklwM0ZNZw?oc=5",
+        "domain": "www.goal.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Sun, 13 Dec 2026 15:55:51 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Senegal"
+        ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "Ver Bélgica - Turquía Online en Directo | DAZN MX - DAZN",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSks5ckIzVkM5eEFxWHpBeWo3X0JBX2I5Qmc5YzFpRU5hdnZFZ1VpOWRRdVJDREFGREpUUXNMYW5RT19oak84NTJOVURKXzlMMlpqdWF3cEUtSVRzYjR1SHFuU0hNNzc2YzUzWHFUczlkS3FnUW1hOVJ1MzVCRE91aEIzNnViMm1qQUdPWGh3?oc=5",
         "domain": "www.dazn.com",
@@ -719,20 +734,6 @@
         "matchedTeams": [
           "Mexico"
         ],
-        "tags": [
-          "sanción"
-        ],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "Mundial: el caso Balogun se complica. ¿Hubo una llamada entre Trump e Infantino antes de anular la sanción? Respuesta de la FIFA - Goal.com",
-        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNeXQzNFRLVUFoVE1iSlFIaURkWHRSS1lGUldxWm5lcmFxUlVhRkxZX1VjU2YxWWdBRkJUYmF0MFBJVEJlOGtMNWw4djVsWjRGY1hGOWltLXNKNHI2Sm9nSnkzT3ZTX1k5aEQ1WWdkQ1F2WnhJek9uZzFRdHhUVVFrQXZrVU9GYV9LeGNNTUFZeVZTdmpJTDl2bGVUM0hvZjMtY1VJcFo3bkFUSmVwNjc5aUFuWVZyemdZT25TLWhKMDZfclp1QlBjQjZDVnBhYlZvaXdROHMxdmNDOGd6U0Z4dS1ZMVkxaHpmTm5zbEptNk5FTnp6dVJ3VjkybXdwMmJmSGVSWm5DWVdWdVUt?oc=5",
-        "domain": "www.goal.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Mon, 06 Jul 2026 07:00:00 GMT",
-        "image": "",
-        "matchedTeams": [],
         "tags": [
           "sanción"
         ],
@@ -800,12 +801,12 @@
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "Estados Unidos cierra la fase de grupos frente a Turquía - Concacaf | Official Website",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcUptMWxpMkw2X1VTN3dMSjJYZmVfOVhWa1VKSk5hc1B5d3A5YlpIRlpYNjVNb3FPWlpRTUlySHlVN0xlR0FSVllmRHZ6VlB6NzNNWFhFc3B0Y1c0RmZLNUJ1bURUOG1iVVVUVkdOZ0c2dWI4LV9NT25ocVhVMmxKdk5HRTBGVHFSRGxfMjFjajc5TWFpLTkxRTVXMWR5M1UyZUNXQ05na0VEaXlXZUtpUlNyZw?oc=5",
+        "title": "Estados Unidos derrota a Bosnia y Herzegovina y avanza a los Octavos de Final - Concacaf | Official Website",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTWdTS05WTWFKczJBOTRLeC0wUlRnVFZlTXVDSF8tM19GRWpoTnE5ajlPdEVsM0d3dFFfZXQ5MnRvUDJvOWZKdWMzajk0dy1YcXdaRHdLazBGNlM2T2hja2Zwajk5YmlWc2NGZ3FVNm9HbS1pS19jeTBEeDc5ZDdMcUhtTkx5MUlhb2FRMnJPN0RhZEpCOC1nYmo0TUNiOXlFMXJnRWMwRWdHcmlfekEtQ2NjOTQ3QzR1bXlWQWdNWk5SQ0VDVnExaVhycXk0YjQ?oc=5",
         "domain": "es.concacaf.com",
         "language": "Spanish",
         "sourceCountry": "",
-        "seenDate": "Thu, 25 Jun 2026 07:00:00 GMT",
+        "seenDate": "Thu, 02 Jul 2026 07:00:00 GMT",
         "image": "",
         "matchedTeams": [
           "USA"
@@ -814,12 +815,12 @@
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "Estados Unidos derrota a Bosnia y Herzegovina y avanza a los Octavos de Final - Concacaf | Official Website",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTWdTS05WTWFKczJBOTRLeC0wUlRnVFZlTXVDSF8tM19GRWpoTnE5ajlPdEVsM0d3dFFfZXQ5MnRvUDJvOWZKdWMzajk0dy1YcXdaRHdLazBGNlM2T2hja2Zwajk5YmlWc2NGZ3FVNm9HbS1pS19jeTBEeDc5ZDdMcUhtTkx5MUlhb2FRMnJPN0RhZEpCOC1nYmo0TUNiOXlFMXJnRWMwRWdHcmlfekEtQ2NjOTQ3QzR1bXlWQWdNWk5SQ0VDVnExaVhycXk0YjQ?oc=5",
+        "title": "Estados Unidos asegura su lugar en la fase eliminatoria con triunfo sobre Australia - Concacaf | Official Website",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWTRGbXhDQWhWVmdPOXFDMnN3czJvUWJRdzlKRy1RZndSS1dISjZqNExSWGNJWjJReUU5TF84aF93ek1fNklkelNzb1JEUS1HRTdXY1NBbktaOGVld0tWaHViYkF1UzFLakZ4MF9RdWp6OU14ekZ3UzhwSXlsR0x1UnAzLURlWUhhckpzaXA1NVlqZGJpbnptc0ZtcldYV2N5NTkwN1NzMzJlcHdtVzNBdHozeEpWVWZ4Mm5PZTVhbEhyZGJUQlRjYUlDM1ZKZnJxQWJjdnFCWQ?oc=5",
         "domain": "es.concacaf.com",
         "language": "Spanish",
         "sourceCountry": "",
-        "seenDate": "Thu, 02 Jul 2026 07:00:00 GMT",
+        "seenDate": "Fri, 19 Jun 2026 07:00:00 GMT",
         "image": "",
         "matchedTeams": [
           "USA"
