@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-20T04:55:56.242004Z",
+    "updatedAt": "2026-12-20T12:09:16.148276Z",
     "source": "Google News RSS",
     "articleCount": 60,
     "queryCount": 1,
@@ -73,6 +73,21 @@
       "image": "",
       "matchedTeams": [
         "Mexico"
+      ],
+      "tags": [],
+      "discoveredBy": "Google News RSS"
+    },
+    {
+      "title": "México mantiene su racha triunfal ante Ecuador y avanza a los octavos de final - Concacaf | Official Website",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX2NIQmpqdGNKZ3ZyWDN2a2JMaURJTEY4TXpXMDY5ZW1WbVFOSDhTYTl5UzJZUGtUY1poQUZqU3JzaWt5R2NYRV85RWJjR1lXdTY0V1htem9YUno2YXREVThTYVBnVG12WUh0a2x4ZHdNTDlEblI1eFlzZjYtNVNmYXJpLWR1RFVrX1BZVUljYVlTSGtaUFJiamFDakNHOTN4aU5EUlNTNlJTcUxDSV96WnpaV3NRZ0lIcnp0RV9wSlNwRVVqQXk5N3JOOVRtallL?oc=5",
+      "domain": "es.concacaf.com",
+      "language": "Spanish",
+      "sourceCountry": "",
+      "seenDate": "Wed, 01 Jul 2026 07:00:00 GMT",
+      "image": "",
+      "matchedTeams": [
+        "Mexico",
+        "Ecuador"
       ],
       "tags": [],
       "discoveredBy": "Google News RSS"
@@ -277,21 +292,6 @@
       ],
       "tags": [],
       "discoveredBy": "Google News RSS"
-    },
-    {
-      "title": "Las mejores postales que dejó el México vs Inglaterra en los octavos de final del Mundial 2026 - Infobae",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZ3o0Zy1WOFNlaVZMZjVBR0hwTnRiWlNYbEdrWnRDejdzLTZScTV6bG1zaWotcTdiUXJnMmhTT3hEM0wzT1RzUDJucU5NaE5BRlFCVmhxWnlQMnN0XzMxZUoxeWdfR1NVa0JubF9OMlZ5QV9ZNnVtLUFmamFJRk5XaWJfOWFZTjVJS1N2N1BBa2tkTWJ4T1hyZkc1bmlRcURjZUI1dHJoMGFKTEdWTUItdHc2dUxUZEJoMFM2QjMxQTNmck0wazhmS1M0U1ZuTERzeWZNaU9NNUJMVkZCbVFV0gH6AUFVX3lxTE9EWkxHNkdtT0FTVFN6UEoxRlFLWlgtYm5CMDFMX2tHaWpORXhOZUo5WXQzOXJKQ09iZlpUUzFvVnYwSVVpWXVpSGRfVVRxVGFLZHFQcVBuU3RCaUFMbEFnSE5PS0JpVjhFQzVsUTBZcFVJQi1IZUpocTFQVDQzUmtQX0NSM2RlU3hwdUJIY29KRGNOcUE5OHJGWXI2czFuWEJhWHVQdlNUcDAtXzVvWjJldi1JLV9sQnVfOXJhM2laUFZuS2YzMDVYNGNJMWMxM3lXZGtpWWNOd1o3Sm1EUTdwcmpwNlNlSkx4anBxZkFiTUdNOHh4NENxLWc?oc=5",
-      "domain": "www.infobae.com",
-      "language": "Spanish",
-      "sourceCountry": "",
-      "seenDate": "Sun, 05 Jul 2026 07:00:00 GMT",
-      "image": "",
-      "matchedTeams": [
-        "Mexico",
-        "England"
-      ],
-      "tags": [],
-      "discoveredBy": "Google News RSS"
     }
   ],
   "matches": {
@@ -367,12 +367,12 @@
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
+        "title": "Perfil de Selección Copa Mundial de la FIFA 2026: Curazao - Concacaf | Official Website",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWZDS3YzbTN5QnR2QmFCUVFtajlHbGljVE9TNlZQeXN1Y3NTSEhMOVFndGxJMi02ZGlUVnhER3JpQ2wwUVRjQW9xd25iRG1Sd193bDByNUZiTm5mQ2g2TGxNZVI5VFU5NjROU3c5dDk2UFh0Q2JNME5PdVNnamF4d2pZLTN5bnd0VjNwMUhUa2pvdVVhaTg0YkpUT2lXRmJ6MGkxdUFmV0V1RmtkZDZvUzFZUQ?oc=5",
+        "domain": "es.concacaf.com",
         "language": "Spanish",
         "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
+        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
         "image": "",
         "matchedTeams": [],
         "tags": [],
@@ -452,12 +452,12 @@
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
+        "title": "Perfil de Selección Copa Mundial de la FIFA 2026: Curazao - Concacaf | Official Website",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWZDS3YzbTN5QnR2QmFCUVFtajlHbGljVE9TNlZQeXN1Y3NTSEhMOVFndGxJMi02ZGlUVnhER3JpQ2wwUVRjQW9xd25iRG1Sd193bDByNUZiTm5mQ2g2TGxNZVI5VFU5NjROU3c5dDk2UFh0Q2JNME5PdVNnamF4d2pZLTN5bnd0VjNwMUhUa2pvdVVhaTg0YkpUT2lXRmJ6MGkxdUFmV0V1RmtkZDZvUzFZUQ?oc=5",
+        "domain": "es.concacaf.com",
         "language": "Spanish",
         "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
+        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
         "image": "",
         "matchedTeams": [],
         "tags": [],
@@ -526,6 +526,21 @@
         "discoveredBy": "Google News RSS"
       },
       {
+        "title": "México mantiene su racha triunfal ante Ecuador y avanza a los octavos de final - Concacaf | Official Website",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX2NIQmpqdGNKZ3ZyWDN2a2JMaURJTEY4TXpXMDY5ZW1WbVFOSDhTYTl5UzJZUGtUY1poQUZqU3JzaWt5R2NYRV85RWJjR1lXdTY0V1htem9YUno2YXREVThTYVBnVG12WUh0a2x4ZHdNTDlEblI1eFlzZjYtNVNmYXJpLWR1RFVrX1BZVUljYVlTSGtaUFJiamFDakNHOTN4aU5EUlNTNlJTcUxDSV96WnpaV3NRZ0lIcnp0RV9wSlNwRVVqQXk5N3JOOVRtallL?oc=5",
+        "domain": "es.concacaf.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 01 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico",
+          "Ecuador"
+        ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "México enfrenta a Ecuador en la Ronda de 32 - Concacaf | Official Website",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQm44V281Q2gzdmltWmVhQWNXT2ZBaEVjNzZ5UlNWYkdNSTBZU0p2VjV3eGdrTGQ3ZzBxRGM5eTFnSU1pYXJtV3BDVmVNcFBTNkVRdnFENjVsZnF1TjZBTkpwVkNPR2l0bDJWWnZ2Z2V3X0NBbGZCZEpWNUxsYllqVWNWbkZWWWIzam82RXJGRWFsVDdtcENLUVYyWWEwSWlQX3c?oc=5",
         "domain": "es.concacaf.com",
@@ -538,22 +553,6 @@
           "Ecuador"
         ],
         "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
-        "domain": "www.infobae.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Sat, 11 Jul 2026 07:00:00 GMT",
-        "image": "",
-        "matchedTeams": [
-          "Mexico"
-        ],
-        "tags": [
-          "sanción"
-        ],
         "discoveredBy": "Google News RSS"
       }
     ],
@@ -884,18 +883,6 @@
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "Perfil de Selección Copa Mundial de la FIFA 2026: Curazao - Concacaf | Official Website",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWZDS3YzbTN5QnR2QmFCUVFtajlHbGljVE9TNlZQeXN1Y3NTSEhMOVFndGxJMi02ZGlUVnhER3JpQ2wwUVRjQW9xd25iRG1Sd193bDByNUZiTm5mQ2g2TGxNZVI5VFU5NjROU3c5dDk2UFh0Q2JNME5PdVNnamF4d2pZLTN5bnd0VjNwMUhUa2pvdVVhaTg0YkpUT2lXRmJ6MGkxdUFmV0V1RmtkZDZvUzFZUQ?oc=5",
         "domain": "es.concacaf.com",
@@ -904,6 +891,20 @@
         "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
         "image": "",
         "matchedTeams": [],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "MILENIO. . ⚽ “Está bendito por los dioses”, Gianni Infantino elogió al Estadio Ciudad de México y destacó lo que significa que sea la sede del partido inaugural del Mundial. 🏆🔥\n\n📹 Enrique Martínez - Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOczl0TVVLZkZlakRkNmFSSzAwSXI3ak5LbWVyeXdOZlhjUE9CTVJCeW83ZlYxRG96T0hyNEh0alJ6T1dLZjRmbmhpUURybVBEeE1wcjYzZm1xRk9QUDNOb08wNlpWOXBiLXgtWERGcjdIM0JBbEpCZHhWZFA4QVNJSHpycVlOY2RmT1UzUmpRVERmenFaaTl2YXJVeHlXeVhxMUg4TzRyZG4xc3BRTVVxUkhpS19DZTVEVTEwRy1Lbmg3Vi16d0drd1BYN2RZaE1LaVhpVGhyRzBkMG1CT05aRWZxMEhLblJ4RGRHc0VaSQ?oc=5",
+        "domain": "www.facebook.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico"
+        ],
         "tags": [],
         "discoveredBy": "Google News RSS"
       }
@@ -966,18 +967,6 @@
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "Perfil de Selección Copa Mundial de la FIFA 2026: Curazao - Concacaf | Official Website",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWZDS3YzbTN5QnR2QmFCUVFtajlHbGljVE9TNlZQeXN1Y3NTSEhMOVFndGxJMi02ZGlUVnhER3JpQ2wwUVRjQW9xd25iRG1Sd193bDByNUZiTm5mQ2g2TGxNZVI5VFU5NjROU3c5dDk2UFh0Q2JNME5PdVNnamF4d2pZLTN5bnd0VjNwMUhUa2pvdVVhaTg0YkpUT2lXRmJ6MGkxdUFmV0V1RmtkZDZvUzFZUQ?oc=5",
         "domain": "es.concacaf.com",
@@ -986,6 +975,20 @@
         "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
         "image": "",
         "matchedTeams": [],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "MILENIO. . ⚽ “Está bendito por los dioses”, Gianni Infantino elogió al Estadio Ciudad de México y destacó lo que significa que sea la sede del partido inaugural del Mundial. 🏆🔥\n\n📹 Enrique Martínez - Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOczl0TVVLZkZlakRkNmFSSzAwSXI3ak5LbWVyeXdOZlhjUE9CTVJCeW83ZlYxRG96T0hyNEh0alJ6T1dLZjRmbmhpUURybVBEeE1wcjYzZm1xRk9QUDNOb08wNlpWOXBiLXgtWERGcjdIM0JBbEpCZHhWZFA4QVNJSHpycVlOY2RmT1UzUmpRVERmenFaaTl2YXJVeHlXeVhxMUg4TzRyZG4xc3BRTVVxUkhpS19DZTVEVTEwRy1Lbmg3Vi16d0drd1BYN2RZaE1LaVhpVGhyRzBkMG1CT05aRWZxMEhLblJ4RGRHc0VaSQ?oc=5",
+        "domain": "www.facebook.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico"
+        ],
         "tags": [],
         "discoveredBy": "Google News RSS"
       }
@@ -1048,18 +1051,6 @@
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "Perfil de Selección Copa Mundial de la FIFA 2026: Curazao - Concacaf | Official Website",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWZDS3YzbTN5QnR2QmFCUVFtajlHbGljVE9TNlZQeXN1Y3NTSEhMOVFndGxJMi02ZGlUVnhER3JpQ2wwUVRjQW9xd25iRG1Sd193bDByNUZiTm5mQ2g2TGxNZVI5VFU5NjROU3c5dDk2UFh0Q2JNME5PdVNnamF4d2pZLTN5bnd0VjNwMUhUa2pvdVVhaTg0YkpUT2lXRmJ6MGkxdUFmV0V1RmtkZDZvUzFZUQ?oc=5",
         "domain": "es.concacaf.com",
@@ -1068,6 +1059,20 @@
         "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
         "image": "",
         "matchedTeams": [],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "MILENIO. . ⚽ “Está bendito por los dioses”, Gianni Infantino elogió al Estadio Ciudad de México y destacó lo que significa que sea la sede del partido inaugural del Mundial. 🏆🔥\n\n📹 Enrique Martínez - Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOczl0TVVLZkZlakRkNmFSSzAwSXI3ak5LbWVyeXdOZlhjUE9CTVJCeW83ZlYxRG96T0hyNEh0alJ6T1dLZjRmbmhpUURybVBEeE1wcjYzZm1xRk9QUDNOb08wNlpWOXBiLXgtWERGcjdIM0JBbEpCZHhWZFA4QVNJSHpycVlOY2RmT1UzUmpRVERmenFaaTl2YXJVeHlXeVhxMUg4TzRyZG4xc3BRTVVxUkhpS19DZTVEVTEwRy1Lbmg3Vi16d0drd1BYN2RZaE1LaVhpVGhyRzBkMG1CT05aRWZxMEhLblJ4RGRHc0VaSQ?oc=5",
+        "domain": "www.facebook.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico"
+        ],
         "tags": [],
         "discoveredBy": "Google News RSS"
       }
@@ -1130,18 +1135,6 @@
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "Perfil de Selección Copa Mundial de la FIFA 2026: Curazao - Concacaf | Official Website",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWZDS3YzbTN5QnR2QmFCUVFtajlHbGljVE9TNlZQeXN1Y3NTSEhMOVFndGxJMi02ZGlUVnhER3JpQ2wwUVRjQW9xd25iRG1Sd193bDByNUZiTm5mQ2g2TGxNZVI5VFU5NjROU3c5dDk2UFh0Q2JNME5PdVNnamF4d2pZLTN5bnd0VjNwMUhUa2pvdVVhaTg0YkpUT2lXRmJ6MGkxdUFmV0V1RmtkZDZvUzFZUQ?oc=5",
         "domain": "es.concacaf.com",
@@ -1150,6 +1143,20 @@
         "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
         "image": "",
         "matchedTeams": [],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "MILENIO. . ⚽ “Está bendito por los dioses”, Gianni Infantino elogió al Estadio Ciudad de México y destacó lo que significa que sea la sede del partido inaugural del Mundial. 🏆🔥\n\n📹 Enrique Martínez - Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOczl0TVVLZkZlakRkNmFSSzAwSXI3ak5LbWVyeXdOZlhjUE9CTVJCeW83ZlYxRG96T0hyNEh0alJ6T1dLZjRmbmhpUURybVBEeE1wcjYzZm1xRk9QUDNOb08wNlpWOXBiLXgtWERGcjdIM0JBbEpCZHhWZFA4QVNJSHpycVlOY2RmT1UzUmpRVERmenFaaTl2YXJVeHlXeVhxMUg4TzRyZG4xc3BRTVVxUkhpS19DZTVEVTEwRy1Lbmg3Vi16d0drd1BYN2RZaE1LaVhpVGhyRzBkMG1CT05aRWZxMEhLblJ4RGRHc0VaSQ?oc=5",
+        "domain": "www.facebook.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico"
+        ],
         "tags": [],
         "discoveredBy": "Google News RSS"
       }
@@ -1212,18 +1219,6 @@
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "Perfil de Selección Copa Mundial de la FIFA 2026: Curazao - Concacaf | Official Website",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWZDS3YzbTN5QnR2QmFCUVFtajlHbGljVE9TNlZQeXN1Y3NTSEhMOVFndGxJMi02ZGlUVnhER3JpQ2wwUVRjQW9xd25iRG1Sd193bDByNUZiTm5mQ2g2TGxNZVI5VFU5NjROU3c5dDk2UFh0Q2JNME5PdVNnamF4d2pZLTN5bnd0VjNwMUhUa2pvdVVhaTg0YkpUT2lXRmJ6MGkxdUFmV0V1RmtkZDZvUzFZUQ?oc=5",
         "domain": "es.concacaf.com",
@@ -1232,6 +1227,20 @@
         "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
         "image": "",
         "matchedTeams": [],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "MILENIO. . ⚽ “Está bendito por los dioses”, Gianni Infantino elogió al Estadio Ciudad de México y destacó lo que significa que sea la sede del partido inaugural del Mundial. 🏆🔥\n\n📹 Enrique Martínez - Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOczl0TVVLZkZlakRkNmFSSzAwSXI3ak5LbWVyeXdOZlhjUE9CTVJCeW83ZlYxRG96T0hyNEh0alJ6T1dLZjRmbmhpUURybVBEeE1wcjYzZm1xRk9QUDNOb08wNlpWOXBiLXgtWERGcjdIM0JBbEpCZHhWZFA4QVNJSHpycVlOY2RmT1UzUmpRVERmenFaaTl2YXJVeHlXeVhxMUg4TzRyZG4xc3BRTVVxUkhpS19DZTVEVTEwRy1Lbmg3Vi16d0drd1BYN2RZaE1LaVhpVGhyRzBkMG1CT05aRWZxMEhLblJ4RGRHc0VaSQ?oc=5",
+        "domain": "www.facebook.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico"
+        ],
         "tags": [],
         "discoveredBy": "Google News RSS"
       }
@@ -1294,18 +1303,6 @@
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "Perfil de Selección Copa Mundial de la FIFA 2026: Curazao - Concacaf | Official Website",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWZDS3YzbTN5QnR2QmFCUVFtajlHbGljVE9TNlZQeXN1Y3NTSEhMOVFndGxJMi02ZGlUVnhER3JpQ2wwUVRjQW9xd25iRG1Sd193bDByNUZiTm5mQ2g2TGxNZVI5VFU5NjROU3c5dDk2UFh0Q2JNME5PdVNnamF4d2pZLTN5bnd0VjNwMUhUa2pvdVVhaTg0YkpUT2lXRmJ6MGkxdUFmV0V1RmtkZDZvUzFZUQ?oc=5",
         "domain": "es.concacaf.com",
@@ -1314,6 +1311,20 @@
         "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
         "image": "",
         "matchedTeams": [],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "MILENIO. . ⚽ “Está bendito por los dioses”, Gianni Infantino elogió al Estadio Ciudad de México y destacó lo que significa que sea la sede del partido inaugural del Mundial. 🏆🔥\n\n📹 Enrique Martínez - Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOczl0TVVLZkZlakRkNmFSSzAwSXI3ak5LbWVyeXdOZlhjUE9CTVJCeW83ZlYxRG96T0hyNEh0alJ6T1dLZjRmbmhpUURybVBEeE1wcjYzZm1xRk9QUDNOb08wNlpWOXBiLXgtWERGcjdIM0JBbEpCZHhWZFA4QVNJSHpycVlOY2RmT1UzUmpRVERmenFaaTl2YXJVeHlXeVhxMUg4TzRyZG4xc3BRTVVxUkhpS19DZTVEVTEwRy1Lbmg3Vi16d0drd1BYN2RZaE1LaVhpVGhyRzBkMG1CT05aRWZxMEhLblJ4RGRHc0VaSQ?oc=5",
+        "domain": "www.facebook.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico"
+        ],
         "tags": [],
         "discoveredBy": "Google News RSS"
       }
@@ -1376,18 +1387,6 @@
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "Perfil de Selección Copa Mundial de la FIFA 2026: Curazao - Concacaf | Official Website",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWZDS3YzbTN5QnR2QmFCUVFtajlHbGljVE9TNlZQeXN1Y3NTSEhMOVFndGxJMi02ZGlUVnhER3JpQ2wwUVRjQW9xd25iRG1Sd193bDByNUZiTm5mQ2g2TGxNZVI5VFU5NjROU3c5dDk2UFh0Q2JNME5PdVNnamF4d2pZLTN5bnd0VjNwMUhUa2pvdVVhaTg0YkpUT2lXRmJ6MGkxdUFmV0V1RmtkZDZvUzFZUQ?oc=5",
         "domain": "es.concacaf.com",
@@ -1396,6 +1395,20 @@
         "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
         "image": "",
         "matchedTeams": [],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "MILENIO. . ⚽ “Está bendito por los dioses”, Gianni Infantino elogió al Estadio Ciudad de México y destacó lo que significa que sea la sede del partido inaugural del Mundial. 🏆🔥\n\n📹 Enrique Martínez - Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOczl0TVVLZkZlakRkNmFSSzAwSXI3ak5LbWVyeXdOZlhjUE9CTVJCeW83ZlYxRG96T0hyNEh0alJ6T1dLZjRmbmhpUURybVBEeE1wcjYzZm1xRk9QUDNOb08wNlpWOXBiLXgtWERGcjdIM0JBbEpCZHhWZFA4QVNJSHpycVlOY2RmT1UzUmpRVERmenFaaTl2YXJVeHlXeVhxMUg4TzRyZG4xc3BRTVVxUkhpS19DZTVEVTEwRy1Lbmg3Vi16d0drd1BYN2RZaE1LaVhpVGhyRzBkMG1CT05aRWZxMEhLblJ4RGRHc0VaSQ?oc=5",
+        "domain": "www.facebook.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico"
+        ],
         "tags": [],
         "discoveredBy": "Google News RSS"
       }
@@ -1458,18 +1471,6 @@
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "Perfil de Selección Copa Mundial de la FIFA 2026: Curazao - Concacaf | Official Website",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWZDS3YzbTN5QnR2QmFCUVFtajlHbGljVE9TNlZQeXN1Y3NTSEhMOVFndGxJMi02ZGlUVnhER3JpQ2wwUVRjQW9xd25iRG1Sd193bDByNUZiTm5mQ2g2TGxNZVI5VFU5NjROU3c5dDk2UFh0Q2JNME5PdVNnamF4d2pZLTN5bnd0VjNwMUhUa2pvdVVhaTg0YkpUT2lXRmJ6MGkxdUFmV0V1RmtkZDZvUzFZUQ?oc=5",
         "domain": "es.concacaf.com",
@@ -1478,6 +1479,20 @@
         "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
         "image": "",
         "matchedTeams": [],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "MILENIO. . ⚽ “Está bendito por los dioses”, Gianni Infantino elogió al Estadio Ciudad de México y destacó lo que significa que sea la sede del partido inaugural del Mundial. 🏆🔥\n\n📹 Enrique Martínez - Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOczl0TVVLZkZlakRkNmFSSzAwSXI3ak5LbWVyeXdOZlhjUE9CTVJCeW83ZlYxRG96T0hyNEh0alJ6T1dLZjRmbmhpUURybVBEeE1wcjYzZm1xRk9QUDNOb08wNlpWOXBiLXgtWERGcjdIM0JBbEpCZHhWZFA4QVNJSHpycVlOY2RmT1UzUmpRVERmenFaaTl2YXJVeHlXeVhxMUg4TzRyZG4xc3BRTVVxUkhpS19DZTVEVTEwRy1Lbmg3Vi16d0drd1BYN2RZaE1LaVhpVGhyRzBkMG1CT05aRWZxMEhLblJ4RGRHc0VaSQ?oc=5",
+        "domain": "www.facebook.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico"
+        ],
         "tags": [],
         "discoveredBy": "Google News RSS"
       }
@@ -1631,18 +1646,6 @@
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "Perfil de Selección Copa Mundial de la FIFA 2026: Curazao - Concacaf | Official Website",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWZDS3YzbTN5QnR2QmFCUVFtajlHbGljVE9TNlZQeXN1Y3NTSEhMOVFndGxJMi02ZGlUVnhER3JpQ2wwUVRjQW9xd25iRG1Sd193bDByNUZiTm5mQ2g2TGxNZVI5VFU5NjROU3c5dDk2UFh0Q2JNME5PdVNnamF4d2pZLTN5bnd0VjNwMUhUa2pvdVVhaTg0YkpUT2lXRmJ6MGkxdUFmV0V1RmtkZDZvUzFZUQ?oc=5",
         "domain": "es.concacaf.com",
@@ -1651,6 +1654,20 @@
         "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
         "image": "",
         "matchedTeams": [],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "MILENIO. . ⚽ “Está bendito por los dioses”, Gianni Infantino elogió al Estadio Ciudad de México y destacó lo que significa que sea la sede del partido inaugural del Mundial. 🏆🔥\n\n📹 Enrique Martínez - Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOczl0TVVLZkZlakRkNmFSSzAwSXI3ak5LbWVyeXdOZlhjUE9CTVJCeW83ZlYxRG96T0hyNEh0alJ6T1dLZjRmbmhpUURybVBEeE1wcjYzZm1xRk9QUDNOb08wNlpWOXBiLXgtWERGcjdIM0JBbEpCZHhWZFA4QVNJSHpycVlOY2RmT1UzUmpRVERmenFaaTl2YXJVeHlXeVhxMUg4TzRyZG4xc3BRTVVxUkhpS19DZTVEVTEwRy1Lbmg3Vi16d0drd1BYN2RZaE1LaVhpVGhyRzBkMG1CT05aRWZxMEhLblJ4RGRHc0VaSQ?oc=5",
+        "domain": "www.facebook.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico"
+        ],
         "tags": [],
         "discoveredBy": "Google News RSS"
       }
@@ -1713,18 +1730,6 @@
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "Perfil de Selección Copa Mundial de la FIFA 2026: Curazao - Concacaf | Official Website",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWZDS3YzbTN5QnR2QmFCUVFtajlHbGljVE9TNlZQeXN1Y3NTSEhMOVFndGxJMi02ZGlUVnhER3JpQ2wwUVRjQW9xd25iRG1Sd193bDByNUZiTm5mQ2g2TGxNZVI5VFU5NjROU3c5dDk2UFh0Q2JNME5PdVNnamF4d2pZLTN5bnd0VjNwMUhUa2pvdVVhaTg0YkpUT2lXRmJ6MGkxdUFmV0V1RmtkZDZvUzFZUQ?oc=5",
         "domain": "es.concacaf.com",
@@ -1733,6 +1738,20 @@
         "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
         "image": "",
         "matchedTeams": [],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "MILENIO. . ⚽ “Está bendito por los dioses”, Gianni Infantino elogió al Estadio Ciudad de México y destacó lo que significa que sea la sede del partido inaugural del Mundial. 🏆🔥\n\n📹 Enrique Martínez - Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOczl0TVVLZkZlakRkNmFSSzAwSXI3ak5LbWVyeXdOZlhjUE9CTVJCeW83ZlYxRG96T0hyNEh0alJ6T1dLZjRmbmhpUURybVBEeE1wcjYzZm1xRk9QUDNOb08wNlpWOXBiLXgtWERGcjdIM0JBbEpCZHhWZFA4QVNJSHpycVlOY2RmT1UzUmpRVERmenFaaTl2YXJVeHlXeVhxMUg4TzRyZG4xc3BRTVVxUkhpS19DZTVEVTEwRy1Lbmg3Vi16d0drd1BYN2RZaE1LaVhpVGhyRzBkMG1CT05aRWZxMEhLblJ4RGRHc0VaSQ?oc=5",
+        "domain": "www.facebook.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico"
+        ],
         "tags": [],
         "discoveredBy": "Google News RSS"
       }
@@ -1795,18 +1814,6 @@
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "Perfil de Selección Copa Mundial de la FIFA 2026: Curazao - Concacaf | Official Website",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWZDS3YzbTN5QnR2QmFCUVFtajlHbGljVE9TNlZQeXN1Y3NTSEhMOVFndGxJMi02ZGlUVnhER3JpQ2wwUVRjQW9xd25iRG1Sd193bDByNUZiTm5mQ2g2TGxNZVI5VFU5NjROU3c5dDk2UFh0Q2JNME5PdVNnamF4d2pZLTN5bnd0VjNwMUhUa2pvdVVhaTg0YkpUT2lXRmJ6MGkxdUFmV0V1RmtkZDZvUzFZUQ?oc=5",
         "domain": "es.concacaf.com",
@@ -1815,6 +1822,20 @@
         "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
         "image": "",
         "matchedTeams": [],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "MILENIO. . ⚽ “Está bendito por los dioses”, Gianni Infantino elogió al Estadio Ciudad de México y destacó lo que significa que sea la sede del partido inaugural del Mundial. 🏆🔥\n\n📹 Enrique Martínez - Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOczl0TVVLZkZlakRkNmFSSzAwSXI3ak5LbWVyeXdOZlhjUE9CTVJCeW83ZlYxRG96T0hyNEh0alJ6T1dLZjRmbmhpUURybVBEeE1wcjYzZm1xRk9QUDNOb08wNlpWOXBiLXgtWERGcjdIM0JBbEpCZHhWZFA4QVNJSHpycVlOY2RmT1UzUmpRVERmenFaaTl2YXJVeHlXeVhxMUg4TzRyZG4xc3BRTVVxUkhpS19DZTVEVTEwRy1Lbmg3Vi16d0drd1BYN2RZaE1LaVhpVGhyRzBkMG1CT05aRWZxMEhLblJ4RGRHc0VaSQ?oc=5",
+        "domain": "www.facebook.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico"
+        ],
         "tags": [],
         "discoveredBy": "Google News RSS"
       }
@@ -1877,18 +1898,6 @@
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "Perfil de Selección Copa Mundial de la FIFA 2026: Curazao - Concacaf | Official Website",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWZDS3YzbTN5QnR2QmFCUVFtajlHbGljVE9TNlZQeXN1Y3NTSEhMOVFndGxJMi02ZGlUVnhER3JpQ2wwUVRjQW9xd25iRG1Sd193bDByNUZiTm5mQ2g2TGxNZVI5VFU5NjROU3c5dDk2UFh0Q2JNME5PdVNnamF4d2pZLTN5bnd0VjNwMUhUa2pvdVVhaTg0YkpUT2lXRmJ6MGkxdUFmV0V1RmtkZDZvUzFZUQ?oc=5",
         "domain": "es.concacaf.com",
@@ -1897,6 +1906,20 @@
         "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
         "image": "",
         "matchedTeams": [],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "MILENIO. . ⚽ “Está bendito por los dioses”, Gianni Infantino elogió al Estadio Ciudad de México y destacó lo que significa que sea la sede del partido inaugural del Mundial. 🏆🔥\n\n📹 Enrique Martínez - Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOczl0TVVLZkZlakRkNmFSSzAwSXI3ak5LbWVyeXdOZlhjUE9CTVJCeW83ZlYxRG96T0hyNEh0alJ6T1dLZjRmbmhpUURybVBEeE1wcjYzZm1xRk9QUDNOb08wNlpWOXBiLXgtWERGcjdIM0JBbEpCZHhWZFA4QVNJSHpycVlOY2RmT1UzUmpRVERmenFaaTl2YXJVeHlXeVhxMUg4TzRyZG4xc3BRTVVxUkhpS19DZTVEVTEwRy1Lbmg3Vi16d0drd1BYN2RZaE1LaVhpVGhyRzBkMG1CT05aRWZxMEhLblJ4RGRHc0VaSQ?oc=5",
+        "domain": "www.facebook.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico"
+        ],
         "tags": [],
         "discoveredBy": "Google News RSS"
       }
@@ -1959,18 +1982,6 @@
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "Perfil de Selección Copa Mundial de la FIFA 2026: Curazao - Concacaf | Official Website",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWZDS3YzbTN5QnR2QmFCUVFtajlHbGljVE9TNlZQeXN1Y3NTSEhMOVFndGxJMi02ZGlUVnhER3JpQ2wwUVRjQW9xd25iRG1Sd193bDByNUZiTm5mQ2g2TGxNZVI5VFU5NjROU3c5dDk2UFh0Q2JNME5PdVNnamF4d2pZLTN5bnd0VjNwMUhUa2pvdVVhaTg0YkpUT2lXRmJ6MGkxdUFmV0V1RmtkZDZvUzFZUQ?oc=5",
         "domain": "es.concacaf.com",
@@ -1979,6 +1990,20 @@
         "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
         "image": "",
         "matchedTeams": [],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "MILENIO. . ⚽ “Está bendito por los dioses”, Gianni Infantino elogió al Estadio Ciudad de México y destacó lo que significa que sea la sede del partido inaugural del Mundial. 🏆🔥\n\n📹 Enrique Martínez - Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOczl0TVVLZkZlakRkNmFSSzAwSXI3ak5LbWVyeXdOZlhjUE9CTVJCeW83ZlYxRG96T0hyNEh0alJ6T1dLZjRmbmhpUURybVBEeE1wcjYzZm1xRk9QUDNOb08wNlpWOXBiLXgtWERGcjdIM0JBbEpCZHhWZFA4QVNJSHpycVlOY2RmT1UzUmpRVERmenFaaTl2YXJVeHlXeVhxMUg4TzRyZG4xc3BRTVVxUkhpS19DZTVEVTEwRy1Lbmg3Vi16d0drd1BYN2RZaE1LaVhpVGhyRzBkMG1CT05aRWZxMEhLblJ4RGRHc0VaSQ?oc=5",
+        "domain": "www.facebook.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico"
+        ],
         "tags": [],
         "discoveredBy": "Google News RSS"
       }
@@ -2041,18 +2066,6 @@
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "Perfil de Selección Copa Mundial de la FIFA 2026: Curazao - Concacaf | Official Website",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWZDS3YzbTN5QnR2QmFCUVFtajlHbGljVE9TNlZQeXN1Y3NTSEhMOVFndGxJMi02ZGlUVnhER3JpQ2wwUVRjQW9xd25iRG1Sd193bDByNUZiTm5mQ2g2TGxNZVI5VFU5NjROU3c5dDk2UFh0Q2JNME5PdVNnamF4d2pZLTN5bnd0VjNwMUhUa2pvdVVhaTg0YkpUT2lXRmJ6MGkxdUFmV0V1RmtkZDZvUzFZUQ?oc=5",
         "domain": "es.concacaf.com",
@@ -2061,6 +2074,20 @@
         "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
         "image": "",
         "matchedTeams": [],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "MILENIO. . ⚽ “Está bendito por los dioses”, Gianni Infantino elogió al Estadio Ciudad de México y destacó lo que significa que sea la sede del partido inaugural del Mundial. 🏆🔥\n\n📹 Enrique Martínez - Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOczl0TVVLZkZlakRkNmFSSzAwSXI3ak5LbWVyeXdOZlhjUE9CTVJCeW83ZlYxRG96T0hyNEh0alJ6T1dLZjRmbmhpUURybVBEeE1wcjYzZm1xRk9QUDNOb08wNlpWOXBiLXgtWERGcjdIM0JBbEpCZHhWZFA4QVNJSHpycVlOY2RmT1UzUmpRVERmenFaaTl2YXJVeHlXeVhxMUg4TzRyZG4xc3BRTVVxUkhpS19DZTVEVTEwRy1Lbmg3Vi16d0drd1BYN2RZaE1LaVhpVGhyRzBkMG1CT05aRWZxMEhLblJ4RGRHc0VaSQ?oc=5",
+        "domain": "www.facebook.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico"
+        ],
         "tags": [],
         "discoveredBy": "Google News RSS"
       }
@@ -2123,18 +2150,6 @@
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "Perfil de Selección Copa Mundial de la FIFA 2026: Curazao - Concacaf | Official Website",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWZDS3YzbTN5QnR2QmFCUVFtajlHbGljVE9TNlZQeXN1Y3NTSEhMOVFndGxJMi02ZGlUVnhER3JpQ2wwUVRjQW9xd25iRG1Sd193bDByNUZiTm5mQ2g2TGxNZVI5VFU5NjROU3c5dDk2UFh0Q2JNME5PdVNnamF4d2pZLTN5bnd0VjNwMUhUa2pvdVVhaTg0YkpUT2lXRmJ6MGkxdUFmV0V1RmtkZDZvUzFZUQ?oc=5",
         "domain": "es.concacaf.com",
@@ -2143,6 +2158,20 @@
         "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
         "image": "",
         "matchedTeams": [],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "MILENIO. . ⚽ “Está bendito por los dioses”, Gianni Infantino elogió al Estadio Ciudad de México y destacó lo que significa que sea la sede del partido inaugural del Mundial. 🏆🔥\n\n📹 Enrique Martínez - Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOczl0TVVLZkZlakRkNmFSSzAwSXI3ak5LbWVyeXdOZlhjUE9CTVJCeW83ZlYxRG96T0hyNEh0alJ6T1dLZjRmbmhpUURybVBEeE1wcjYzZm1xRk9QUDNOb08wNlpWOXBiLXgtWERGcjdIM0JBbEpCZHhWZFA4QVNJSHpycVlOY2RmT1UzUmpRVERmenFaaTl2YXJVeHlXeVhxMUg4TzRyZG4xc3BRTVVxUkhpS19DZTVEVTEwRy1Lbmg3Vi16d0drd1BYN2RZaE1LaVhpVGhyRzBkMG1CT05aRWZxMEhLblJ4RGRHc0VaSQ?oc=5",
+        "domain": "www.facebook.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico"
+        ],
         "tags": [],
         "discoveredBy": "Google News RSS"
       }
@@ -2205,18 +2234,6 @@
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "Perfil de Selección Copa Mundial de la FIFA 2026: Curazao - Concacaf | Official Website",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWZDS3YzbTN5QnR2QmFCUVFtajlHbGljVE9TNlZQeXN1Y3NTSEhMOVFndGxJMi02ZGlUVnhER3JpQ2wwUVRjQW9xd25iRG1Sd193bDByNUZiTm5mQ2g2TGxNZVI5VFU5NjROU3c5dDk2UFh0Q2JNME5PdVNnamF4d2pZLTN5bnd0VjNwMUhUa2pvdVVhaTg0YkpUT2lXRmJ6MGkxdUFmV0V1RmtkZDZvUzFZUQ?oc=5",
         "domain": "es.concacaf.com",
@@ -2225,6 +2242,20 @@
         "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
         "image": "",
         "matchedTeams": [],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "MILENIO. . ⚽ “Está bendito por los dioses”, Gianni Infantino elogió al Estadio Ciudad de México y destacó lo que significa que sea la sede del partido inaugural del Mundial. 🏆🔥\n\n📹 Enrique Martínez - Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOczl0TVVLZkZlakRkNmFSSzAwSXI3ak5LbWVyeXdOZlhjUE9CTVJCeW83ZlYxRG96T0hyNEh0alJ6T1dLZjRmbmhpUURybVBEeE1wcjYzZm1xRk9QUDNOb08wNlpWOXBiLXgtWERGcjdIM0JBbEpCZHhWZFA4QVNJSHpycVlOY2RmT1UzUmpRVERmenFaaTl2YXJVeHlXeVhxMUg4TzRyZG4xc3BRTVVxUkhpS19DZTVEVTEwRy1Lbmg3Vi16d0drd1BYN2RZaE1LaVhpVGhyRzBkMG1CT05aRWZxMEhLblJ4RGRHc0VaSQ?oc=5",
+        "domain": "www.facebook.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico"
+        ],
         "tags": [],
         "discoveredBy": "Google News RSS"
       }
