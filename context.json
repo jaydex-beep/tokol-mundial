@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-21T15:09:54.251265Z",
+    "updatedAt": "2026-12-22T00:31:08.459138Z",
     "source": "Google News RSS",
     "articleCount": 60,
     "queryCount": 1,
@@ -123,7 +123,7 @@
     },
     {
       "title": "Más de un millón de aficionados celebra en CDMX tras triunfo de México ante Ecuador en el Mundial 2026 - Infobae",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPLV9nTEZ6WUN0cWpKTUZkLWdDSXNwX2tZbERNZ3R3WTRwQW56MjFwMDJRZXhXME43anZMbUhWd1g0STZzZXIwVzRGZ0xRWnNRQnRTb3NoNjdhdk9VSXJsbTdxb1E2dWU1NVRlNTVMeG0yMXhOUmI1dUNkSGd6WGpZdXJUeUFVOThYbHlrU1Z5c2syZFctZGFlWjRMT3JhUVVhUmxYOEZaT2lib2R1TjlTamRmVnFmMnkwcHVNN3g5NURkY1Vwc2hBazhFVVJEYWVEU2hHUmplVXNPcUZrQlE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPLV9nTEZ6WUN0cWpKTUZkLWdDSXNwX2tZbERNZ3R3WTRwQW56MjFwMDJRZXhXME43anZMbUhWd1g0STZzZXIwVzRGZ0xRWnNRQnRTb3NoNjdhdk9VSXJsbTdxb1E2dWU1NVRlNTVMeG0yMXhOUmI1dUNkSGd6WGpZdXJUeUFVOThYbHlrU1Z5c2syZFctZGFlWjRMT3JhUVVhUmxYOEZaT2lib2R1TjlTamRmVnFmMnkwcHVNN3g5NURkY1Vwc2hBazhFVVJEYWVEU2hHUmplVXNPcUZrQlHSAfgBQVVfeXFMTnUwY0VpRk1Falhac1pFeDNxSXVodm1JUTZOYzZzM2FTeGhwallLcWMxekU1T2twbnc2a1J5d1ZZbWFKc0d5RGQ4UHFYc2tpWFVhajRlTHVHeDFyeldETzhScGotY1RLVmlIbzBEeGtZZXJxbk9BR0t2ZXVlQjJHb1NSSDgyaXRPbDA4ZTJyRU5FblRlMFNmcXhWRnFTek9fWk1pN1E1SmVqS0tyYzh5ZTJXZEY3dUJTQXFMenViX2RYRmU0c25hcUN6WFVtT3Z1RS1SYi1MZVh3R042M01PT2NuQTJsYTFrR05uc0F3SFlaUUV6ZnI0Q0U?oc=5",
       "domain": "www.infobae.com",
       "language": "Spanish",
       "sourceCountry": "",
@@ -152,17 +152,20 @@
       "discoveredBy": "Google News RSS"
     },
     {
-      "title": "¿Qué Fan Fest tiene el mejor ambiente en México y por qué? - ESPN México",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS0RUSE4xQUZJeWxyMG5VOUdoY185NklwVExKdHFKUnN0aWpBejlSenJkNzdrMWZkNl9xLUwtSi1fWHk2bm5abTVlaGZuTDhLZDZHQlVLck9YaTlWN19CQ0ZkcDNRS2ZxZ2hhcGdXaHpYUDM4dzdTdUowekFBekI4aVBwbkpPN0RhdXZCVzFudjZrQzNGclJGLVdrMXdYd2wyVjVIZ0QxVTc2bjJYNDR0bkJ3WHFUYkRnMlBoLUlvOA?oc=5",
-      "domain": "www.espn.com.mx",
+      "title": "México-Ecuador en el Mundial 2026 en vivo: Resultado, alineaciones y estadísticas en los 16avos de fútbol - Olympics",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOXN6QzU0T2NwSWhydUdFQk4wRU1DbkR2N3lWVDUyM3RYQmxBZVVqZGs4Ry1WUWJnbG8xV2ZsTkM3MjZ6R0VHRnVfMGNmRjgzb0J3U3NFZUhCSlhmc3l4dW90aExhRHZRXzlQOUloVlJrREQxc19KOVlhTjdvZ2xiMlRlRHRRNzFmVXN0YWItU21qVFhkaHNyYjRkZzg4R2JPZWtMSFlQT0c3NlgzSGtnbWhzM3Zidw?oc=5",
+      "domain": "www.olympics.com",
       "language": "Spanish",
       "sourceCountry": "",
-      "seenDate": "Tue, 23 Jun 2026 07:00:00 GMT",
+      "seenDate": "Tue, 30 Jun 2026 07:00:00 GMT",
       "image": "",
       "matchedTeams": [
-        "Mexico"
+        "Mexico",
+        "Ecuador"
       ],
-      "tags": [],
+      "tags": [
+        "alineación"
+      ],
       "discoveredBy": "Google News RSS"
     },
     {
@@ -176,20 +179,6 @@
       "matchedTeams": [
         "Belgium",
         "USA"
-      ],
-      "tags": [],
-      "discoveredBy": "Google News RSS"
-    },
-    {
-      "title": "México termina invicto en el Grupo A con victoria sobre Chequia - Concacaf | Official Website",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSjdkVGpESEhHZ0JzZk5hWXpqRkZYd2hOVUVNbXJTYS15OXNZN2Z5YlBYcUJHaktRMm9kRFpVUHpzVk5DOXpUcmJYOWV5dzBwUjE4OFZNbC1Obmp5cjExSk9nYzRRMGF6ZEpUMEdJekladTdzMGxPaU12a0dBbW9Jb0FYUEt1ME9uTGozS2htRFlsc3YtdnZnOHVSUllwQVlnelpnTjFEQnBETUdET1dIRXZkMTlteHEwQk0yag?oc=5",
-      "domain": "es.concacaf.com",
-      "language": "Spanish",
-      "sourceCountry": "",
-      "seenDate": "Thu, 25 Jun 2026 07:00:00 GMT",
-      "image": "",
-      "matchedTeams": [
-        "Mexico"
       ],
       "tags": [],
       "discoveredBy": "Google News RSS"
@@ -292,24 +281,24 @@
       ],
       "tags": [],
       "discoveredBy": "Google News RSS"
+    },
+    {
+      "title": "\"2018 FIFA World Cup Russia\" Group G: Belgium vs. Panama (Episodio de TV 2018) - Blas Pérez como Self - Panama - IMDb",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSmE3LWtWUmVoWmJRV1ZNSTlIR1N1Z0h1UFhKcUJTaUZRUnJkckUxWUNWWndaMzBPT2NTZ1JxaXZoZ1dTUm9ldUFsN3pQSUhMY1lHT3EyaHJGYjFNWVhHeGJMR2tNN0I0OTNZQ2tpa1pndGs3bktPVW5iSlRIOUV6RTBOSDd5UlMzY3I0?oc=5",
+      "domain": "www.imdb.com",
+      "language": "Spanish",
+      "sourceCountry": "",
+      "seenDate": "Sun, 06 Dec 2026 10:13:28 GMT",
+      "image": "",
+      "matchedTeams": [
+        "Belgium"
+      ],
+      "tags": [],
+      "discoveredBy": "Google News RSS"
     }
   ],
   "matches": {
     "ce017bea1a26252278053ce759e2416b": [
-      {
-        "title": "Iraq Vs Norway | FIFA World Cup - Concacaf | Official Website",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbXZ5RVpVdTRpTXBONGpZLTRZZEx0MjlsazYweGdLRFZNN3pNTjduX1Jmck5UY0E3WXhGQThBeU1LLVBFNjJuZTNfWG1KUGVkMS1iMnFXWTVoZjlMbzEtTjVjdTdQM2JZQWJuMUFaRW1nS3lqNG9vSDdDYjcyT1RET29HNGxMcmtVeER1NWlEUTNBWm8zZU42MDhqWnhhcmY1cFBPSVR1QXRNNTNGdzF3WlpzMHVwWk9aZXF6Qw?oc=5",
-        "domain": "es.concacaf.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Mon, 22 Jun 2026 02:26:14 GMT",
-        "image": "",
-        "matchedTeams": [
-          "Norway"
-        ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
       {
         "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
@@ -321,6 +310,23 @@
         "matchedTeams": [],
         "tags": [
           "sanción"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "México-Ecuador en el Mundial 2026 en vivo: Resultado, alineaciones y estadísticas en los 16avos de fútbol - Olympics",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOXN6QzU0T2NwSWhydUdFQk4wRU1DbkR2N3lWVDUyM3RYQmxBZVVqZGs4Ry1WUWJnbG8xV2ZsTkM3MjZ6R0VHRnVfMGNmRjgzb0J3U3NFZUhCSlhmc3l4dW90aExhRHZRXzlQOUloVlJrREQxc19KOVlhTjdvZ2xiMlRlRHRRNzFmVXN0YWItU21qVFhkaHNyYjRkZzg4R2JPZWtMSFlQT0c3NlgzSGtnbWhzM3Zidw?oc=5",
+        "domain": "www.olympics.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Tue, 30 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico",
+          "Ecuador"
+        ],
+        "tags": [
+          "alineación"
         ],
         "discoveredBy": "Google News RSS"
       },
@@ -355,20 +361,20 @@
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
+        "title": "Perfil de Selección Copa Mundial de la FIFA 2026: Curazao - Concacaf | Official Website",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWZDS3YzbTN5QnR2QmFCUVFtajlHbGljVE9TNlZQeXN1Y3NTSEhMOVFndGxJMi02ZGlUVnhER3JpQ2wwUVRjQW9xd25iRG1Sd193bDByNUZiTm5mQ2g2TGxNZVI5VFU5NjROU3c5dDk2UFh0Q2JNME5PdVNnamF4d2pZLTN5bnd0VjNwMUhUa2pvdVVhaTg0YkpUT2lXRmJ6MGkxdUFmV0V1RmtkZDZvUzFZUQ?oc=5",
+        "domain": "es.concacaf.com",
         "language": "Spanish",
         "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
+        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
         "image": "",
         "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "Perfil de Selección Copa Mundial de la FIFA 2026: Curazao - Concacaf | Official Website",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWZDS3YzbTN5QnR2QmFCUVFtajlHbGljVE9TNlZQeXN1Y3NTSEhMOVFndGxJMi02ZGlUVnhER3JpQ2wwUVRjQW9xd25iRG1Sd193bDByNUZiTm5mQ2g2TGxNZVI5VFU5NjROU3c5dDk2UFh0Q2JNME5PdVNnamF4d2pZLTN5bnd0VjNwMUhUa2pvdVVhaTg0YkpUT2lXRmJ6MGkxdUFmV0V1RmtkZDZvUzFZUQ?oc=5",
+        "title": "Concacaf lanza The Call Up: la campaña oficial de narradores del 41 Diamonds Collective para la Copa Mundial de FIFA 2026 - Concacaf | Official Website",
+        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOaFRuVVFfTjZVSkwxbm83NXY4YnMxOUIzTVVwcHJjdkFCX1htMWdTREt0Ti1JU2loc3FXN2J5bjJNUmRzZl9sUVh4T2xLR0h1SHM1bHlJVVlRSGt3cTlCMXF0Z2cyRWlxNHhpUE1ublF2RkNVRHlUb3dWMGNXV0tpY0JkYkNpWjB3b2ZOVzZLc1JNb3JMblNyR3lQMzYyczRsWThpWUZvYW9lZFUyZTNBNEJwZmRjT2VjMlBYMG1ha2ZsbFVLOUFDdHlSMEFZd042RmlZSThWcE5WcjQzVjNHYm54T3RLNXE3U3VtLUlra2gxcU9NV01KdVRqdXFmeGlyanhqdTg0TUw?oc=5",
         "domain": "es.concacaf.com",
         "language": "Spanish",
         "sourceCountry": "",
@@ -424,6 +430,23 @@
         "discoveredBy": "Google News RSS"
       },
       {
+        "title": "México-Ecuador en el Mundial 2026 en vivo: Resultado, alineaciones y estadísticas en los 16avos de fútbol - Olympics",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOXN6QzU0T2NwSWhydUdFQk4wRU1DbkR2N3lWVDUyM3RYQmxBZVVqZGs4Ry1WUWJnbG8xV2ZsTkM3MjZ6R0VHRnVfMGNmRjgzb0J3U3NFZUhCSlhmc3l4dW90aExhRHZRXzlQOUloVlJrREQxc19KOVlhTjdvZ2xiMlRlRHRRNzFmVXN0YWItU21qVFhkaHNyYjRkZzg4R2JPZWtMSFlQT0c3NlgzSGtnbWhzM3Zidw?oc=5",
+        "domain": "www.olympics.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Tue, 30 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico",
+          "Ecuador"
+        ],
+        "tags": [
+          "alineación"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -437,18 +460,6 @@
         "tags": [
           "sanción"
         ],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [],
         "discoveredBy": "Google News RSS"
       },
       {
@@ -466,8 +477,25 @@
     ],
     "f58c55a9da96af562c31b7c5cca40187": [
       {
+        "title": "México-Ecuador en el Mundial 2026 en vivo: Resultado, alineaciones y estadísticas en los 16avos de fútbol - Olympics",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOXN6QzU0T2NwSWhydUdFQk4wRU1DbkR2N3lWVDUyM3RYQmxBZVVqZGs4Ry1WUWJnbG8xV2ZsTkM3MjZ6R0VHRnVfMGNmRjgzb0J3U3NFZUhCSlhmc3l4dW90aExhRHZRXzlQOUloVlJrREQxc19KOVlhTjdvZ2xiMlRlRHRRNzFmVXN0YWItU21qVFhkaHNyYjRkZzg4R2JPZWtMSFlQT0c3NlgzSGtnbWhzM3Zidw?oc=5",
+        "domain": "www.olympics.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Tue, 30 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico",
+          "Ecuador"
+        ],
+        "tags": [
+          "alineación"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "Más de un millón de aficionados celebra en CDMX tras triunfo de México ante Ecuador en el Mundial 2026 - Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPLV9nTEZ6WUN0cWpKTUZkLWdDSXNwX2tZbERNZ3R3WTRwQW56MjFwMDJRZXhXME43anZMbUhWd1g0STZzZXIwVzRGZ0xRWnNRQnRTb3NoNjdhdk9VSXJsbTdxb1E2dWU1NVRlNTVMeG0yMXhOUmI1dUNkSGd6WGpZdXJUeUFVOThYbHlrU1Z5c2syZFctZGFlWjRMT3JhUVVhUmxYOEZaT2lib2R1TjlTamRmVnFmMnkwcHVNN3g5NURkY1Vwc2hBazhFVVJEYWVEU2hHUmplVXNPcUZrQlE?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPLV9nTEZ6WUN0cWpKTUZkLWdDSXNwX2tZbERNZ3R3WTRwQW56MjFwMDJRZXhXME43anZMbUhWd1g0STZzZXIwVzRGZ0xRWnNRQnRTb3NoNjdhdk9VSXJsbTdxb1E2dWU1NVRlNTVMeG0yMXhOUmI1dUNkSGd6WGpZdXJUeUFVOThYbHlrU1Z5c2syZFctZGFlWjRMT3JhUVVhUmxYOEZaT2lib2R1TjlTamRmVnFmMnkwcHVNN3g5NURkY1Vwc2hBazhFVVJEYWVEU2hHUmplVXNPcUZrQlHSAfgBQVVfeXFMTnUwY0VpRk1Falhac1pFeDNxSXVodm1JUTZOYzZzM2FTeGhwallLcWMxekU1T2twbnc2a1J5d1ZZbWFKc0d5RGQ4UHFYc2tpWFVhajRlTHVHeDFyeldETzhScGotY1RLVmlIbzBEeGtZZXJxbk9BR0t2ZXVlQjJHb1NSSDgyaXRPbDA4ZTJyRU5FblRlMFNmcXhWRnFTek9fWk1pN1E1SmVqS0tyYzh5ZTJXZEY3dUJTQXFMenViX2RYRmU0c25hcUN6WFVtT3Z1RS1SYi1MZVh3R042M01PT2NuQTJsYTFrR05uc0F3SFlaUUV6ZnI0Q0U?oc=5",
         "domain": "www.infobae.com",
         "language": "Spanish",
         "sourceCountry": "",
@@ -539,21 +567,6 @@
         ],
         "tags": [],
         "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "México enfrenta a Ecuador en la Ronda de 32 - Concacaf | Official Website",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQm44V281Q2gzdmltWmVhQWNXT2ZBaEVjNzZ5UlNWYkdNSTBZU0p2VjV3eGdrTGQ3ZzBxRGM5eTFnSU1pYXJtV3BDVmVNcFBTNkVRdnFENjVsZnF1TjZBTkpwVkNPR2l0bDJWWnZ2Z2V3X0NBbGZCZEpWNUxsYllqVWNWbkZWWWIzam82RXJGRWFsVDdtcENLUVYyWWEwSWlQX3c?oc=5",
-        "domain": "es.concacaf.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Mon, 29 Jun 2026 07:00:00 GMT",
-        "image": "",
-        "matchedTeams": [
-          "Mexico",
-          "Ecuador"
-        ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
       }
     ],
     "5ff7744314f224c18d1604ee9cc19263": [
@@ -564,6 +577,21 @@
         "language": "Spanish",
         "sourceCountry": "",
         "seenDate": "Wed, 01 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico",
+          "England"
+        ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Las mejores postales que dejó el México vs Inglaterra en los octavos de final del Mundial 2026 - Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZ3o0Zy1WOFNlaVZMZjVBR0hwTnRiWlNYbEdrWnRDejdzLTZScTV6bG1zaWotcTdiUXJnMmhTT3hEM0wzT1RzUDJucU5NaE5BRlFCVmhxWnlQMnN0XzMxZUoxeWdfR1NVa0JubF9OMlZ5QV9ZNnVtLUFmamFJRk5XaWJfOWFZTjVJS1N2N1BBa2tkTWJ4T1hyZkc1bmlRcURjZUI1dHJoMGFKTEdWTUItdHc2dUxUZEJoMFM2QjMxQTNmck0wazhmS1M0U1ZuTERzeWZNaU9NNUJMVkZCbVFV0gH6AUFVX3lxTE9EWkxHNkdtT0FTVFN6UEoxRlFLWlgtYm5CMDFMX2tHaWpORXhOZUo5WXQzOXJKQ09iZlpUUzFvVnYwSVVpWXVpSGRfVVRxVGFLZHFQcVBuU3RCaUFMbEFnSE5PS0JpVjhFQzVsUTBZcFVJQi1IZUpocTFQVDQzUmtQX0NSM2RlU3hwdUJIY29KRGNOcUE5OHJGWXI2czFuWEJhWHVQdlNUcDAtXzVvWjJldi1JLV9sQnVfOXJhM2laUFZuS2YzMDVYNGNJMWMxM3lXZGtpWWNOd1o3Sm1EUTdwcmpwNlNlSkx4anBxZkFiTUdNOHh4NENxLWc?oc=5",
+        "domain": "www.infobae.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Sun, 05 Jul 2026 07:00:00 GMT",
         "image": "",
         "matchedTeams": [
           "Mexico",
@@ -626,21 +654,6 @@
         "seenDate": "Wed, 24 Jun 2026 13:34:00 GMT",
         "image": "",
         "matchedTeams": [
-          "England"
-        ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "Fútbol | Mexico vs. England - DAZN",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZTA2bFM3X0wtV0R2WlVDQ2xkVmN5bVF6SWdiNmt2U1oxSENEb2dWekgzTUNMWDA2TnhqazhIMGdwT1h1SWpYTDkxaEdSMmg4dnA0dmxEdlRkSGhyTW9tRnFvMjRMWE9PLWsyNFdMU1VOVlN3ejFCRFlCcG5uSE5TLWJXQktZbjF1TEtuYTRyaE9OQnRrSkZOVzYweEhfRzQ?oc=5",
-        "domain": "www.dazn.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Sun, 04 Oct 2026 09:16:30 GMT",
-        "image": "",
-        "matchedTeams": [
-          "Mexico",
           "England"
         ],
         "tags": [],
@@ -841,6 +854,23 @@
         "discoveredBy": "Google News RSS"
       },
       {
+        "title": "México-Ecuador en el Mundial 2026 en vivo: Resultado, alineaciones y estadísticas en los 16avos de fútbol - Olympics",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOXN6QzU0T2NwSWhydUdFQk4wRU1DbkR2N3lWVDUyM3RYQmxBZVVqZGs4Ry1WUWJnbG8xV2ZsTkM3MjZ6R0VHRnVfMGNmRjgzb0J3U3NFZUhCSlhmc3l4dW90aExhRHZRXzlQOUloVlJrREQxc19KOVlhTjdvZ2xiMlRlRHRRNzFmVXN0YWItU21qVFhkaHNyYjRkZzg4R2JPZWtMSFlQT0c3NlgzSGtnbWhzM3Zidw?oc=5",
+        "domain": "www.olympics.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Tue, 30 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico",
+          "Ecuador"
+        ],
+        "tags": [
+          "alineación"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -867,18 +897,6 @@
         "matchedTeams": [
           "France"
         ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -923,6 +941,23 @@
         "discoveredBy": "Google News RSS"
       },
       {
+        "title": "México-Ecuador en el Mundial 2026 en vivo: Resultado, alineaciones y estadísticas en los 16avos de fútbol - Olympics",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOXN6QzU0T2NwSWhydUdFQk4wRU1DbkR2N3lWVDUyM3RYQmxBZVVqZGs4Ry1WUWJnbG8xV2ZsTkM3MjZ6R0VHRnVfMGNmRjgzb0J3U3NFZUhCSlhmc3l4dW90aExhRHZRXzlQOUloVlJrREQxc19KOVlhTjdvZ2xiMlRlRHRRNzFmVXN0YWItU21qVFhkaHNyYjRkZzg4R2JPZWtMSFlQT0c3NlgzSGtnbWhzM3Zidw?oc=5",
+        "domain": "www.olympics.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Tue, 30 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico",
+          "Ecuador"
+        ],
+        "tags": [
+          "alineación"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -949,18 +984,6 @@
         "matchedTeams": [
           "France"
         ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -1005,6 +1028,23 @@
         "discoveredBy": "Google News RSS"
       },
       {
+        "title": "México-Ecuador en el Mundial 2026 en vivo: Resultado, alineaciones y estadísticas en los 16avos de fútbol - Olympics",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOXN6QzU0T2NwSWhydUdFQk4wRU1DbkR2N3lWVDUyM3RYQmxBZVVqZGs4Ry1WUWJnbG8xV2ZsTkM3MjZ6R0VHRnVfMGNmRjgzb0J3U3NFZUhCSlhmc3l4dW90aExhRHZRXzlQOUloVlJrREQxc19KOVlhTjdvZ2xiMlRlRHRRNzFmVXN0YWItU21qVFhkaHNyYjRkZzg4R2JPZWtMSFlQT0c3NlgzSGtnbWhzM3Zidw?oc=5",
+        "domain": "www.olympics.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Tue, 30 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico",
+          "Ecuador"
+        ],
+        "tags": [
+          "alineación"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -1031,18 +1071,6 @@
         "matchedTeams": [
           "France"
         ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -1087,6 +1115,23 @@
         "discoveredBy": "Google News RSS"
       },
       {
+        "title": "México-Ecuador en el Mundial 2026 en vivo: Resultado, alineaciones y estadísticas en los 16avos de fútbol - Olympics",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOXN6QzU0T2NwSWhydUdFQk4wRU1DbkR2N3lWVDUyM3RYQmxBZVVqZGs4Ry1WUWJnbG8xV2ZsTkM3MjZ6R0VHRnVfMGNmRjgzb0J3U3NFZUhCSlhmc3l4dW90aExhRHZRXzlQOUloVlJrREQxc19KOVlhTjdvZ2xiMlRlRHRRNzFmVXN0YWItU21qVFhkaHNyYjRkZzg4R2JPZWtMSFlQT0c3NlgzSGtnbWhzM3Zidw?oc=5",
+        "domain": "www.olympics.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Tue, 30 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico",
+          "Ecuador"
+        ],
+        "tags": [
+          "alineación"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -1113,18 +1158,6 @@
         "matchedTeams": [
           "France"
         ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -1169,6 +1202,23 @@
         "discoveredBy": "Google News RSS"
       },
       {
+        "title": "México-Ecuador en el Mundial 2026 en vivo: Resultado, alineaciones y estadísticas en los 16avos de fútbol - Olympics",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOXN6QzU0T2NwSWhydUdFQk4wRU1DbkR2N3lWVDUyM3RYQmxBZVVqZGs4Ry1WUWJnbG8xV2ZsTkM3MjZ6R0VHRnVfMGNmRjgzb0J3U3NFZUhCSlhmc3l4dW90aExhRHZRXzlQOUloVlJrREQxc19KOVlhTjdvZ2xiMlRlRHRRNzFmVXN0YWItU21qVFhkaHNyYjRkZzg4R2JPZWtMSFlQT0c3NlgzSGtnbWhzM3Zidw?oc=5",
+        "domain": "www.olympics.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Tue, 30 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico",
+          "Ecuador"
+        ],
+        "tags": [
+          "alineación"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -1195,18 +1245,6 @@
         "matchedTeams": [
           "France"
         ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -1251,6 +1289,23 @@
         "discoveredBy": "Google News RSS"
       },
       {
+        "title": "México-Ecuador en el Mundial 2026 en vivo: Resultado, alineaciones y estadísticas en los 16avos de fútbol - Olympics",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOXN6QzU0T2NwSWhydUdFQk4wRU1DbkR2N3lWVDUyM3RYQmxBZVVqZGs4Ry1WUWJnbG8xV2ZsTkM3MjZ6R0VHRnVfMGNmRjgzb0J3U3NFZUhCSlhmc3l4dW90aExhRHZRXzlQOUloVlJrREQxc19KOVlhTjdvZ2xiMlRlRHRRNzFmVXN0YWItU21qVFhkaHNyYjRkZzg4R2JPZWtMSFlQT0c3NlgzSGtnbWhzM3Zidw?oc=5",
+        "domain": "www.olympics.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Tue, 30 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico",
+          "Ecuador"
+        ],
+        "tags": [
+          "alineación"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -1277,18 +1332,6 @@
         "matchedTeams": [
           "France"
         ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -1333,6 +1376,23 @@
         "discoveredBy": "Google News RSS"
       },
       {
+        "title": "México-Ecuador en el Mundial 2026 en vivo: Resultado, alineaciones y estadísticas en los 16avos de fútbol - Olympics",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOXN6QzU0T2NwSWhydUdFQk4wRU1DbkR2N3lWVDUyM3RYQmxBZVVqZGs4Ry1WUWJnbG8xV2ZsTkM3MjZ6R0VHRnVfMGNmRjgzb0J3U3NFZUhCSlhmc3l4dW90aExhRHZRXzlQOUloVlJrREQxc19KOVlhTjdvZ2xiMlRlRHRRNzFmVXN0YWItU21qVFhkaHNyYjRkZzg4R2JPZWtMSFlQT0c3NlgzSGtnbWhzM3Zidw?oc=5",
+        "domain": "www.olympics.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Tue, 30 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico",
+          "Ecuador"
+        ],
+        "tags": [
+          "alineación"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -1359,18 +1419,6 @@
         "matchedTeams": [
           "France"
         ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -1415,6 +1463,23 @@
         "discoveredBy": "Google News RSS"
       },
       {
+        "title": "México-Ecuador en el Mundial 2026 en vivo: Resultado, alineaciones y estadísticas en los 16avos de fútbol - Olympics",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOXN6QzU0T2NwSWhydUdFQk4wRU1DbkR2N3lWVDUyM3RYQmxBZVVqZGs4Ry1WUWJnbG8xV2ZsTkM3MjZ6R0VHRnVfMGNmRjgzb0J3U3NFZUhCSlhmc3l4dW90aExhRHZRXzlQOUloVlJrREQxc19KOVlhTjdvZ2xiMlRlRHRRNzFmVXN0YWItU21qVFhkaHNyYjRkZzg4R2JPZWtMSFlQT0c3NlgzSGtnbWhzM3Zidw?oc=5",
+        "domain": "www.olympics.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Tue, 30 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico",
+          "Ecuador"
+        ],
+        "tags": [
+          "alineación"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -1441,18 +1506,6 @@
         "matchedTeams": [
           "France"
         ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -1489,6 +1542,21 @@
         "language": "Spanish",
         "sourceCountry": "",
         "seenDate": "Wed, 01 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico",
+          "England"
+        ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Las mejores postales que dejó el México vs Inglaterra en los octavos de final del Mundial 2026 - Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZ3o0Zy1WOFNlaVZMZjVBR0hwTnRiWlNYbEdrWnRDejdzLTZScTV6bG1zaWotcTdiUXJnMmhTT3hEM0wzT1RzUDJucU5NaE5BRlFCVmhxWnlQMnN0XzMxZUoxeWdfR1NVa0JubF9OMlZ5QV9ZNnVtLUFmamFJRk5XaWJfOWFZTjVJS1N2N1BBa2tkTWJ4T1hyZkc1bmlRcURjZUI1dHJoMGFKTEdWTUItdHc2dUxUZEJoMFM2QjMxQTNmck0wazhmS1M0U1ZuTERzeWZNaU9NNUJMVkZCbVFV0gH6AUFVX3lxTE9EWkxHNkdtT0FTVFN6UEoxRlFLWlgtYm5CMDFMX2tHaWpORXhOZUo5WXQzOXJKQ09iZlpUUzFvVnYwSVVpWXVpSGRfVVRxVGFLZHFQcVBuU3RCaUFMbEFnSE5PS0JpVjhFQzVsUTBZcFVJQi1IZUpocTFQVDQzUmtQX0NSM2RlU3hwdUJIY29KRGNOcUE5OHJGWXI2czFuWEJhWHVQdlNUcDAtXzVvWjJldi1JLV9sQnVfOXJhM2laUFZuS2YzMDVYNGNJMWMxM3lXZGtpWWNOd1o3Sm1EUTdwcmpwNlNlSkx4anBxZkFiTUdNOHh4NENxLWc?oc=5",
+        "domain": "www.infobae.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Sun, 05 Jul 2026 07:00:00 GMT",
         "image": "",
         "matchedTeams": [
           "Mexico",
@@ -1555,21 +1623,6 @@
         ],
         "tags": [],
         "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "Fútbol | Mexico vs. England - DAZN",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZTA2bFM3X0wtV0R2WlVDQ2xkVmN5bVF6SWdiNmt2U1oxSENEb2dWekgzTUNMWDA2TnhqazhIMGdwT1h1SWpYTDkxaEdSMmg4dnA0dmxEdlRkSGhyTW9tRnFvMjRMWE9PLWsyNFdMU1VOVlN3ejFCRFlCcG5uSE5TLWJXQktZbjF1TEtuYTRyaE9OQnRrSkZOVzYweEhfRzQ?oc=5",
-        "domain": "www.dazn.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Sun, 04 Oct 2026 09:16:30 GMT",
-        "image": "",
-        "matchedTeams": [
-          "Mexico",
-          "England"
-        ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
       }
     ],
     "67ae5751c401a98409b8566ae4897069": [
@@ -1584,6 +1637,23 @@
         "matchedTeams": [],
         "tags": [
           "sanción"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "México-Ecuador en el Mundial 2026 en vivo: Resultado, alineaciones y estadísticas en los 16avos de fútbol - Olympics",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOXN6QzU0T2NwSWhydUdFQk4wRU1DbkR2N3lWVDUyM3RYQmxBZVVqZGs4Ry1WUWJnbG8xV2ZsTkM3MjZ6R0VHRnVfMGNmRjgzb0J3U3NFZUhCSlhmc3l4dW90aExhRHZRXzlQOUloVlJrREQxc19KOVlhTjdvZ2xiMlRlRHRRNzFmVXN0YWItU21qVFhkaHNyYjRkZzg4R2JPZWtMSFlQT0c3NlgzSGtnbWhzM3Zidw?oc=5",
+        "domain": "www.olympics.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Tue, 30 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico",
+          "Ecuador"
+        ],
+        "tags": [
+          "alineación"
         ],
         "discoveredBy": "Google News RSS"
       },
@@ -1614,18 +1684,6 @@
         "matchedTeams": [
           "France"
         ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -1670,6 +1728,23 @@
         "discoveredBy": "Google News RSS"
       },
       {
+        "title": "México-Ecuador en el Mundial 2026 en vivo: Resultado, alineaciones y estadísticas en los 16avos de fútbol - Olympics",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOXN6QzU0T2NwSWhydUdFQk4wRU1DbkR2N3lWVDUyM3RYQmxBZVVqZGs4Ry1WUWJnbG8xV2ZsTkM3MjZ6R0VHRnVfMGNmRjgzb0J3U3NFZUhCSlhmc3l4dW90aExhRHZRXzlQOUloVlJrREQxc19KOVlhTjdvZ2xiMlRlRHRRNzFmVXN0YWItU21qVFhkaHNyYjRkZzg4R2JPZWtMSFlQT0c3NlgzSGtnbWhzM3Zidw?oc=5",
+        "domain": "www.olympics.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Tue, 30 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico",
+          "Ecuador"
+        ],
+        "tags": [
+          "alineación"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -1696,18 +1771,6 @@
         "matchedTeams": [
           "France"
         ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -1752,6 +1815,23 @@
         "discoveredBy": "Google News RSS"
       },
       {
+        "title": "México-Ecuador en el Mundial 2026 en vivo: Resultado, alineaciones y estadísticas en los 16avos de fútbol - Olympics",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOXN6QzU0T2NwSWhydUdFQk4wRU1DbkR2N3lWVDUyM3RYQmxBZVVqZGs4Ry1WUWJnbG8xV2ZsTkM3MjZ6R0VHRnVfMGNmRjgzb0J3U3NFZUhCSlhmc3l4dW90aExhRHZRXzlQOUloVlJrREQxc19KOVlhTjdvZ2xiMlRlRHRRNzFmVXN0YWItU21qVFhkaHNyYjRkZzg4R2JPZWtMSFlQT0c3NlgzSGtnbWhzM3Zidw?oc=5",
+        "domain": "www.olympics.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Tue, 30 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico",
+          "Ecuador"
+        ],
+        "tags": [
+          "alineación"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -1778,18 +1858,6 @@
         "matchedTeams": [
           "France"
         ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -1834,6 +1902,23 @@
         "discoveredBy": "Google News RSS"
       },
       {
+        "title": "México-Ecuador en el Mundial 2026 en vivo: Resultado, alineaciones y estadísticas en los 16avos de fútbol - Olympics",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOXN6QzU0T2NwSWhydUdFQk4wRU1DbkR2N3lWVDUyM3RYQmxBZVVqZGs4Ry1WUWJnbG8xV2ZsTkM3MjZ6R0VHRnVfMGNmRjgzb0J3U3NFZUhCSlhmc3l4dW90aExhRHZRXzlQOUloVlJrREQxc19KOVlhTjdvZ2xiMlRlRHRRNzFmVXN0YWItU21qVFhkaHNyYjRkZzg4R2JPZWtMSFlQT0c3NlgzSGtnbWhzM3Zidw?oc=5",
+        "domain": "www.olympics.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Tue, 30 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico",
+          "Ecuador"
+        ],
+        "tags": [
+          "alineación"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -1860,18 +1945,6 @@
         "matchedTeams": [
           "France"
         ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -1916,6 +1989,23 @@
         "discoveredBy": "Google News RSS"
       },
       {
+        "title": "México-Ecuador en el Mundial 2026 en vivo: Resultado, alineaciones y estadísticas en los 16avos de fútbol - Olympics",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOXN6QzU0T2NwSWhydUdFQk4wRU1DbkR2N3lWVDUyM3RYQmxBZVVqZGs4Ry1WUWJnbG8xV2ZsTkM3MjZ6R0VHRnVfMGNmRjgzb0J3U3NFZUhCSlhmc3l4dW90aExhRHZRXzlQOUloVlJrREQxc19KOVlhTjdvZ2xiMlRlRHRRNzFmVXN0YWItU21qVFhkaHNyYjRkZzg4R2JPZWtMSFlQT0c3NlgzSGtnbWhzM3Zidw?oc=5",
+        "domain": "www.olympics.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Tue, 30 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico",
+          "Ecuador"
+        ],
+        "tags": [
+          "alineación"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -1942,18 +2032,6 @@
         "matchedTeams": [
           "France"
         ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -1998,6 +2076,23 @@
         "discoveredBy": "Google News RSS"
       },
       {
+        "title": "México-Ecuador en el Mundial 2026 en vivo: Resultado, alineaciones y estadísticas en los 16avos de fútbol - Olympics",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOXN6QzU0T2NwSWhydUdFQk4wRU1DbkR2N3lWVDUyM3RYQmxBZVVqZGs4Ry1WUWJnbG8xV2ZsTkM3MjZ6R0VHRnVfMGNmRjgzb0J3U3NFZUhCSlhmc3l4dW90aExhRHZRXzlQOUloVlJrREQxc19KOVlhTjdvZ2xiMlRlRHRRNzFmVXN0YWItU21qVFhkaHNyYjRkZzg4R2JPZWtMSFlQT0c3NlgzSGtnbWhzM3Zidw?oc=5",
+        "domain": "www.olympics.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Tue, 30 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico",
+          "Ecuador"
+        ],
+        "tags": [
+          "alineación"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -2024,18 +2119,6 @@
         "matchedTeams": [
           "France"
         ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -2080,6 +2163,23 @@
         "discoveredBy": "Google News RSS"
       },
       {
+        "title": "México-Ecuador en el Mundial 2026 en vivo: Resultado, alineaciones y estadísticas en los 16avos de fútbol - Olympics",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOXN6QzU0T2NwSWhydUdFQk4wRU1DbkR2N3lWVDUyM3RYQmxBZVVqZGs4Ry1WUWJnbG8xV2ZsTkM3MjZ6R0VHRnVfMGNmRjgzb0J3U3NFZUhCSlhmc3l4dW90aExhRHZRXzlQOUloVlJrREQxc19KOVlhTjdvZ2xiMlRlRHRRNzFmVXN0YWItU21qVFhkaHNyYjRkZzg4R2JPZWtMSFlQT0c3NlgzSGtnbWhzM3Zidw?oc=5",
+        "domain": "www.olympics.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Tue, 30 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico",
+          "Ecuador"
+        ],
+        "tags": [
+          "alineación"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -2106,18 +2206,6 @@
         "matchedTeams": [
           "France"
         ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -2162,6 +2250,23 @@
         "discoveredBy": "Google News RSS"
       },
       {
+        "title": "México-Ecuador en el Mundial 2026 en vivo: Resultado, alineaciones y estadísticas en los 16avos de fútbol - Olympics",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOXN6QzU0T2NwSWhydUdFQk4wRU1DbkR2N3lWVDUyM3RYQmxBZVVqZGs4Ry1WUWJnbG8xV2ZsTkM3MjZ6R0VHRnVfMGNmRjgzb0J3U3NFZUhCSlhmc3l4dW90aExhRHZRXzlQOUloVlJrREQxc19KOVlhTjdvZ2xiMlRlRHRRNzFmVXN0YWItU21qVFhkaHNyYjRkZzg4R2JPZWtMSFlQT0c3NlgzSGtnbWhzM3Zidw?oc=5",
+        "domain": "www.olympics.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Tue, 30 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico",
+          "Ecuador"
+        ],
+        "tags": [
+          "alineación"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -2188,18 +2293,6 @@
         "matchedTeams": [
           "France"
         ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
