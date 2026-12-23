@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-22T13:56:55.907264Z",
+    "updatedAt": "2026-12-23T05:57:31.446373Z",
     "source": "Google News RSS",
     "articleCount": 60,
     "queryCount": 1,
@@ -108,20 +108,6 @@
       "discoveredBy": "Google News RSS"
     },
     {
-      "title": "Contra quién juega México en octavos de final del Mundial 2026: rival, fecha, hora y sede - Sports Illustrated",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeFlZS3dQSTE0Vy1fQnlMSU53bE5CVzJScEV6RklrWjBoeU1WZDlsUmZoV2Fab1VPODNLbEtlMmx0RHpfUFhiOVpFTTNEX3JhN1BFMEY4dW9xNmRkT0plN0lQLTNQUmZGaTBjRVFubmNxSGVfclBvMGNudVRxeS1IZVBiS2tsdVdacFZncEFzbHNRV2RUclBnWUtzd01vMjVSNTNtTXNqOWNkOC1mWmpUaGs2WHZ3bVB3OWhkbVB4WXFjWFNhMVRENQ?oc=5",
-      "domain": "www.si.com",
-      "language": "Spanish",
-      "sourceCountry": "",
-      "seenDate": "Wed, 01 Jul 2026 07:00:00 GMT",
-      "image": "",
-      "matchedTeams": [
-        "Mexico"
-      ],
-      "tags": [],
-      "discoveredBy": "Google News RSS"
-    },
-    {
       "title": "Estados Unidos recibe a Bosnia y Herzegovina en la Ronda de 32 - Concacaf | Official Website",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM0dzamNFa0ZGRG9ITHI3dnhzcURySFlYaXdsVlZhWmdJMmxRTFJQSjVhUF9fRThVWjE3ZHNmNE16c1Z2TU9QVTFDaWpIOTBxcVNKTHNUWUtkR1FhZUQ0aktqUURUb1hNRXZsSzJwd1Q3NzJIWFVJenQ4OXpydGZfYTRjRW84Y1N5QTdxMUROVENwU1oxNDdzSFA0Snd4N3JUX2sxYW5lTnNnVnBMMnZFd1dZTkJMdTI0bnk4?oc=5",
       "domain": "es.concacaf.com",
@@ -176,6 +162,20 @@
       "matchedTeams": [
         "Belgium",
         "USA"
+      ],
+      "tags": [],
+      "discoveredBy": "Google News RSS"
+    },
+    {
+      "title": "México termina invicto en el Grupo A con victoria sobre Chequia - Concacaf | Official Website",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSjdkVGpESEhHZ0JzZk5hWXpqRkZYd2hOVUVNbXJTYS15OXNZN2Z5YlBYcUJHaktRMm9kRFpVUHpzVk5DOXpUcmJYOWV5dzBwUjE4OFZNbC1Obmp5cjExSk9nYzRRMGF6ZEpUMEdJekladTdzMGxPaU12a0dBbW9Jb0FYUEt1ME9uTGozS2htRFlsc3YtdnZnOHVSUllwQVlnelpnTjFEQnBETUdET1dIRXZkMTlteHEwQk0yag?oc=5",
+      "domain": "es.concacaf.com",
+      "language": "Spanish",
+      "sourceCountry": "",
+      "seenDate": "Thu, 25 Jun 2026 07:00:00 GMT",
+      "image": "",
+      "matchedTeams": [
+        "Mexico"
       ],
       "tags": [],
       "discoveredBy": "Google News RSS"
@@ -297,6 +297,35 @@
   "matches": {
     "ce017bea1a26252278053ce759e2416b": [
       {
+        "title": "Norway Vs France | FIFA World Cup - Concacaf | Official Website",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa1p3VUx3ZUNOUGREdmhKX3pTaTJYY1J5YXpvYmZVSkpRVThCQUNaVlJyVGF2VmtqNVVqeW5oYWJuVHNiR25RV0dRZlNMcEFtNUdkYTVfVWJSRU9Id0ZJWEJSWkw4c3JuaVh0cXdxYnh3N2U5ZlRaeXEtX01vWUVEeFJ6MXJCakZpeXZMeU9OY2tOczVfVGNsak4tMnRnWmR3blVSdzg0QzNMSzRaZjlJaHB3bmIwdDJtczZUMkF3QQ?oc=5",
+        "domain": "es.concacaf.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Mon, 29 Jun 2026 18:29:40 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Norway",
+          "France"
+        ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
+        "domain": "expansion.mx",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [],
+        "tags": [
+          "sanción"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -327,18 +356,6 @@
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "Perfil de Selección Copa Mundial de la FIFA 2026: Curazao - Concacaf | Official Website",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWZDS3YzbTN5QnR2QmFCUVFtajlHbGljVE9TNlZQeXN1Y3NTSEhMOVFndGxJMi02ZGlUVnhER3JpQ2wwUVRjQW9xd25iRG1Sd193bDByNUZiTm5mQ2g2TGxNZVI5VFU5NjROU3c5dDk2UFh0Q2JNME5PdVNnamF4d2pZLTN5bnd0VjNwMUhUa2pvdVVhaTg0YkpUT2lXRmJ6MGkxdUFmV0V1RmtkZDZvUzFZUQ?oc=5",
         "domain": "es.concacaf.com",
@@ -353,18 +370,6 @@
       {
         "title": "Concacaf lanza The Call Up: la campaña oficial de narradores del 41 Diamonds Collective para la Copa Mundial de FIFA 2026 - Concacaf | Official Website",
         "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOaFRuVVFfTjZVSkwxbm83NXY4YnMxOUIzTVVwcHJjdkFCX1htMWdTREt0Ti1JU2loc3FXN2J5bjJNUmRzZl9sUVh4T2xLR0h1SHM1bHlJVVlRSGt3cTlCMXF0Z2cyRWlxNHhpUE1ublF2RkNVRHlUb3dWMGNXV0tpY0JkYkNpWjB3b2ZOVzZLc1JNb3JMblNyR3lQMzYyczRsWThpWUZvYW9lZFUyZTNBNEJwZmRjT2VjMlBYMG1ha2ZsbFVLOUFDdHlSMEFZd042RmlZSThWcE5WcjQzVjNHYm54T3RLNXE3U3VtLUlra2gxcU9NV01KdVRqdXFmeGlyanhqdTg0TUw?oc=5",
-        "domain": "es.concacaf.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "Game Changers de Concacaf para la Copa Mundial de la FIFA 2026 - Concacaf | Official Website",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT0VpdTFJaVNPenRudUVKVDRSakNDVC1IaWZqamR5dlFGaGF6RGdaTXVTOHdGRU52a1U2bzNNRUtoeTExbzdDU0FLQUR1MXhISnhPV0lPN1FjdjlNbUJVV09ZOUpwUkw1ZnB6VW03Vy1FVTlnaUhMZWVaYlctdWFUVWVHRzlXY1dBMENwYy1YMDk3cVdjSjJHZFhwTGpUbTI0TVhMcDIwWlpYcWw0NUo1Z3ZXbkNOM1V4OFl3?oc=5",
         "domain": "es.concacaf.com",
         "language": "Spanish",
         "sourceCountry": "",
@@ -391,6 +396,21 @@
         "discoveredBy": "Google News RSS"
       },
       {
+        "title": "Norway Vs France | FIFA World Cup - Concacaf | Official Website",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa1p3VUx3ZUNOUGREdmhKX3pTaTJYY1J5YXpvYmZVSkpRVThCQUNaVlJyVGF2VmtqNVVqeW5oYWJuVHNiR25RV0dRZlNMcEFtNUdkYTVfVWJSRU9Id0ZJWEJSWkw4c3JuaVh0cXdxYnh3N2U5ZlRaeXEtX01vWUVEeFJ6MXJCakZpeXZMeU9OY2tOczVfVGNsak4tMnRnWmR3blVSdzg0QzNMSzRaZjlJaHB3bmIwdDJtczZUMkF3QQ?oc=5",
+        "domain": "es.concacaf.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Mon, 29 Jun 2026 18:29:40 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Norway",
+          "France"
+        ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "Watch France vs. Senegal Live Stream Online | DAZN MX - DAZN",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRUtCa2c3Q2t3d3hxWG9ubGg5Mk1MSTViOGpxM0ljVWllY2l5QUI5RnFaZlVyVFhOV0J5TjZNUFYwai1sUEItVUZsNXZqR1VqR1UxMXJxQlhkb3F1OE1wZXNicHBlZHlkRk5OT1BuQUkzajVFYTdKbDFkU2JETGpjM1VmWmNvVVZ0cHhXMw?oc=5",
         "domain": "www.dazn.com",
@@ -403,6 +423,20 @@
           "Senegal"
         ],
         "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
+        "domain": "expansion.mx",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [],
+        "tags": [
+          "sanción"
+        ],
         "discoveredBy": "Google News RSS"
       },
       {
@@ -422,32 +456,8 @@
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "Perfil de Selección Copa Mundial de la FIFA 2026: Curazao - Concacaf | Official Website",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWZDS3YzbTN5QnR2QmFCUVFtajlHbGljVE9TNlZQeXN1Y3NTSEhMOVFndGxJMi02ZGlUVnhER3JpQ2wwUVRjQW9xd25iRG1Sd193bDByNUZiTm5mQ2g2TGxNZVI5VFU5NjROU3c5dDk2UFh0Q2JNME5PdVNnamF4d2pZLTN5bnd0VjNwMUhUa2pvdVVhaTg0YkpUT2lXRmJ6MGkxdUFmV0V1RmtkZDZvUzFZUQ?oc=5",
-        "domain": "es.concacaf.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "Concacaf lanza The Call Up: la campaña oficial de narradores del 41 Diamonds Collective para la Copa Mundial de FIFA 2026 - Concacaf | Official Website",
-        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOaFRuVVFfTjZVSkwxbm83NXY4YnMxOUIzTVVwcHJjdkFCX1htMWdTREt0Ti1JU2loc3FXN2J5bjJNUmRzZl9sUVh4T2xLR0h1SHM1bHlJVVlRSGt3cTlCMXF0Z2cyRWlxNHhpUE1ublF2RkNVRHlUb3dWMGNXV0tpY0JkYkNpWjB3b2ZOVzZLc1JNb3JMblNyR3lQMzYyczRsWThpWUZvYW9lZFUyZTNBNEJwZmRjT2VjMlBYMG1ha2ZsbFVLOUFDdHlSMEFZd042RmlZSThWcE5WcjQzVjNHYm54T3RLNXE3U3VtLUlra2gxcU9NV01KdVRqdXFmeGlyanhqdTg0TUw?oc=5",
         "domain": "es.concacaf.com",
         "language": "Spanish",
         "sourceCountry": "",
@@ -567,21 +577,6 @@
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "Las mejores postales que dejó el México vs Inglaterra en los octavos de final del Mundial 2026 - Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZ3o0Zy1WOFNlaVZMZjVBR0hwTnRiWlNYbEdrWnRDejdzLTZScTV6bG1zaWotcTdiUXJnMmhTT3hEM0wzT1RzUDJucU5NaE5BRlFCVmhxWnlQMnN0XzMxZUoxeWdfR1NVa0JubF9OMlZ5QV9ZNnVtLUFmamFJRk5XaWJfOWFZTjVJS1N2N1BBa2tkTWJ4T1hyZkc1bmlRcURjZUI1dHJoMGFKTEdWTUItdHc2dUxUZEJoMFM2QjMxQTNmck0wazhmS1M0U1ZuTERzeWZNaU9NNUJMVkZCbVFV0gH6AUFVX3lxTE9EWkxHNkdtT0FTVFN6UEoxRlFLWlgtYm5CMDFMX2tHaWpORXhOZUo5WXQzOXJKQ09iZlpUUzFvVnYwSVVpWXVpSGRfVVRxVGFLZHFQcVBuU3RCaUFMbEFnSE5PS0JpVjhFQzVsUTBZcFVJQi1IZUpocTFQVDQzUmtQX0NSM2RlU3hwdUJIY29KRGNOcUE5OHJGWXI2czFuWEJhWHVQdlNUcDAtXzVvWjJldi1JLV9sQnVfOXJhM2laUFZuS2YzMDVYNGNJMWMxM3lXZGtpWWNOd1o3Sm1EUTdwcmpwNlNlSkx4anBxZkFiTUdNOHh4NENxLWc?oc=5",
-        "domain": "www.infobae.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Sun, 05 Jul 2026 07:00:00 GMT",
-        "image": "",
-        "matchedTeams": [
-          "Mexico",
-          "England"
-        ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "Michael Owen, exfutbolista de Inglaterra lanza dura y culpa a México del fracaso de su país en el Mundial 2026 - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPLVdTamxKTi1rRl9CZWpVdHlZMW9QRjJHcTVqMTBxZ1dwLWJDN2Q3M296UGs3bzZucEZmTDFuS2VnejVoTE5nWmRmd1RURUEyTVJkcktUbGZocHBHU3hYQ0VLU3FPbkpENDlLOFBkazBiTlAxaUp4LWg5V2dZWk9LX3BVMjktTmh2TE1NWWdmRnROVnVoTzd3TFo1Z21jWWREZFpXaDNqZlBwMXN1dTBTd3FzMWUtbS1tNmpJaTRwdFNieTZDWVRYSjNVeTduc0ZjcFMxOERsZWtaT18xN0tJVl9CWXd3eVZPVExuUXFHNE1fZ0nSAY4CQVVfeXFMTVlodElRNFV2aFp3d3UtVnVYZ3hQb01abkt5MTllS1VTNks3VDg0RFNWOVRKWlJqaXVHN1lTajNKSzVlS3hXa3VxbV91Z0JmQmhCR2ZlRWtrZmNXMDVZY3dTTU5fblUtRThXY1RsbHRrWW1Oc3JkeVc5aEtZNmFvdzREeVR5b3h2Wlc5ekpGZWI5TTV3TVFrU05iNmo5U19QdlpnZFAzNm16ZHBFQlNPMVdoeklpU19VV1ltX28ycW1UaUxwNlpfNjV2NWp3OGlsREhQY0FmUXdQZ1ZKWWVETkVDZ3dsa1dUT21lZnMwOEFyR2d5akRzRGNmN29meW9Zb0ZNcTRqQVk2ak9ERlhR?oc=5",
         "domain": "www.infobae.com",
@@ -627,12 +622,26 @@
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "Estas son las razones detrás del cambio de horario del México vs Inglaterra en el Mundial 2026 - Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRlpJQl9NYnYyaU9MbGFmZjlobUJMNGFfNlp0R0tXX2tUTlJCelltMEVGM2xFaGtEUUtDcVdZaTZYTTJ5SXJZYVZ6dFJqWGxIbFNpQ2ZvWkJqZG9waW9LbVg2NEdzdHh5SG1NY3E0VkVzNlZ2TnVFemV4OVMyWmFybHp6c0V5czM2Zy1sR0xxUUFIUFJMencyS2hIbGl4aXRhVHJvcTNVNXJpTHlWd3Y4M2I2U1BYcDJnU01oTlN3NTVzejZESWE5NUF0NktxMjRSWjlNaDl6a01saFAyaVJB0gH6AUFVX3lxTE1LWE82SjJlM0xtYXgySTRnNGFLVHk2ZGNYcG5VY3pGWnpUQ3BFXzF3U0FsajlCejg3LW95UlE1ajB5bGtfLXM5UHY3RTJtdy0tLXFWMGVOV1JWcDZmMzEza3BfbFlsZTQtRVpIVmFMSUR4RjFIckxUcW9SeE5HaDd0dmJpbXh1UkpXX01FaE8xWDNEbGcwR0dhNzBfT2lPMnZnbTFJaHhQRnczSFlOZzR3NFlJVHlmUUVLU2Q0amtaVHhHWmk4ZDB0X2pjbjVNdWRjWFB2TGJLZmQ0ZU5GZjFUbENkcFJ1V1hXMU11Z0FUSzRWSW9KZWNSNFE?oc=5",
-        "domain": "www.infobae.com",
+        "title": "Ver 1966 | Inglaterra - Alemania Occidental Online en Directo | DAZN MX - DAZN",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcVpoWlNsZEFMa2FvWldHMWdOZ1h2anlaTWJqZFcyYzRJY2lVeWlJNlBHOU0yTDY4NWVuZjYxTnJULWJ6ZmVuLWZoSlpib1ZsMmxoS0dpMG1hbks3akFZY1BQT3Vra2JrMTFlWllkMEZuSS00b2ozcG50c3haWlB3M2VLa29jeUdhSEVF?oc=5",
+        "domain": "www.dazn.com",
         "language": "Spanish",
         "sourceCountry": "",
-        "seenDate": "Fri, 03 Jul 2026 07:00:00 GMT",
+        "seenDate": "Wed, 24 Jun 2026 13:34:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "England"
+        ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Fútbol | Mexico vs. England - DAZN",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZTA2bFM3X0wtV0R2WlVDQ2xkVmN5bVF6SWdiNmt2U1oxSENEb2dWekgzTUNMWDA2TnhqazhIMGdwT1h1SWpYTDkxaEdSMmg4dnA0dmxEdlRkSGhyTW9tRnFvMjRMWE9PLWsyNFdMU1VOVlN3ejFCRFlCcG5uSE5TLWJXQktZbjF1TEtuYTRyaE9OQnRrSkZOVzYweEhfRzQ?oc=5",
+        "domain": "www.dazn.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Sun, 04 Oct 2026 09:16:30 GMT",
         "image": "",
         "matchedTeams": [
           "Mexico",
@@ -717,16 +726,14 @@
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
-        "domain": "www.infobae.com",
+        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
+        "domain": "expansion.mx",
         "language": "Spanish",
         "sourceCountry": "",
-        "seenDate": "Sat, 11 Jul 2026 07:00:00 GMT",
+        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
         "image": "",
-        "matchedTeams": [
-          "Mexico"
-        ],
+        "matchedTeams": [],
         "tags": [
           "sanción"
         ],
@@ -824,6 +831,20 @@
     ],
     "a518ac20df8f5c732b881e213ae0c230": [
       {
+        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
+        "domain": "expansion.mx",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [],
+        "tags": [
+          "sanción"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -850,18 +871,6 @@
         "matchedTeams": [
           "France"
         ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -904,6 +913,20 @@
     ],
     "852b4baf0be4b9eef2a30596a8d39249": [
       {
+        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
+        "domain": "expansion.mx",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [],
+        "tags": [
+          "sanción"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -930,18 +953,6 @@
         "matchedTeams": [
           "France"
         ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -984,6 +995,20 @@
     ],
     "c17fe2e46190d7ab6af01504ff240e82": [
       {
+        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
+        "domain": "expansion.mx",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [],
+        "tags": [
+          "sanción"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -1010,18 +1035,6 @@
         "matchedTeams": [
           "France"
         ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -1064,6 +1077,20 @@
     ],
     "fb270a3dac2b682c861bd674a5ff4a04": [
       {
+        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
+        "domain": "expansion.mx",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [],
+        "tags": [
+          "sanción"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -1090,18 +1117,6 @@
         "matchedTeams": [
           "France"
         ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -1144,6 +1159,20 @@
     ],
     "3e161b2448ed76d6b0c0f5bda6fd5bf2": [
       {
+        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
+        "domain": "expansion.mx",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [],
+        "tags": [
+          "sanción"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -1170,18 +1199,6 @@
         "matchedTeams": [
           "France"
         ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -1224,6 +1241,20 @@
     ],
     "88e032a2b2e5042d26db3f0da1df924a": [
       {
+        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
+        "domain": "expansion.mx",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [],
+        "tags": [
+          "sanción"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -1250,18 +1281,6 @@
         "matchedTeams": [
           "France"
         ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -1304,6 +1323,20 @@
     ],
     "9c7073ae2c29ee4881bb695f92168c68": [
       {
+        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
+        "domain": "expansion.mx",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [],
+        "tags": [
+          "sanción"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -1330,18 +1363,6 @@
         "matchedTeams": [
           "France"
         ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -1384,6 +1405,20 @@
     ],
     "537c0997cd899394f47f16545b7068b2": [
       {
+        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
+        "domain": "expansion.mx",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [],
+        "tags": [
+          "sanción"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -1410,18 +1445,6 @@
         "matchedTeams": [
           "France"
         ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -1479,21 +1502,6 @@
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "Las mejores postales que dejó el México vs Inglaterra en los octavos de final del Mundial 2026 - Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZ3o0Zy1WOFNlaVZMZjVBR0hwTnRiWlNYbEdrWnRDejdzLTZScTV6bG1zaWotcTdiUXJnMmhTT3hEM0wzT1RzUDJucU5NaE5BRlFCVmhxWnlQMnN0XzMxZUoxeWdfR1NVa0JubF9OMlZ5QV9ZNnVtLUFmamFJRk5XaWJfOWFZTjVJS1N2N1BBa2tkTWJ4T1hyZkc1bmlRcURjZUI1dHJoMGFKTEdWTUItdHc2dUxUZEJoMFM2QjMxQTNmck0wazhmS1M0U1ZuTERzeWZNaU9NNUJMVkZCbVFV0gH6AUFVX3lxTE9EWkxHNkdtT0FTVFN6UEoxRlFLWlgtYm5CMDFMX2tHaWpORXhOZUo5WXQzOXJKQ09iZlpUUzFvVnYwSVVpWXVpSGRfVVRxVGFLZHFQcVBuU3RCaUFMbEFnSE5PS0JpVjhFQzVsUTBZcFVJQi1IZUpocTFQVDQzUmtQX0NSM2RlU3hwdUJIY29KRGNOcUE5OHJGWXI2czFuWEJhWHVQdlNUcDAtXzVvWjJldi1JLV9sQnVfOXJhM2laUFZuS2YzMDVYNGNJMWMxM3lXZGtpWWNOd1o3Sm1EUTdwcmpwNlNlSkx4anBxZkFiTUdNOHh4NENxLWc?oc=5",
-        "domain": "www.infobae.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Sun, 05 Jul 2026 07:00:00 GMT",
-        "image": "",
-        "matchedTeams": [
-          "Mexico",
-          "England"
-        ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "Michael Owen, exfutbolista de Inglaterra lanza dura y culpa a México del fracaso de su país en el Mundial 2026 - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPLVdTamxKTi1rRl9CZWpVdHlZMW9QRjJHcTVqMTBxZ1dwLWJDN2Q3M296UGs3bzZucEZmTDFuS2VnejVoTE5nWmRmd1RURUEyTVJkcktUbGZocHBHU3hYQ0VLU3FPbkpENDlLOFBkazBiTlAxaUp4LWg5V2dZWk9LX3BVMjktTmh2TE1NWWdmRnROVnVoTzd3TFo1Z21jWWREZFpXaDNqZlBwMXN1dTBTd3FzMWUtbS1tNmpJaTRwdFNieTZDWVRYSjNVeTduc0ZjcFMxOERsZWtaT18xN0tJVl9CWXd3eVZPVExuUXFHNE1fZ0nSAY4CQVVfeXFMTVlodElRNFV2aFp3d3UtVnVYZ3hQb01abkt5MTllS1VTNks3VDg0RFNWOVRKWlJqaXVHN1lTajNKSzVlS3hXa3VxbV91Z0JmQmhCR2ZlRWtrZmNXMDVZY3dTTU5fblUtRThXY1RsbHRrWW1Oc3JkeVc5aEtZNmFvdzREeVR5b3h2Wlc5ekpGZWI5TTV3TVFrU05iNmo5U19QdlpnZFAzNm16ZHBFQlNPMVdoeklpU19VV1ltX28ycW1UaUxwNlpfNjV2NWp3OGlsREhQY0FmUXdQZ1ZKWWVETkVDZ3dsa1dUT21lZnMwOEFyR2d5akRzRGNmN29meW9Zb0ZNcTRqQVk2ak9ERlhR?oc=5",
         "domain": "www.infobae.com",
@@ -1539,12 +1547,26 @@
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "Estas son las razones detrás del cambio de horario del México vs Inglaterra en el Mundial 2026 - Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRlpJQl9NYnYyaU9MbGFmZjlobUJMNGFfNlp0R0tXX2tUTlJCelltMEVGM2xFaGtEUUtDcVdZaTZYTTJ5SXJZYVZ6dFJqWGxIbFNpQ2ZvWkJqZG9waW9LbVg2NEdzdHh5SG1NY3E0VkVzNlZ2TnVFemV4OVMyWmFybHp6c0V5czM2Zy1sR0xxUUFIUFJMencyS2hIbGl4aXRhVHJvcTNVNXJpTHlWd3Y4M2I2U1BYcDJnU01oTlN3NTVzejZESWE5NUF0NktxMjRSWjlNaDl6a01saFAyaVJB0gH6AUFVX3lxTE1LWE82SjJlM0xtYXgySTRnNGFLVHk2ZGNYcG5VY3pGWnpUQ3BFXzF3U0FsajlCejg3LW95UlE1ajB5bGtfLXM5UHY3RTJtdy0tLXFWMGVOV1JWcDZmMzEza3BfbFlsZTQtRVpIVmFMSUR4RjFIckxUcW9SeE5HaDd0dmJpbXh1UkpXX01FaE8xWDNEbGcwR0dhNzBfT2lPMnZnbTFJaHhQRnczSFlOZzR3NFlJVHlmUUVLU2Q0amtaVHhHWmk4ZDB0X2pjbjVNdWRjWFB2TGJLZmQ0ZU5GZjFUbENkcFJ1V1hXMU11Z0FUSzRWSW9KZWNSNFE?oc=5",
-        "domain": "www.infobae.com",
+        "title": "Ver 1966 | Inglaterra - Alemania Occidental Online en Directo | DAZN MX - DAZN",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcVpoWlNsZEFMa2FvWldHMWdOZ1h2anlaTWJqZFcyYzRJY2lVeWlJNlBHOU0yTDY4NWVuZjYxTnJULWJ6ZmVuLWZoSlpib1ZsMmxoS0dpMG1hbks3akFZY1BQT3Vra2JrMTFlWllkMEZuSS00b2ozcG50c3haWlB3M2VLa29jeUdhSEVF?oc=5",
+        "domain": "www.dazn.com",
         "language": "Spanish",
         "sourceCountry": "",
-        "seenDate": "Fri, 03 Jul 2026 07:00:00 GMT",
+        "seenDate": "Wed, 24 Jun 2026 13:34:00 GMT",
+        "image": "",
+        "matchedTeams": [
+          "England"
+        ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Fútbol | Mexico vs. England - DAZN",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZTA2bFM3X0wtV0R2WlVDQ2xkVmN5bVF6SWdiNmt2U1oxSENEb2dWekgzTUNMWDA2TnhqazhIMGdwT1h1SWpYTDkxaEdSMmg4dnA0dmxEdlRkSGhyTW9tRnFvMjRMWE9PLWsyNFdMU1VOVlN3ejFCRFlCcG5uSE5TLWJXQktZbjF1TEtuYTRyaE9OQnRrSkZOVzYweEhfRzQ?oc=5",
+        "domain": "www.dazn.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Sun, 04 Oct 2026 09:16:30 GMT",
         "image": "",
         "matchedTeams": [
           "Mexico",
@@ -1555,6 +1577,20 @@
       }
     ],
     "67ae5751c401a98409b8566ae4897069": [
+      {
+        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
+        "domain": "expansion.mx",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [],
+        "tags": [
+          "sanción"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
       {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
@@ -1582,18 +1618,6 @@
         "matchedTeams": [
           "France"
         ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -1636,6 +1660,20 @@
     ],
     "13eab94a136b9c264ba974cf437a5f71": [
       {
+        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
+        "domain": "expansion.mx",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [],
+        "tags": [
+          "sanción"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -1662,18 +1700,6 @@
         "matchedTeams": [
           "France"
         ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -1716,6 +1742,20 @@
     ],
     "8756200e539155e571557c4f2e0d7f05": [
       {
+        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
+        "domain": "expansion.mx",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [],
+        "tags": [
+          "sanción"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -1742,18 +1782,6 @@
         "matchedTeams": [
           "France"
         ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -1796,6 +1824,20 @@
     ],
     "54697f453437ab26276d773be1d72e9b": [
       {
+        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
+        "domain": "expansion.mx",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [],
+        "tags": [
+          "sanción"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -1822,18 +1864,6 @@
         "matchedTeams": [
           "France"
         ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -1876,6 +1906,20 @@
     ],
     "def55b09ef3d6854e3c01e74b5c63415": [
       {
+        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
+        "domain": "expansion.mx",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [],
+        "tags": [
+          "sanción"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -1902,18 +1946,6 @@
         "matchedTeams": [
           "France"
         ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -1956,6 +1988,20 @@
     ],
     "4f3d72fba877939d36a5315618184093": [
       {
+        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
+        "domain": "expansion.mx",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [],
+        "tags": [
+          "sanción"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -1982,18 +2028,6 @@
         "matchedTeams": [
           "France"
         ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -2036,6 +2070,20 @@
     ],
     "4930db8e83436874d09e59bd0e29c1a5": [
       {
+        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
+        "domain": "expansion.mx",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [],
+        "tags": [
+          "sanción"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -2062,18 +2110,6 @@
         "matchedTeams": [
           "France"
         ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -2116,6 +2152,20 @@
     ],
     "5a34afe2de99513ba48360b983cfe80c": [
       {
+        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
+        "domain": "expansion.mx",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [],
+        "tags": [
+          "sanción"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "FIFA investigaría a México por el grito prohibido en el Mundial 2026: la FMF podría enfrentar una dura sanción - Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGJxTzNyNGVBbzlvSGpxYnUwbGw3d1E1OGxINlBnMVM4ejZDcVQyc3VxWDR5UWQ3NmsyVWFYYXdoZUs5c3NfSDJpWlZ3dEVZV1haUlBjSUZqVlF3OFdfaXAwVkFDTkFNVFZsWGVSTFBqQnBSU2xWeUE3blQ3VnowN1N1MzFKWTkwRnhIYmRCdVYxTWllNTJMcFRuWHFKU01KTS01aDFhZkx6M2RLd0ZyY1BKNjBJc1pwRGZPRzdJLUpZdFZuSURIU2I4YzFidTJ6V3hIVi01MDVELUZaeE1oemRTTUM0b1IxNEE2TUt6aHRtbjjSAY4CQVVfeXFMT1I1SWc2U2lHNk54XzVrTXhLcnRnR2tFT09JdFJEX1VlYjJrOUcxN0lfWWg5MkdsTXZvNFZGUFJ5dzZiaGQtV1pPYzhrSVdTNl9OeHM1TFZKUVJpTm5CdHA4UE1kdWxHVVV1UVluSG5fZ0ZDemNjclRabzFEUHdXYUxKejFLU053QnhaVFNwVDJtLWJVLS1XVzV3U2ttM1pZMElzekZfQWk2UXVTdGd1VkhaRl8yVGoyQi1WaE1WU0xFNHpVLVFFaUFiejRkLVFFUENwOGYtdnFYektIanQ2aE40YTVoM2REemR0RFFKQ1FsNGpLVGVsTy1QTWcwalN4dE41cWNiX2hUTHBqVkNB?oc=5",
         "domain": "www.infobae.com",
@@ -2142,18 +2192,6 @@
         "matchedTeams": [
           "France"
         ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "El Salvador será sede del Mundial de Fútbol Playa 2027 - Diario AS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-        "domain": "as.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 16 Dec 2026 17:26:32 GMT",
-        "image": "",
-        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
