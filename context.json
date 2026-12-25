@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-24T22:50:45.002083Z",
+    "updatedAt": "2026-12-25T05:56:23.027220Z",
     "source": "Google News RSS",
     "articleCount": 60,
     "queryCount": 1,
@@ -195,6 +195,23 @@
       "discoveredBy": "Google News RSS"
     },
     {
+      "title": "«¡Los regalos solo se dan en Navidad!»: Bélgica se burla de Estados Unidos y Donald Trump por la polémica sanción a Folarin Balogun en un vídeo navideño - Goal.com",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPTjVrRGJQeVp6SXhCRDBYc2xUeGQ0TGxIRDJTYnhZbmlYdzBsZkYybGVjMkRqYy1xU2V1aDRWQU1VNXhYRWRxMlhNTVNubjcybU9wUUpEa3N1NDVGQWNzMnpGbndMM3pOd1Zvci1IendnMXlldVlfdW15emRtTzM0MmJfdF9xMHBhUWx0dmJSajVSSV9hOVNCMzdqTFRSMjg0eldsWkJrQ1hmWFB1TzJqQlNsWlhWMVZMZWcwNlVkQnd6c2oyXzJicFhGaWVYdUw2Q0xyZVR2S29KUW82Y3otUXVNYVJlUHcxLWxlWUNCa3NNQ0NfV3ZvNVlwVm83dmtySHZUd1N2YzlNaHk3dHNfR1hLSHpMeE13UEVvR3VVZzNsV214R1dZ?oc=5",
+      "domain": "www.goal.com",
+      "language": "Spanish",
+      "sourceCountry": "",
+      "seenDate": "Thu, 24 Dec 2026 20:38:36 GMT",
+      "image": "",
+      "matchedTeams": [
+        "Belgium",
+        "USA"
+      ],
+      "tags": [
+        "sanción"
+      ],
+      "discoveredBy": "Google News RSS"
+    },
+    {
       "title": "\"2018 FIFA World Cup Russia\" Group C: France vs. Peru (Episodio de TV 2018) - Pedro Gallese como Self - Perú - IMDb",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aNHh3bGdsZlBWYVhPcnlzb0VNVnFQX0FoRWJKYU5XeWpKdG40RDEyUXBSMFo2bWpEbEpjVUlPMzBpUjQzYkZPeENMZ1B5Tm9FcXI4LUI5M2dubWpMTllGSGx4c1paS2pMWUhLcg?oc=5",
       "domain": "www.imdb.com",
@@ -280,36 +297,23 @@
       ],
       "tags": [],
       "discoveredBy": "Google News RSS"
-    },
-    {
-      "title": "Ecuador - Concacaf | Official Website",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16bS1DWjdUVi1iOEJwanNMdW9tV3Vpamx4VzRsMWpyR3JhRkgtd2c2VUp5YVktclJNRDM3cWR5U1J1U2FNbWhfd2JfNWJ4TnVIQ1lhejdDZXlTS0FqY2NraUhqSnIwa2FhSlBINzdvRzVCODg?oc=5",
-      "domain": "es.concacaf.com",
-      "language": "Spanish",
-      "sourceCountry": "",
-      "seenDate": "Thu, 02 Jul 2026 18:56:53 GMT",
-      "image": "",
-      "matchedTeams": [
-        "Ecuador"
-      ],
-      "tags": [],
-      "discoveredBy": "Google News RSS"
     }
   ],
   "matches": {
     "ce017bea1a26252278053ce759e2416b": [
       {
-        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
-        "domain": "expansion.mx",
+        "title": "Norway Vs France | FIFA World Cup - Concacaf | Official Website",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa1p3VUx3ZUNOUGREdmhKX3pTaTJYY1J5YXpvYmZVSkpRVThCQUNaVlJyVGF2VmtqNVVqeW5oYWJuVHNiR25RV0dRZlNMcEFtNUdkYTVfVWJSRU9Id0ZJWEJSWkw4c3JuaVh0cXdxYnh3N2U5ZlRaeXEtX01vWUVEeFJ6MXJCakZpeXZMeU9OY2tOczVfVGNsak4tMnRnWmR3blVSdzg0QzNMSzRaZjlJaHB3bmIwdDJtczZUMkF3QQ?oc=5",
+        "domain": "es.concacaf.com",
         "language": "Spanish",
         "sourceCountry": "",
-        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
+        "seenDate": "Mon, 29 Jun 2026 18:29:40 GMT",
         "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
+        "matchedTeams": [
+          "Norway",
+          "France"
         ],
+        "tags": [],
         "discoveredBy": "Google News RSS"
       },
       {
@@ -360,8 +364,8 @@
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "Perfil de Selección Copa Mundial de la FIFA 2026: Curazao - Concacaf | Official Website",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWZDS3YzbTN5QnR2QmFCUVFtajlHbGljVE9TNlZQeXN1Y3NTSEhMOVFndGxJMi02ZGlUVnhER3JpQ2wwUVRjQW9xd25iRG1Sd193bDByNUZiTm5mQ2g2TGxNZVI5VFU5NjROU3c5dDk2UFh0Q2JNME5PdVNnamF4d2pZLTN5bnd0VjNwMUhUa2pvdVVhaTg0YkpUT2lXRmJ6MGkxdUFmV0V1RmtkZDZvUzFZUQ?oc=5",
+        "title": "Game Changers de Concacaf para la Copa Mundial de la FIFA 2026 - Concacaf | Official Website",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT0VpdTFJaVNPenRudUVKVDRSakNDVC1IaWZqamR5dlFGaGF6RGdaTXVTOHdGRU52a1U2bzNNRUtoeTExbzdDU0FLQUR1MXhISnhPV0lPN1FjdjlNbUJVV09ZOUpwUkw1ZnB6VW03Vy1FVTlnaUhMZWVaYlctdWFUVWVHRzlXY1dBMENwYy1YMDk3cVdjSjJHZFhwTGpUbTI0TVhMcDIwWlpYcWw0NUo1Z3ZXbkNOM1V4OFl3?oc=5",
         "domain": "es.concacaf.com",
         "language": "Spanish",
         "sourceCountry": "",
@@ -372,8 +376,8 @@
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "Concacaf lanza The Call Up: la campaña oficial de narradores del 41 Diamonds Collective para la Copa Mundial de FIFA 2026 - Concacaf | Official Website",
-        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOaFRuVVFfTjZVSkwxbm83NXY4YnMxOUIzTVVwcHJjdkFCX1htMWdTREt0Ti1JU2loc3FXN2J5bjJNUmRzZl9sUVh4T2xLR0h1SHM1bHlJVVlRSGt3cTlCMXF0Z2cyRWlxNHhpUE1ublF2RkNVRHlUb3dWMGNXV0tpY0JkYkNpWjB3b2ZOVzZLc1JNb3JMblNyR3lQMzYyczRsWThpWUZvYW9lZFUyZTNBNEJwZmRjT2VjMlBYMG1ha2ZsbFVLOUFDdHlSMEFZd042RmlZSThWcE5WcjQzVjNHYm54T3RLNXE3U3VtLUlra2gxcU9NV01KdVRqdXFmeGlyanhqdTg0TUw?oc=5",
+        "title": "Perfil de Selección Copa Mundial de la FIFA 2026: Curazao - Concacaf | Official Website",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWZDS3YzbTN5QnR2QmFCUVFtajlHbGljVE9TNlZQeXN1Y3NTSEhMOVFndGxJMi02ZGlUVnhER3JpQ2wwUVRjQW9xd25iRG1Sd193bDByNUZiTm5mQ2g2TGxNZVI5VFU5NjROU3c5dDk2UFh0Q2JNME5PdVNnamF4d2pZLTN5bnd0VjNwMUhUa2pvdVVhaTg0YkpUT2lXRmJ6MGkxdUFmV0V1RmtkZDZvUzFZUQ?oc=5",
         "domain": "es.concacaf.com",
         "language": "Spanish",
         "sourceCountry": "",
@@ -414,17 +418,18 @@
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
-        "domain": "expansion.mx",
+        "title": "Norway Vs France | FIFA World Cup - Concacaf | Official Website",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa1p3VUx3ZUNOUGREdmhKX3pTaTJYY1J5YXpvYmZVSkpRVThCQUNaVlJyVGF2VmtqNVVqeW5oYWJuVHNiR25RV0dRZlNMcEFtNUdkYTVfVWJSRU9Id0ZJWEJSWkw4c3JuaVh0cXdxYnh3N2U5ZlRaeXEtX01vWUVEeFJ6MXJCakZpeXZMeU9OY2tOczVfVGNsak4tMnRnWmR3blVSdzg0QzNMSzRaZjlJaHB3bmIwdDJtczZUMkF3QQ?oc=5",
+        "domain": "es.concacaf.com",
         "language": "Spanish",
         "sourceCountry": "",
-        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
+        "seenDate": "Mon, 29 Jun 2026 18:29:40 GMT",
         "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
+        "matchedTeams": [
+          "Norway",
+          "France"
         ],
+        "tags": [],
         "discoveredBy": "Google News RSS"
       },
       {
@@ -461,8 +466,8 @@
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "Perfil de Selección Copa Mundial de la FIFA 2026: Curazao - Concacaf | Official Website",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWZDS3YzbTN5QnR2QmFCUVFtajlHbGljVE9TNlZQeXN1Y3NTSEhMOVFndGxJMi02ZGlUVnhER3JpQ2wwUVRjQW9xd25iRG1Sd193bDByNUZiTm5mQ2g2TGxNZVI5VFU5NjROU3c5dDk2UFh0Q2JNME5PdVNnamF4d2pZLTN5bnd0VjNwMUhUa2pvdVVhaTg0YkpUT2lXRmJ6MGkxdUFmV0V1RmtkZDZvUzFZUQ?oc=5",
+        "title": "Game Changers de Concacaf para la Copa Mundial de la FIFA 2026 - Concacaf | Official Website",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT0VpdTFJaVNPenRudUVKVDRSakNDVC1IaWZqamR5dlFGaGF6RGdaTXVTOHdGRU52a1U2bzNNRUtoeTExbzdDU0FLQUR1MXhISnhPV0lPN1FjdjlNbUJVV09ZOUpwUkw1ZnB6VW03Vy1FVTlnaUhMZWVaYlctdWFUVWVHRzlXY1dBMENwYy1YMDk3cVdjSjJHZFhwTGpUbTI0TVhMcDIwWlpYcWw0NUo1Z3ZXbkNOM1V4OFl3?oc=5",
         "domain": "es.concacaf.com",
         "language": "Spanish",
         "sourceCountry": "",
@@ -688,6 +693,23 @@
         "discoveredBy": "Google News RSS"
       },
       {
+        "title": "«¡Los regalos solo se dan en Navidad!»: Bélgica se burla de Estados Unidos y Donald Trump por la polémica sanción a Folarin Balogun en un vídeo navideño - Goal.com",
+        "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPTjVrRGJQeVp6SXhCRDBYc2xUeGQ0TGxIRDJTYnhZbmlYdzBsZkYybGVjMkRqYy1xU2V1aDRWQU1VNXhYRWRxMlhNTVNubjcybU9wUUpEa3N1NDVGQWNzMnpGbndMM3pOd1Zvci1IendnMXlldVlfdW15emRtTzM0MmJfdF9xMHBhUWx0dmJSajVSSV9hOVNCMzdqTFRSMjg0eldsWkJrQ1hmWFB1TzJqQlNsWlhWMVZMZWcwNlVkQnd6c2oyXzJicFhGaWVYdUw2Q0xyZVR2S29KUW82Y3otUXVNYVJlUHcxLWxlWUNCa3NNQ0NfV3ZvNVlwVm83dmtySHZUd1N2YzlNaHk3dHNfR1hLSHpMeE13UEVvR3VVZzNsV214R1dZ?oc=5",
+        "domain": "www.goal.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Thu, 24 Dec 2026 20:38:36 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Belgium",
+          "USA"
+        ],
+        "tags": [
+          "sanción"
+        ],
+        "discoveredBy": "Google News RSS"
+      },
+      {
         "title": "Ver Bélgica - Turquía Online en Directo | DAZN MX - DAZN",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObUtOS2NmRVR4ZDI4Y1luXzZyTnBhRlliVzRORmJWSkJwNVRRR2FEZjF6NThMeV82ZzNaak8yV1hhR0hOdU9DYTNsUFh1QlMySURzb3c0OURWQ2NuenZaby1CS0xPMWN1aERkVzFMc191NWQxVEhyRjVaUE9sUVo3eFFXRUZfRDJoZXJzeQ?oc=5",
         "domain": "www.dazn.com",
@@ -699,20 +721,6 @@
           "Belgium"
         ],
         "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
-        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
-        "domain": "expansion.mx",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
-        ],
         "discoveredBy": "Google News RSS"
       },
       {
@@ -827,35 +835,24 @@
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "Estados Unidos recibe a Bosnia y Herzegovina en la Ronda de 32 - Concacaf | Official Website",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM0dzamNFa0ZGRG9ITHI3dnhzcURySFlYaXdsVlZhWmdJMmxRTFJQSjVhUF9fRThVWjE3ZHNmNE16c1Z2TU9QVTFDaWpIOTBxcVNKTHNUWUtkR1FhZUQ0aktqUURUb1hNRXZsSzJwd1Q3NzJIWFVJenQ4OXpydGZfYTRjRW84Y1N5QTdxMUROVENwU1oxNDdzSFA0Snd4N3JUX2sxYW5lTnNnVnBMMnZFd1dZTkJMdTI0bnk4?oc=5",
-        "domain": "es.concacaf.com",
+        "title": "«¡Los regalos solo se dan en Navidad!»: Bélgica se burla de Estados Unidos y Donald Trump por la polémica sanción a Folarin Balogun en un vídeo navideño - Goal.com",
+        "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPTjVrRGJQeVp6SXhCRDBYc2xUeGQ0TGxIRDJTYnhZbmlYdzBsZkYybGVjMkRqYy1xU2V1aDRWQU1VNXhYRWRxMlhNTVNubjcybU9wUUpEa3N1NDVGQWNzMnpGbndMM3pOd1Zvci1IendnMXlldVlfdW15emRtTzM0MmJfdF9xMHBhUWx0dmJSajVSSV9hOVNCMzdqTFRSMjg0eldsWkJrQ1hmWFB1TzJqQlNsWlhWMVZMZWcwNlVkQnd6c2oyXzJicFhGaWVYdUw2Q0xyZVR2S29KUW82Y3otUXVNYVJlUHcxLWxlWUNCa3NNQ0NfV3ZvNVlwVm83dmtySHZUd1N2YzlNaHk3dHNfR1hLSHpMeE13UEVvR3VVZzNsV214R1dZ?oc=5",
+        "domain": "www.goal.com",
         "language": "Spanish",
         "sourceCountry": "",
-        "seenDate": "Tue, 30 Jun 2026 07:00:00 GMT",
+        "seenDate": "Thu, 24 Dec 2026 20:38:36 GMT",
         "image": "",
         "matchedTeams": [
+          "Belgium",
           "USA"
         ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      }
-    ],
-    "a518ac20df8f5c732b881e213ae0c230": [
-      {
-        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
-        "domain": "expansion.mx",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
-        "image": "",
-        "matchedTeams": [],
         "tags": [
           "sanción"
         ],
         "discoveredBy": "Google News RSS"
-      },
+      }
+    ],
+    "a518ac20df8f5c732b881e213ae0c230": [
       {
         "title": "Features of legal tender, silver and gold commemorative coins celebrating the 2026 FIFA World Cup?, hosted by Mexico, United States, and Canada - Banco de México",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03dnFubWIxQWVra1NXcDB4NzhVemQyaTNxZ0NDSFQwY2F4Q0F3cVNYSU1xVkRDeDlhQnp6a04xQTNrTjRaSUVyVDNmbE5iRE9LZ2JrWUZLeXVQblp6a0ptaVNKajJaQUhKdUUzTXpwbTktaldKTmRfQg?oc=5",
@@ -900,6 +897,18 @@
         "matchedTeams": [
           "France"
         ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Game Changers de Concacaf para la Copa Mundial de la FIFA 2026 - Concacaf | Official Website",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT0VpdTFJaVNPenRudUVKVDRSakNDVC1IaWZqamR5dlFGaGF6RGdaTXVTOHdGRU52a1U2bzNNRUtoeTExbzdDU0FLQUR1MXhISnhPV0lPN1FjdjlNbUJVV09ZOUpwUkw1ZnB6VW03Vy1FVTlnaUhMZWVaYlctdWFUVWVHRzlXY1dBMENwYy1YMDk3cVdjSjJHZFhwTGpUbTI0TVhMcDIwWlpYcWw0NUo1Z3ZXbkNOM1V4OFl3?oc=5",
+        "domain": "es.concacaf.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -930,20 +939,6 @@
     ],
     "852b4baf0be4b9eef2a30596a8d39249": [
       {
-        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
-        "domain": "expansion.mx",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
-        ],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "Features of legal tender, silver and gold commemorative coins celebrating the 2026 FIFA World Cup?, hosted by Mexico, United States, and Canada - Banco de México",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03dnFubWIxQWVra1NXcDB4NzhVemQyaTNxZ0NDSFQwY2F4Q0F3cVNYSU1xVkRDeDlhQnp6a04xQTNrTjRaSUVyVDNmbE5iRE9LZ2JrWUZLeXVQblp6a0ptaVNKajJaQUhKdUUzTXpwbTktaldKTmRfQg?oc=5",
         "domain": "www.banxico.org.mx",
@@ -987,6 +982,18 @@
         "matchedTeams": [
           "France"
         ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Game Changers de Concacaf para la Copa Mundial de la FIFA 2026 - Concacaf | Official Website",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT0VpdTFJaVNPenRudUVKVDRSakNDVC1IaWZqamR5dlFGaGF6RGdaTXVTOHdGRU52a1U2bzNNRUtoeTExbzdDU0FLQUR1MXhISnhPV0lPN1FjdjlNbUJVV09ZOUpwUkw1ZnB6VW03Vy1FVTlnaUhMZWVaYlctdWFUVWVHRzlXY1dBMENwYy1YMDk3cVdjSjJHZFhwTGpUbTI0TVhMcDIwWlpYcWw0NUo1Z3ZXbkNOM1V4OFl3?oc=5",
+        "domain": "es.concacaf.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -1017,20 +1024,6 @@
     ],
     "c17fe2e46190d7ab6af01504ff240e82": [
       {
-        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
-        "domain": "expansion.mx",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
-        ],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "Features of legal tender, silver and gold commemorative coins celebrating the 2026 FIFA World Cup?, hosted by Mexico, United States, and Canada - Banco de México",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03dnFubWIxQWVra1NXcDB4NzhVemQyaTNxZ0NDSFQwY2F4Q0F3cVNYSU1xVkRDeDlhQnp6a04xQTNrTjRaSUVyVDNmbE5iRE9LZ2JrWUZLeXVQblp6a0ptaVNKajJaQUhKdUUzTXpwbTktaldKTmRfQg?oc=5",
         "domain": "www.banxico.org.mx",
@@ -1074,6 +1067,18 @@
         "matchedTeams": [
           "France"
         ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Game Changers de Concacaf para la Copa Mundial de la FIFA 2026 - Concacaf | Official Website",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT0VpdTFJaVNPenRudUVKVDRSakNDVC1IaWZqamR5dlFGaGF6RGdaTXVTOHdGRU52a1U2bzNNRUtoeTExbzdDU0FLQUR1MXhISnhPV0lPN1FjdjlNbUJVV09ZOUpwUkw1ZnB6VW03Vy1FVTlnaUhMZWVaYlctdWFUVWVHRzlXY1dBMENwYy1YMDk3cVdjSjJHZFhwTGpUbTI0TVhMcDIwWlpYcWw0NUo1Z3ZXbkNOM1V4OFl3?oc=5",
+        "domain": "es.concacaf.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -1104,20 +1109,6 @@
     ],
     "fb270a3dac2b682c861bd674a5ff4a04": [
       {
-        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
-        "domain": "expansion.mx",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
-        ],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "Features of legal tender, silver and gold commemorative coins celebrating the 2026 FIFA World Cup?, hosted by Mexico, United States, and Canada - Banco de México",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03dnFubWIxQWVra1NXcDB4NzhVemQyaTNxZ0NDSFQwY2F4Q0F3cVNYSU1xVkRDeDlhQnp6a04xQTNrTjRaSUVyVDNmbE5iRE9LZ2JrWUZLeXVQblp6a0ptaVNKajJaQUhKdUUzTXpwbTktaldKTmRfQg?oc=5",
         "domain": "www.banxico.org.mx",
@@ -1161,6 +1152,18 @@
         "matchedTeams": [
           "France"
         ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Game Changers de Concacaf para la Copa Mundial de la FIFA 2026 - Concacaf | Official Website",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT0VpdTFJaVNPenRudUVKVDRSakNDVC1IaWZqamR5dlFGaGF6RGdaTXVTOHdGRU52a1U2bzNNRUtoeTExbzdDU0FLQUR1MXhISnhPV0lPN1FjdjlNbUJVV09ZOUpwUkw1ZnB6VW03Vy1FVTlnaUhMZWVaYlctdWFUVWVHRzlXY1dBMENwYy1YMDk3cVdjSjJHZFhwTGpUbTI0TVhMcDIwWlpYcWw0NUo1Z3ZXbkNOM1V4OFl3?oc=5",
+        "domain": "es.concacaf.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -1191,20 +1194,6 @@
     ],
     "3e161b2448ed76d6b0c0f5bda6fd5bf2": [
       {
-        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
-        "domain": "expansion.mx",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
-        ],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "Features of legal tender, silver and gold commemorative coins celebrating the 2026 FIFA World Cup?, hosted by Mexico, United States, and Canada - Banco de México",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03dnFubWIxQWVra1NXcDB4NzhVemQyaTNxZ0NDSFQwY2F4Q0F3cVNYSU1xVkRDeDlhQnp6a04xQTNrTjRaSUVyVDNmbE5iRE9LZ2JrWUZLeXVQblp6a0ptaVNKajJaQUhKdUUzTXpwbTktaldKTmRfQg?oc=5",
         "domain": "www.banxico.org.mx",
@@ -1248,6 +1237,18 @@
         "matchedTeams": [
           "France"
         ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Game Changers de Concacaf para la Copa Mundial de la FIFA 2026 - Concacaf | Official Website",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT0VpdTFJaVNPenRudUVKVDRSakNDVC1IaWZqamR5dlFGaGF6RGdaTXVTOHdGRU52a1U2bzNNRUtoeTExbzdDU0FLQUR1MXhISnhPV0lPN1FjdjlNbUJVV09ZOUpwUkw1ZnB6VW03Vy1FVTlnaUhMZWVaYlctdWFUVWVHRzlXY1dBMENwYy1YMDk3cVdjSjJHZFhwTGpUbTI0TVhMcDIwWlpYcWw0NUo1Z3ZXbkNOM1V4OFl3?oc=5",
+        "domain": "es.concacaf.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -1278,20 +1279,6 @@
     ],
     "88e032a2b2e5042d26db3f0da1df924a": [
       {
-        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
-        "domain": "expansion.mx",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
-        ],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "Features of legal tender, silver and gold commemorative coins celebrating the 2026 FIFA World Cup?, hosted by Mexico, United States, and Canada - Banco de México",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03dnFubWIxQWVra1NXcDB4NzhVemQyaTNxZ0NDSFQwY2F4Q0F3cVNYSU1xVkRDeDlhQnp6a04xQTNrTjRaSUVyVDNmbE5iRE9LZ2JrWUZLeXVQblp6a0ptaVNKajJaQUhKdUUzTXpwbTktaldKTmRfQg?oc=5",
         "domain": "www.banxico.org.mx",
@@ -1335,6 +1322,18 @@
         "matchedTeams": [
           "France"
         ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Game Changers de Concacaf para la Copa Mundial de la FIFA 2026 - Concacaf | Official Website",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT0VpdTFJaVNPenRudUVKVDRSakNDVC1IaWZqamR5dlFGaGF6RGdaTXVTOHdGRU52a1U2bzNNRUtoeTExbzdDU0FLQUR1MXhISnhPV0lPN1FjdjlNbUJVV09ZOUpwUkw1ZnB6VW03Vy1FVTlnaUhMZWVaYlctdWFUVWVHRzlXY1dBMENwYy1YMDk3cVdjSjJHZFhwTGpUbTI0TVhMcDIwWlpYcWw0NUo1Z3ZXbkNOM1V4OFl3?oc=5",
+        "domain": "es.concacaf.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -1365,20 +1364,6 @@
     ],
     "9c7073ae2c29ee4881bb695f92168c68": [
       {
-        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
-        "domain": "expansion.mx",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
-        ],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "Features of legal tender, silver and gold commemorative coins celebrating the 2026 FIFA World Cup?, hosted by Mexico, United States, and Canada - Banco de México",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03dnFubWIxQWVra1NXcDB4NzhVemQyaTNxZ0NDSFQwY2F4Q0F3cVNYSU1xVkRDeDlhQnp6a04xQTNrTjRaSUVyVDNmbE5iRE9LZ2JrWUZLeXVQblp6a0ptaVNKajJaQUhKdUUzTXpwbTktaldKTmRfQg?oc=5",
         "domain": "www.banxico.org.mx",
@@ -1422,6 +1407,18 @@
         "matchedTeams": [
           "France"
         ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Game Changers de Concacaf para la Copa Mundial de la FIFA 2026 - Concacaf | Official Website",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT0VpdTFJaVNPenRudUVKVDRSakNDVC1IaWZqamR5dlFGaGF6RGdaTXVTOHdGRU52a1U2bzNNRUtoeTExbzdDU0FLQUR1MXhISnhPV0lPN1FjdjlNbUJVV09ZOUpwUkw1ZnB6VW03Vy1FVTlnaUhMZWVaYlctdWFUVWVHRzlXY1dBMENwYy1YMDk3cVdjSjJHZFhwTGpUbTI0TVhMcDIwWlpYcWw0NUo1Z3ZXbkNOM1V4OFl3?oc=5",
+        "domain": "es.concacaf.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -1452,20 +1449,6 @@
     ],
     "537c0997cd899394f47f16545b7068b2": [
       {
-        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
-        "domain": "expansion.mx",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
-        ],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "Features of legal tender, silver and gold commemorative coins celebrating the 2026 FIFA World Cup?, hosted by Mexico, United States, and Canada - Banco de México",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03dnFubWIxQWVra1NXcDB4NzhVemQyaTNxZ0NDSFQwY2F4Q0F3cVNYSU1xVkRDeDlhQnp6a04xQTNrTjRaSUVyVDNmbE5iRE9LZ2JrWUZLeXVQblp6a0ptaVNKajJaQUhKdUUzTXpwbTktaldKTmRfQg?oc=5",
         "domain": "www.banxico.org.mx",
@@ -1509,6 +1492,18 @@
         "matchedTeams": [
           "France"
         ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Game Changers de Concacaf para la Copa Mundial de la FIFA 2026 - Concacaf | Official Website",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT0VpdTFJaVNPenRudUVKVDRSakNDVC1IaWZqamR5dlFGaGF6RGdaTXVTOHdGRU52a1U2bzNNRUtoeTExbzdDU0FLQUR1MXhISnhPV0lPN1FjdjlNbUJVV09ZOUpwUkw1ZnB6VW03Vy1FVTlnaUhMZWVaYlctdWFUVWVHRzlXY1dBMENwYy1YMDk3cVdjSjJHZFhwTGpUbTI0TVhMcDIwWlpYcWw0NUo1Z3ZXbkNOM1V4OFl3?oc=5",
+        "domain": "es.concacaf.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -1630,20 +1625,6 @@
     ],
     "67ae5751c401a98409b8566ae4897069": [
       {
-        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
-        "domain": "expansion.mx",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
-        ],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "Features of legal tender, silver and gold commemorative coins celebrating the 2026 FIFA World Cup?, hosted by Mexico, United States, and Canada - Banco de México",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03dnFubWIxQWVra1NXcDB4NzhVemQyaTNxZ0NDSFQwY2F4Q0F3cVNYSU1xVkRDeDlhQnp6a04xQTNrTjRaSUVyVDNmbE5iRE9LZ2JrWUZLeXVQblp6a0ptaVNKajJaQUhKdUUzTXpwbTktaldKTmRfQg?oc=5",
         "domain": "www.banxico.org.mx",
@@ -1687,6 +1668,18 @@
         "matchedTeams": [
           "France"
         ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Game Changers de Concacaf para la Copa Mundial de la FIFA 2026 - Concacaf | Official Website",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT0VpdTFJaVNPenRudUVKVDRSakNDVC1IaWZqamR5dlFGaGF6RGdaTXVTOHdGRU52a1U2bzNNRUtoeTExbzdDU0FLQUR1MXhISnhPV0lPN1FjdjlNbUJVV09ZOUpwUkw1ZnB6VW03Vy1FVTlnaUhMZWVaYlctdWFUVWVHRzlXY1dBMENwYy1YMDk3cVdjSjJHZFhwTGpUbTI0TVhMcDIwWlpYcWw0NUo1Z3ZXbkNOM1V4OFl3?oc=5",
+        "domain": "es.concacaf.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -1717,20 +1710,6 @@
     ],
     "13eab94a136b9c264ba974cf437a5f71": [
       {
-        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
-        "domain": "expansion.mx",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
-        ],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "Features of legal tender, silver and gold commemorative coins celebrating the 2026 FIFA World Cup?, hosted by Mexico, United States, and Canada - Banco de México",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03dnFubWIxQWVra1NXcDB4NzhVemQyaTNxZ0NDSFQwY2F4Q0F3cVNYSU1xVkRDeDlhQnp6a04xQTNrTjRaSUVyVDNmbE5iRE9LZ2JrWUZLeXVQblp6a0ptaVNKajJaQUhKdUUzTXpwbTktaldKTmRfQg?oc=5",
         "domain": "www.banxico.org.mx",
@@ -1774,6 +1753,18 @@
         "matchedTeams": [
           "France"
         ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Game Changers de Concacaf para la Copa Mundial de la FIFA 2026 - Concacaf | Official Website",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT0VpdTFJaVNPenRudUVKVDRSakNDVC1IaWZqamR5dlFGaGF6RGdaTXVTOHdGRU52a1U2bzNNRUtoeTExbzdDU0FLQUR1MXhISnhPV0lPN1FjdjlNbUJVV09ZOUpwUkw1ZnB6VW03Vy1FVTlnaUhMZWVaYlctdWFUVWVHRzlXY1dBMENwYy1YMDk3cVdjSjJHZFhwTGpUbTI0TVhMcDIwWlpYcWw0NUo1Z3ZXbkNOM1V4OFl3?oc=5",
+        "domain": "es.concacaf.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -1804,20 +1795,6 @@
     ],
     "8756200e539155e571557c4f2e0d7f05": [
       {
-        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
-        "domain": "expansion.mx",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
-        ],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "Features of legal tender, silver and gold commemorative coins celebrating the 2026 FIFA World Cup?, hosted by Mexico, United States, and Canada - Banco de México",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03dnFubWIxQWVra1NXcDB4NzhVemQyaTNxZ0NDSFQwY2F4Q0F3cVNYSU1xVkRDeDlhQnp6a04xQTNrTjRaSUVyVDNmbE5iRE9LZ2JrWUZLeXVQblp6a0ptaVNKajJaQUhKdUUzTXpwbTktaldKTmRfQg?oc=5",
         "domain": "www.banxico.org.mx",
@@ -1861,6 +1838,18 @@
         "matchedTeams": [
           "France"
         ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Game Changers de Concacaf para la Copa Mundial de la FIFA 2026 - Concacaf | Official Website",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT0VpdTFJaVNPenRudUVKVDRSakNDVC1IaWZqamR5dlFGaGF6RGdaTXVTOHdGRU52a1U2bzNNRUtoeTExbzdDU0FLQUR1MXhISnhPV0lPN1FjdjlNbUJVV09ZOUpwUkw1ZnB6VW03Vy1FVTlnaUhMZWVaYlctdWFUVWVHRzlXY1dBMENwYy1YMDk3cVdjSjJHZFhwTGpUbTI0TVhMcDIwWlpYcWw0NUo1Z3ZXbkNOM1V4OFl3?oc=5",
+        "domain": "es.concacaf.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -1891,20 +1880,6 @@
     ],
     "54697f453437ab26276d773be1d72e9b": [
       {
-        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
-        "domain": "expansion.mx",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
-        ],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "Features of legal tender, silver and gold commemorative coins celebrating the 2026 FIFA World Cup?, hosted by Mexico, United States, and Canada - Banco de México",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03dnFubWIxQWVra1NXcDB4NzhVemQyaTNxZ0NDSFQwY2F4Q0F3cVNYSU1xVkRDeDlhQnp6a04xQTNrTjRaSUVyVDNmbE5iRE9LZ2JrWUZLeXVQblp6a0ptaVNKajJaQUhKdUUzTXpwbTktaldKTmRfQg?oc=5",
         "domain": "www.banxico.org.mx",
@@ -1948,6 +1923,18 @@
         "matchedTeams": [
           "France"
         ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Game Changers de Concacaf para la Copa Mundial de la FIFA 2026 - Concacaf | Official Website",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT0VpdTFJaVNPenRudUVKVDRSakNDVC1IaWZqamR5dlFGaGF6RGdaTXVTOHdGRU52a1U2bzNNRUtoeTExbzdDU0FLQUR1MXhISnhPV0lPN1FjdjlNbUJVV09ZOUpwUkw1ZnB6VW03Vy1FVTlnaUhMZWVaYlctdWFUVWVHRzlXY1dBMENwYy1YMDk3cVdjSjJHZFhwTGpUbTI0TVhMcDIwWlpYcWw0NUo1Z3ZXbkNOM1V4OFl3?oc=5",
+        "domain": "es.concacaf.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -1978,20 +1965,6 @@
     ],
     "def55b09ef3d6854e3c01e74b5c63415": [
       {
-        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
-        "domain": "expansion.mx",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
-        ],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "Features of legal tender, silver and gold commemorative coins celebrating the 2026 FIFA World Cup?, hosted by Mexico, United States, and Canada - Banco de México",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03dnFubWIxQWVra1NXcDB4NzhVemQyaTNxZ0NDSFQwY2F4Q0F3cVNYSU1xVkRDeDlhQnp6a04xQTNrTjRaSUVyVDNmbE5iRE9LZ2JrWUZLeXVQblp6a0ptaVNKajJaQUhKdUUzTXpwbTktaldKTmRfQg?oc=5",
         "domain": "www.banxico.org.mx",
@@ -2035,6 +2008,18 @@
         "matchedTeams": [
           "France"
         ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Game Changers de Concacaf para la Copa Mundial de la FIFA 2026 - Concacaf | Official Website",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT0VpdTFJaVNPenRudUVKVDRSakNDVC1IaWZqamR5dlFGaGF6RGdaTXVTOHdGRU52a1U2bzNNRUtoeTExbzdDU0FLQUR1MXhISnhPV0lPN1FjdjlNbUJVV09ZOUpwUkw1ZnB6VW03Vy1FVTlnaUhMZWVaYlctdWFUVWVHRzlXY1dBMENwYy1YMDk3cVdjSjJHZFhwTGpUbTI0TVhMcDIwWlpYcWw0NUo1Z3ZXbkNOM1V4OFl3?oc=5",
+        "domain": "es.concacaf.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -2065,20 +2050,6 @@
     ],
     "4f3d72fba877939d36a5315618184093": [
       {
-        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
-        "domain": "expansion.mx",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
-        ],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "Features of legal tender, silver and gold commemorative coins celebrating the 2026 FIFA World Cup?, hosted by Mexico, United States, and Canada - Banco de México",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03dnFubWIxQWVra1NXcDB4NzhVemQyaTNxZ0NDSFQwY2F4Q0F3cVNYSU1xVkRDeDlhQnp6a04xQTNrTjRaSUVyVDNmbE5iRE9LZ2JrWUZLeXVQblp6a0ptaVNKajJaQUhKdUUzTXpwbTktaldKTmRfQg?oc=5",
         "domain": "www.banxico.org.mx",
@@ -2122,6 +2093,18 @@
         "matchedTeams": [
           "France"
         ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Game Changers de Concacaf para la Copa Mundial de la FIFA 2026 - Concacaf | Official Website",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT0VpdTFJaVNPenRudUVKVDRSakNDVC1IaWZqamR5dlFGaGF6RGdaTXVTOHdGRU52a1U2bzNNRUtoeTExbzdDU0FLQUR1MXhISnhPV0lPN1FjdjlNbUJVV09ZOUpwUkw1ZnB6VW03Vy1FVTlnaUhMZWVaYlctdWFUVWVHRzlXY1dBMENwYy1YMDk3cVdjSjJHZFhwTGpUbTI0TVhMcDIwWlpYcWw0NUo1Z3ZXbkNOM1V4OFl3?oc=5",
+        "domain": "es.concacaf.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -2152,20 +2135,6 @@
     ],
     "4930db8e83436874d09e59bd0e29c1a5": [
       {
-        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
-        "domain": "expansion.mx",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
-        ],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "Features of legal tender, silver and gold commemorative coins celebrating the 2026 FIFA World Cup?, hosted by Mexico, United States, and Canada - Banco de México",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03dnFubWIxQWVra1NXcDB4NzhVemQyaTNxZ0NDSFQwY2F4Q0F3cVNYSU1xVkRDeDlhQnp6a04xQTNrTjRaSUVyVDNmbE5iRE9LZ2JrWUZLeXVQblp6a0ptaVNKajJaQUhKdUUzTXpwbTktaldKTmRfQg?oc=5",
         "domain": "www.banxico.org.mx",
@@ -2209,6 +2178,18 @@
         "matchedTeams": [
           "France"
         ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Game Changers de Concacaf para la Copa Mundial de la FIFA 2026 - Concacaf | Official Website",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT0VpdTFJaVNPenRudUVKVDRSakNDVC1IaWZqamR5dlFGaGF6RGdaTXVTOHdGRU52a1U2bzNNRUtoeTExbzdDU0FLQUR1MXhISnhPV0lPN1FjdjlNbUJVV09ZOUpwUkw1ZnB6VW03Vy1FVTlnaUhMZWVaYlctdWFUVWVHRzlXY1dBMENwYy1YMDk3cVdjSjJHZFhwTGpUbTI0TVhMcDIwWlpYcWw0NUo1Z3ZXbkNOM1V4OFl3?oc=5",
+        "domain": "es.concacaf.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
@@ -2239,20 +2220,6 @@
     ],
     "5a34afe2de99513ba48360b983cfe80c": [
       {
-        "title": "¿Cuánto cuestan las tarjetas en el Mundial 2026? FIFA contempla miles de dólares en sanciones - Expansión",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3NMNkRWSm9id0RwNUphNUhwQlJldzFkbjNHTEFSeFFmUF8xM08wSVBhbG9OaGIzbEo0RklBdjNhZ1RTalI3ZGctVWdpdU5VSHFUYVo2SVZfUTNETDVHeG01dVhtUkFNMHRnZk91SXctcGlpLUFWU29vam03T0tlUHF2UG1wVDB6NkRHMGJyZU5zS3hDNWNKWFJ30gGnAUFVX3lxTFBLZ1pRaVFPOXVyNnlIa056NVlpekVHNnFjRkluZTdKY0R2cVZXQ19WZC1tXzB0OW1QSjBhVWU4TmZKVGhHY2Z2WEhNTTVqd2VGVmhfb0I3QTFQaG1rOW5CWEUwS1VPN3g1LTFtdXVhZG1tTWZuS3YxOVBjSXFSUFhzR1dlSW5JM1l4MXBpWDk3QlRsSndWQ2RGUzQ4U3loVTFhNmVublB3?oc=5",
-        "domain": "expansion.mx",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Wed, 08 Jul 2026 07:00:00 GMT",
-        "image": "",
-        "matchedTeams": [],
-        "tags": [
-          "sanción"
-        ],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "Features of legal tender, silver and gold commemorative coins celebrating the 2026 FIFA World Cup?, hosted by Mexico, United States, and Canada - Banco de México",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03dnFubWIxQWVra1NXcDB4NzhVemQyaTNxZ0NDSFQwY2F4Q0F3cVNYSU1xVkRDeDlhQnp6a04xQTNrTjRaSUVyVDNmbE5iRE9LZ2JrWUZLeXVQblp6a0ptaVNKajJaQUhKdUUzTXpwbTktaldKTmRfQg?oc=5",
         "domain": "www.banxico.org.mx",
@@ -2296,6 +2263,18 @@
         "matchedTeams": [
           "France"
         ],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Game Changers de Concacaf para la Copa Mundial de la FIFA 2026 - Concacaf | Official Website",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT0VpdTFJaVNPenRudUVKVDRSakNDVC1IaWZqamR5dlFGaGF6RGdaTXVTOHdGRU52a1U2bzNNRUtoeTExbzdDU0FLQUR1MXhISnhPV0lPN1FjdjlNbUJVV09ZOUpwUkw1ZnB6VW03Vy1FVTlnaUhMZWVaYlctdWFUVWVHRzlXY1dBMENwYy1YMDk3cVdjSjJHZFhwTGpUbTI0TVhMcDIwWlpYcWw0NUo1Z3ZXbkNOM1V4OFl3?oc=5",
+        "domain": "es.concacaf.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [],
         "tags": [],
         "discoveredBy": "Google News RSS"
       },
