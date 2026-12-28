@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-28T06:21:20.118377Z",
+    "updatedAt": "2026-12-28T22:25:05.566701Z",
     "source": "Google News RSS",
     "articleCount": 60,
     "queryCount": 1,
@@ -31,20 +31,6 @@
       "image": "",
       "matchedTeams": [
         "France"
-      ],
-      "tags": [],
-      "discoveredBy": "Google News RSS"
-    },
-    {
-      "title": "MILENIO. . ⚽ “Está bendito por los dioses”, Gianni Infantino elogió al Estadio Ciudad de México y destacó lo que significa que sea la sede del partido inaugural del Mundial. 🏆🔥\n\n📹 Enrique Martínez - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOczl0TVVLZkZlakRkNmFSSzAwSXI3ak5LbWVyeXdOZlhjUE9CTVJCeW83ZlYxRG96T0hyNEh0alJ6T1dLZjRmbmhpUURybVBEeE1wcjYzZm1xRk9QUDNOb08wNlpWOXBiLXgtWERGcjdIM0JBbEpCZHhWZFA4QVNJSHpycVlOY2RmT1UzUmpRVERmenFaaTl2YXJVeHlXeVhxMUg4TzRyZG4xc3BRTVVxUkhpS19DZTVEVTEwRy1Lbmg3Vi16d0drd1BYN2RZaE1LaVhpVGhyRzBkMG1CT05aRWZxMEhLblJ4RGRHc0VaSQ?oc=5",
-      "domain": "www.facebook.com",
-      "language": "Spanish",
-      "sourceCountry": "",
-      "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
-      "image": "",
-      "matchedTeams": [
-        "Mexico"
       ],
       "tags": [],
       "discoveredBy": "Google News RSS"
@@ -297,6 +283,20 @@
       ],
       "tags": [],
       "discoveredBy": "Google News RSS"
+    },
+    {
+      "title": "Estados Unidos derrota a Bosnia y Herzegovina y avanza a los Octavos de Final - Concacaf | Official Website",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTWdTS05WTWFKczJBOTRLeC0wUlRnVFZlTXVDSF8tM19GRWpoTnE5ajlPdEVsM0d3dFFfZXQ5MnRvUDJvOWZKdWMzajk0dy1YcXdaRHdLazBGNlM2T2hja2Zwajk5YmlWc2NGZ3FVNm9HbS1pS19jeTBEeDc5ZDdMcUhtTkx5MUlhb2FRMnJPN0RhZEpCOC1nYmo0TUNiOXlFMXJnRWMwRWdHcmlfekEtQ2NjOTQ3QzR1bXlWQWdNWk5SQ0VDVnExaVhycXk0YjQ?oc=5",
+      "domain": "es.concacaf.com",
+      "language": "Spanish",
+      "sourceCountry": "",
+      "seenDate": "Thu, 02 Jul 2026 07:00:00 GMT",
+      "image": "",
+      "matchedTeams": [
+        "USA"
+      ],
+      "tags": [],
+      "discoveredBy": "Google News RSS"
     }
   ],
   "matches": {
@@ -521,21 +521,6 @@
         "discoveredBy": "Google News RSS"
       },
       {
-        "title": "Con la mejor fase de grupos de su historia, México abre los dieciseisavos de final ante Ecuador en la FIFA World Cup 2026™ - El Sol de México",
-        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNa3BoenRUdEpfSS1YYkd6UXRZYkFpWTlyMUttU0Rfa3o0MDJoUmNjLTRlb0pEV0FVaXlEV0Nyc1lzY0k0bGVlMFpUZEpRZEdnWm5NUm5ITlcyVEloM2tsSmxiQkcxVkRsWThDUlROOE5HQW83anZrYVRVaHp0WDVlZmNFLTBOUzJ1d1lOVWZQcEI0bHBLZzl4MDlnellTQmZyVVh2S29zSWd1R3pjNjhSbGlsaFd2X0lvVXdyWDJFaWl2Nlk5X3I4bE9ZX3dQZFhGSE9XRi1WbUduS2JXYkY5U1JhNU5saExPNmoxTlUtNkVTcjc0QzlnZHVn?oc=5",
-        "domain": "oem.com.mx",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Mon, 29 Jun 2026 07:00:00 GMT",
-        "image": "",
-        "matchedTeams": [
-          "Mexico",
-          "Ecuador"
-        ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "México mantiene su racha triunfal ante Ecuador y avanza a los octavos de final - Concacaf | Official Website",
         "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX2NIQmpqdGNKZ3ZyWDN2a2JMaURJTEY4TXpXMDY5ZW1WbVFOSDhTYTl5UzJZUGtUY1poQUZqU3JzaWt5R2NYRV85RWJjR1lXdTY0V1htem9YUno2YXREVThTYVBnVG12WUh0a2x4ZHdNTDlEblI1eFlzZjYtNVNmYXJpLWR1RFVrX1BZVUljYVlTSGtaUFJiamFDakNHOTN4aU5EUlNTNlJTcUxDSV96WnpaV3NRZ0lIcnp0RV9wSlNwRVVqQXk5N3JOOVRtallL?oc=5",
         "domain": "es.concacaf.com",
@@ -563,6 +548,23 @@
           "Ecuador"
         ],
         "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Features of legal tender, silver and gold commemorative coins celebrating the 2026 FIFA World Cup?, hosted by Mexico, United States, and Canada - Banco de México",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03dnFubWIxQWVra1NXcDB4NzhVemQyaTNxZ0NDSFQwY2F4Q0F3cVNYSU1xVkRDeDlhQnp6a04xQTNrTjRaSUVyVDNmbE5iRE9LZ2JrWUZLeXVQblp6a0ptaVNKajJaQUhKdUUzTXpwbTktaldKTmRfQg?oc=5",
+        "domain": "www.banxico.org.mx",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Thu, 14 May 2026 05:12:56 GMT",
+        "image": "",
+        "matchedTeams": [
+          "Mexico",
+          "USA"
+        ],
+        "tags": [
+          "sanción"
+        ],
         "discoveredBy": "Google News RSS"
       }
     ],
