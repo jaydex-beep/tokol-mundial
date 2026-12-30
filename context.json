@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-29T19:55:20.051838Z",
+    "updatedAt": "2026-12-30T06:16:36.252366Z",
     "source": "Google News RSS",
     "articleCount": 60,
     "queryCount": 1,
@@ -36,6 +36,20 @@
       "discoveredBy": "Google News RSS"
     },
     {
+      "title": "Este es el Heartbeat de Estados Unidos: Arte, ciudad y fútbol - Concacaf | Official Website",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTmFVU3htUVRMNFNWRTVlSWx0UVoxWVdBRVN3emZsd2FzczhkcktReVNvSXRJUXNjamtwVVBNSXlXOUh0ZkFWRllJOVhiX05oTjVvb0p0MmJ1MmY2VnQtWXFPQVVKakNVd2ZQaGpFZVRjVGY2ZkhCTjkyVWdRRGFuUnlYY05aTmtrSURGSU5qcHZpNXhNSHlUMnZERF9QOWN3WjdqbV9lNmFfclE1WTJqOERpMGdwWVo3YWc?oc=5",
+      "domain": "es.concacaf.com",
+      "language": "Spanish",
+      "sourceCountry": "",
+      "seenDate": "Wed, 01 Jul 2026 19:21:52 GMT",
+      "image": "",
+      "matchedTeams": [
+        "USA"
+      ],
+      "tags": [],
+      "discoveredBy": "Google News RSS"
+    },
+    {
       "title": "Por el pase a cuartos de final del Mundial 2026: cuándo, a qué hora y dónde jugará México e Inglaterra - Infobae",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZVQ4dVFiem95ODJjSkktS3Z2a1BZWXpTT2l6NWpIaE41ZGUycE5VVmRDNTBEMFhHbHBramc1NndHMl9yMVlVTW5uc3YwZFZkVjNibGdpLWRxam9aUDhsY1pjTFdVTVc4X1lFU3FveG9xZHJYRElhZktMb2k3Snc0YzBkbks4OGVBejJQU0lhcy15ckRnTnh3eng0YWRYRU82dzM0RTlqR2dfZUVxVmfSAcgBQVVfeXFMTzN0cjRwc3NzQnV0YkU1MW1ya0FDelUtUzNvSk54ZjJwb3pfY2FscEpLcS1IV2hoT3RwSXk5N2FMVkZMdzJDN3pZRHcwcEVPc0xmSXNvd1pCZkNQX1k4eVc5UkhtRHFrOFV4UGhZXzVqNnpNcS1aOUJQa3RBT0VidC1va2JjSW9OQjN6Tmh5NWhpc1lBbG5XbTBpejd3d2l1OFpzd1pyT2FLYjdycDdReUdGZUZRLUc1U1g1dWRXSDNBWkhfODUtSDk?oc=5",
       "domain": "www.infobae.com",
@@ -46,20 +60,6 @@
       "matchedTeams": [
         "Mexico",
         "England"
-      ],
-      "tags": [],
-      "discoveredBy": "Google News RSS"
-    },
-    {
-      "title": "This is Mexico's Heartbeat: Tradition, Color and Football - Concacaf | Official Website",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYVRSRUJYNFE2SjU5TldRekZ2bm5KZlp2Wk13LWMxd2l5R3dnRW1kR19CS21YejVPRjBRdUVBSFlJSzZCOTg3dEVxU3JWNnFaUER2Z0hjRUozSVNNSHkwM3lHcTdYeUllWnNoODNFM2lmNlZSZXNTd1dPZTc4VEZpVVQ2NnhjdDF1dDJfeXptWVRxUllXVnowcHlEVEcxYU91ZGpJX25TYld6YjQ5LVo3R2RnYjQ?oc=5",
-      "domain": "es.concacaf.com",
-      "language": "Spanish",
-      "sourceCountry": "",
-      "seenDate": "Tue, 30 Jun 2026 07:00:00 GMT",
-      "image": "",
-      "matchedTeams": [
-        "Mexico"
       ],
       "tags": [],
       "discoveredBy": "Google News RSS"
@@ -104,6 +104,20 @@
       "matchedTeams": [
         "Mexico",
         "Ecuador"
+      ],
+      "tags": [],
+      "discoveredBy": "Google News RSS"
+    },
+    {
+      "title": "Los futbolistas que dijeron adiós en 2026, de Memo Ochoa al ‘Hobbit’ Bermúdez - AS México",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRW52QmRNWHhfcnVmTW8wS0kzbk5BLUNlUVlQaEZDZTNNUFhpWERqbHVyMmJKZ3ZXOXBkNE13NmVKVEtBTl9LMUUyMVZrWGtRQUZra1A3YnZtWW9JVm1tT2k2Tmo2UU5hMlpHa3ZVcFVSckRfeERSQXNHaFVvbUlnbzFKOFYxVmEwbHVXSDdfUVBKZkxpVkJ5UnFKUkR1bWVYTG5vbzNXcWdZOXBiMV9lakpSVlJEb0dlQ2ZJbkEtN2Z2LVJJRVFxVVV30gHeAUFVX3lxTE9nODA2S3RSd084UUwtVWt4bkFmbnNNU0k5dkJVeU9CZ08yVFFRTmVwNDBjWGtJcHk2eXVpcjFPa2FlZDBvb1RnUUhLdEJNdFJHUUZ2bkJQVUg3TDhPOWJ2UV9rbmtRZmotUzk2ZllCeEh2cnZTZkJXZTNLcDBuWEptOEVpX0hUdGdXdHQxZU1PdDV2bkhGNEt0S2hiM19KektEWG5NUy1lSlZGTHVZZ2prVjFPd1I2TzZza2ExZjZUQzRRQVJ2SVdGWFRyMWFMSGtQbEVtdTNJbFJ6S0h6dw?oc=5",
+      "domain": "mexico.as.com",
+      "language": "Spanish",
+      "sourceCountry": "",
+      "seenDate": "Tue, 29 Dec 2026 23:34:25 GMT",
+      "image": "",
+      "matchedTeams": [
+        "Mexico"
       ],
       "tags": [],
       "discoveredBy": "Google News RSS"
@@ -199,20 +213,6 @@
       "discoveredBy": "Google News RSS"
     },
     {
-      "title": "\"2018 FIFA World Cup Russia\" Group C: France vs. Peru (Episodio de TV 2018) - Pedro Gallese como Self - Perú - IMDb",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aNHh3bGdsZlBWYVhPcnlzb0VNVnFQX0FoRWJKYU5XeWpKdG40RDEyUXBSMFo2bWpEbEpjVUlPMzBpUjQzYkZPeENMZ1B5Tm9FcXI4LUI5M2dubWpMTllGSGx4c1paS2pMWUhLcg?oc=5",
-      "domain": "www.imdb.com",
-      "language": "Spanish",
-      "sourceCountry": "",
-      "seenDate": "Thu, 24 Dec 2026 05:38:42 GMT",
-      "image": "",
-      "matchedTeams": [
-        "France"
-      ],
-      "tags": [],
-      "discoveredBy": "Google News RSS"
-    },
-    {
       "title": "Mexico - Concacaf | Official Website",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VYkFQLTBjZm8yb2c3bTNsbFhJRF92NjhEMkROTDdUNGVRY0ZZMlZUSmtEeUJzYmVhMlhJT09TN004czlHbjBRbzdZZ180ZnpvbFVkTEJmb25sMkxSd0lFclZyal9IV21UemFrNmZoNXlxajgzenhOTERMem4?oc=5",
       "domain": "es.concacaf.com",
@@ -272,6 +272,20 @@
       "discoveredBy": "Google News RSS"
     },
     {
+      "title": "Ecuador - Concacaf | Official Website",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16bS1DWjdUVi1iOEJwanNMdW9tV3Vpamx4VzRsMWpyR3JhRkgtd2c2VUp5YVktclJNRDM3cWR5U1J1U2FNbWhfd2JfNWJ4TnVIQ1lhejdDZXlTS0FqY2NraUhqSnIwa2FhSlBINzdvRzVCODg?oc=5",
+      "domain": "es.concacaf.com",
+      "language": "Spanish",
+      "sourceCountry": "",
+      "seenDate": "Thu, 02 Jul 2026 18:56:53 GMT",
+      "image": "",
+      "matchedTeams": [
+        "Ecuador"
+      ],
+      "tags": [],
+      "discoveredBy": "Google News RSS"
+    },
+    {
       "title": "Estados Unidos derrota a Bosnia y Herzegovina y avanza a los Octavos de Final - Concacaf | Official Website",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTWdTS05WTWFKczJBOTRLeC0wUlRnVFZlTXVDSF8tM19GRWpoTnE5ajlPdEVsM0d3dFFfZXQ5MnRvUDJvOWZKdWMzajk0dy1YcXdaRHdLazBGNlM2T2hja2Zwajk5YmlWc2NGZ3FVNm9HbS1pS19jeTBEeDc5ZDdMcUhtTkx5MUlhb2FRMnJPN0RhZEpCOC1nYmo0TUNiOXlFMXJnRWMwRWdHcmlfekEtQ2NjOTQ3QzR1bXlWQWdNWk5SQ0VDVnExaVhycXk0YjQ?oc=5",
       "domain": "es.concacaf.com",
@@ -281,21 +295,6 @@
       "image": "",
       "matchedTeams": [
         "USA"
-      ],
-      "tags": [],
-      "discoveredBy": "Google News RSS"
-    },
-    {
-      "title": "Mexico Vs Ecuador | FIFA World Cup - Concacaf | Official Website",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVDQ4LWtCQUlzR1I1VGoyeV9vOGNpSDJvcjFWeTNLN1JfX2pGUlVEMmJXSnhBci1KbVl0NFc1QzQ4TFdsZ3dMYUc5VG00V2xhTTc5RHNDZ195MF9mWFpNRUE5UzB5Vk5MdXM5QS1OcVRWM01BcThVdXY3WHZ6RWttRXk5NENQM2VSRnVXb0ZrMzFnZjRNV2hDLVUwSWNyRkw3VWJ6YlZBS2xfUmRYcnNB?oc=5",
-      "domain": "es.concacaf.com",
-      "language": "Spanish",
-      "sourceCountry": "",
-      "seenDate": "Sun, 28 Jun 2026 00:10:20 GMT",
-      "image": "",
-      "matchedTeams": [
-        "Mexico",
-        "Ecuador"
       ],
       "tags": [],
       "discoveredBy": "Google News RSS"
@@ -391,20 +390,6 @@
     ],
     "0b5491529142c9bcc3f88bf45ccb0a7b": [
       {
-        "title": "\"2018 FIFA World Cup Russia\" Group C: France vs. Peru (Episodio de TV 2018) - Pedro Gallese como Self - Perú - IMDb",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aNHh3bGdsZlBWYVhPcnlzb0VNVnFQX0FoRWJKYU5XeWpKdG40RDEyUXBSMFo2bWpEbEpjVUlPMzBpUjQzYkZPeENMZ1B5Tm9FcXI4LUI5M2dubWpMTllGSGx4c1paS2pMWUhLcg?oc=5",
-        "domain": "www.imdb.com",
-        "language": "Spanish",
-        "sourceCountry": "",
-        "seenDate": "Thu, 24 Dec 2026 05:38:42 GMT",
-        "image": "",
-        "matchedTeams": [
-          "France"
-        ],
-        "tags": [],
-        "discoveredBy": "Google News RSS"
-      },
-      {
         "title": "\"Match of the Day: 2006 FIFA World Cup\" Highlights: Brazil vs. Croatia/France vs. Switzerland/South Korea vs. Togo (Episodio de TV 2006) - Mark Lawrenson como Self - Commentator - IMDb",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GcmZSQjB4TVlQOFJ3UFFjbEJDazRRQ3JqNjd3S2xYU085YTN6Q29CMjhLSlNpWkJneldaenBpRWp3dGZzMUNVNXJRak5vNmcxaWlGS3l2VDhFbUk4UDh4ajNWaDVUS1VCcThBX0stdw?oc=5",
         "domain": "www.imdb.com",
@@ -470,6 +455,18 @@
       {
         "title": "Game Changers de Concacaf para la Copa Mundial de la FIFA 2026 - Concacaf | Official Website",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT0VpdTFJaVNPenRudUVKVDRSakNDVC1IaWZqamR5dlFGaGF6RGdaTXVTOHdGRU52a1U2bzNNRUtoeTExbzdDU0FLQUR1MXhISnhPV0lPN1FjdjlNbUJVV09ZOUpwUkw1ZnB6VW03Vy1FVTlnaUhMZWVaYlctdWFUVWVHRzlXY1dBMENwYy1YMDk3cVdjSjJHZFhwTGpUbTI0TVhMcDIwWlpYcWw0NUo1Z3ZXbkNOM1V4OFl3?oc=5",
+        "domain": "es.concacaf.com",
+        "language": "Spanish",
+        "sourceCountry": "",
+        "seenDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "image": "",
+        "matchedTeams": [],
+        "tags": [],
+        "discoveredBy": "Google News RSS"
+      },
+      {
+        "title": "Perfil de Selección Copa Mundial de la FIFA 2026: Curazao - Concacaf | Official Website",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWZDS3YzbTN5QnR2QmFCUVFtajlHbGljVE9TNlZQeXN1Y3NTSEhMOVFndGxJMi02ZGlUVnhER3JpQ2wwUVRjQW9xd25iRG1Sd193bDByNUZiTm5mQ2g2TGxNZVI5VFU5NjROU3c5dDk2UFh0Q2JNME5PdVNnamF4d2pZLTN5bnd0VjNwMUhUa2pvdVVhaTg0YkpUT2lXRmJ6MGkxdUFmV0V1RmtkZDZvUzFZUQ?oc=5",
         "domain": "es.concacaf.com",
         "language": "Spanish",
         "sourceCountry": "",
